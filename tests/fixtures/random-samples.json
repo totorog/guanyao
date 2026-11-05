@@ -1,0 +1,651 @@
+{
+  "description": "固定种子的合成测试情境，不是用户历史或现实占问。",
+  "generation": {
+    "seed": "75770803193313418047746997691244800170",
+    "method": "Python Random seeded by 128 random system bits; 18 independent coin bits per sample",
+    "value_mapping": "6+back_count; 6/9 moving",
+    "redraw_or_selection": false,
+    "calendar": "synthetic legal month branch and day ganzhi"
+  },
+  "samples": [
+    {
+      "id": "RD01",
+      "coins_bottom_up": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "money",
+        "relationship": "自己",
+        "question": "测试情境：本人本月内能否收回一笔已到期借款？",
+        "time_scope": "本月内",
+        "input_mode": "lines",
+        "lines": [
+          6,
+          6,
+          6,
+          8,
+          8,
+          8
+        ],
+        "month_branch": "未",
+        "day_ganzhi": "戊戌",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD02",
+      "coins_bottom_up": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "business",
+        "relationship": "自己",
+        "question": "测试情境：本人计划在三个月内开展一项小商品交易，此次交易是否有利？",
+        "time_scope": "三个月内",
+        "input_mode": "lines",
+        "lines": [
+          8,
+          8,
+          6,
+          8,
+          7,
+          8
+        ],
+        "month_branch": "辰",
+        "day_ganzhi": "癸酉",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD03",
+      "coins_bottom_up": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "input": {
+        "category": "career",
+        "relationship": "父母",
+        "question": "测试情境：子女代问父亲近期能否获重新任用？",
+        "time_scope": "近期",
+        "input_mode": "lines",
+        "lines": [
+          9,
+          8,
+          7,
+          7,
+          8,
+          8
+        ],
+        "month_branch": "丑",
+        "day_ganzhi": "丁巳",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD04",
+      "coins_bottom_up": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "career",
+        "relationship": "自己",
+        "question": "测试情境：本人参加本次考试能否获得所求资格？",
+        "time_scope": "本次考试",
+        "input_mode": "lines",
+        "lines": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          9
+        ],
+        "month_branch": "午",
+        "day_ganzhi": "壬寅",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD05",
+      "coins_bottom_up": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "input": {
+        "category": "study",
+        "relationship": "自己",
+        "study_purpose": "百工技艺",
+        "question": "测试情境：本人学习一门手艺，用它谋生是否有利？",
+        "time_scope": "半年内",
+        "input_mode": "lines",
+        "lines": [
+          7,
+          9,
+          7,
+          8,
+          8,
+          8
+        ],
+        "month_branch": "午",
+        "day_ganzhi": "乙巳",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD06",
+      "coins_bottom_up": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "input": {
+        "category": "study",
+        "relationship": "子女",
+        "study_purpose": "延师",
+        "question": "测试情境：父亲为孩子选择这位老师，从师是否有益？",
+        "time_scope": "本学期",
+        "input_mode": "lines",
+        "lines": [
+          7,
+          7,
+          7,
+          8,
+          6,
+          7
+        ],
+        "month_branch": "午",
+        "day_ganzhi": "乙酉",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD07",
+      "coins_bottom_up": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "marriage",
+        "relationship": "妻子",
+        "question": "测试情境：男方问与所求配偶的这次婚事能否成？",
+        "time_scope": "半年内",
+        "input_mode": "lines",
+        "lines": [
+          6,
+          8,
+          8,
+          8,
+          8,
+          9
+        ],
+        "month_branch": "申",
+        "day_ganzhi": "己亥",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD08",
+      "coins_bottom_up": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "input": {
+        "category": "travel",
+        "relationship": "自己",
+        "question": "测试情境：本人此次陆路出行是否顺利？",
+        "time_scope": "本次出行",
+        "input_mode": "lines",
+        "lines": [
+          9,
+          7,
+          7,
+          7,
+          8,
+          7
+        ],
+        "month_branch": "申",
+        "day_ganzhi": "乙巳",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD09",
+      "coins_bottom_up": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "input": {
+        "category": "traveler",
+        "relationship": "子女",
+        "question": "测试情境：本人问在外的子女近期能否归来，只问归期。",
+        "time_scope": "近期",
+        "input_mode": "lines",
+        "lines": [
+          7,
+          6,
+          8,
+          7,
+          7,
+          7
+        ],
+        "month_branch": "未",
+        "day_ganzhi": "乙亥",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD10",
+      "coins_bottom_up": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "input": {
+        "category": "weather",
+        "relationship": "自己",
+        "use_relative": "父母",
+        "question": "测试情境：本地近期能否有雨，只问雨而不问晴风。",
+        "time_scope": "近日",
+        "input_mode": "lines",
+        "lines": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          6
+        ],
+        "month_branch": "戌",
+        "day_ganzhi": "丁亥",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD11",
+      "coins_bottom_up": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "home",
+        "relationship": "自己",
+        "question": "测试情境：本人购买这所住宅能否办成，只问房屋交易。",
+        "time_scope": "一个月内",
+        "input_mode": "lines",
+        "lines": [
+          8,
+          6,
+          6,
+          8,
+          7,
+          9
+        ],
+        "month_branch": "未",
+        "day_ganzhi": "戊戌",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    },
+    {
+      "id": "RD12",
+      "coins_bottom_up": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "input": {
+        "category": "family",
+        "relationship": "兄弟姐妹",
+        "question": "测试情境：本人问兄长这次所办之事能否顺利，只问兄长。",
+        "time_scope": "本次事情",
+        "input_mode": "lines",
+        "lines": [
+          9,
+          8,
+          6,
+          8,
+          8,
+          9
+        ],
+        "month_branch": "丑",
+        "day_ganzhi": "丙戌",
+        "details": "完全虚构的随机测试背景；月日为合法干支合成输入，不对应用户实际起卦。"
+      }
+    }
+  ]
+}

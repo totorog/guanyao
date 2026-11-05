@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>本机接口说明 · 增删卜易</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><div class="intro"><h1>本机接口说明</h1><p><a href="/">返回网页工具</a> · <a href="/openapi.json">完整接口定义 JSON</a></p><p>所有写入请求使用 JSON，须带 X-Local-Client: zsby；网页来源须与运行地址相同。排盘允许背景不齐，完整解卦先检查所问、人物关系、目的及日月信息。</p></div>
+<div class="panel"><table><tr><th>接口</th><th>说明</th></tr>
+<tr><td>POST /api/chart</td><td>输入 lines（初到上六个6/7/8/9），或 input_mode=hexagram、hexagram、moving（动爻位置数组）。可另提供coin_cast对象：results为六个三字正反串，back_face为正或反。原始记录必须与lines逐次换算一致，否则拒绝保存。返回本卦、变卦、纳甲六亲、世应、六神、日月、空破飞伏、动变与取用候选。</td></tr>
+<tr><td>POST /api/chart/sources</td><td>使用同一排盘输入，只读返回本卦/变卦八卦全图原印字、PDF位置、校读差异及六状态完全相同的书例；书例日月、原页文本区间和后续复占另列。display_only=true，此资料不修改AI/evidence/计算，不新增历史。即使背景未齐也可核对原图。</td></tr>
+<tr><td>POST /api/codex/prepare</td><td>可选开发者入口：检查背景、计算卦盘及检索原书资料，保存待当前Codex会话解释的记录。不读取模型密钥，不自动调用独立API。状态awaiting_codex时，在当前对话发送“解释最新待解卦象”；解释导入后，原记录状态codex_completed及completed_record_id指向完整结果。</td></tr>
+<tr><td>POST /api/interpret</td><td>同上，另填 question、category、必要 relationship、study_purpose、illness_phase、time_scope、details。datetime 为上海公历时间；month_branch、day_ganzhi 可覆盖换算。返回状态、已计算卦盘及可用时的 AI 综合判断，保存历史。</td></tr>
+<tr><td>GET /api/meta</td><td>本程序身份、类别、64卦选项和知识库版本。</td></tr>
+<tr><td>GET /api/knowledge?q=月破&amp;scope=main</td><td>范围 all/main/appendix/rejected/cases。cases 查询独立印刷卦盘。也可用条目ID检索。</td></tr>
+<tr><td>GET /api/knowledge/{id}</td><td>规则R、章节C、附录A、原文日期语境E、完整卦盘P或教学盘D。每项可回查原页。</td></tr>
+<tr><td>GET /api/page/{page}</td><td>205页原文、图像地址、原PDF对应页链接。</td></tr>
+<tr><td>GET /settings</td><td>可直接打开的模型API配置页面；网页入口与本机服务使用同一端口，端口可通过启动参数 --port 指定。</td></tr>
+<tr><td>GET /api/settings</td><td>读取服务地址、模型及是否有密钥；不回显密钥。</td></tr>
+<tr><td>POST /api/settings/test</td><td>使用已保存配置发送固定短消息测试连接，不发卦象或历史。返回ok/status/message/model，不回显密钥；可能消耗少量服务额度。</td></tr>
+<tr><td>POST /api/settings</td><td>base_url、model、api_key。密钥留空保留，clear_key=true清除。后端保存于权限600文件。</td></tr>
+<tr><td>GET /api/history</td><td>按时间列出解卦记录。</td></tr>
+<tr><td>GET /api/history/{id}</td><td>读取输入、计算事实、引用、模型结果和版本；只读附加chart_sources原文展示资料，包含独立原文索引版本，不改写旧数据库记录及AI对象。</td></tr>
+<tr><td>GET /api/history/{id}/export/md 或 json</td><td>下载可复查的Markdown或JSON，含原始投掷、AI原解释和新增卦象原文出处。</td></tr></table></div>
+<div class="panel"><h2>最小排盘输入示例</h2><pre>{"lines":[7,7,7,7,7,9],"question":"本次求财","category":"money","relationship":"自己","month_branch":"寅","day_ganzhi":"甲子"}</pre><p>默认使用用户自行配置的兼容API自动解卦。API尚未配置时返回 model_not_configured 并保留卦盘。资料或依据校验失败时同样保留计算事实，可修改背景或重试。</p></div></main></body></html>

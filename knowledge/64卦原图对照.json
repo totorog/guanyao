@@ -1,0 +1,8139 @@
+{
+  "provenance": "仅独立抽取PDF9–12八卦全图的原字/阴阳符号/世应；已在全文阅读时逐行查看原图。校读仅采用本PDF17–18正文明确纳甲规则，另列原字与理由。没有导入排盘算法。",
+  "hexagrams": [
+    {
+      "name": "乾为天",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财寅木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财寅木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天风姤",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母丑土 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙亥水 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅                 "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅                 "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母丑土 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙亥水 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅                 "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅                 "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天山遁",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅             "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅        "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅             "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅        "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天地否",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅    ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅    ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟申金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风地观",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅▅▅▅            "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅▅▅▅            "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山地剥",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅    ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅    ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅▅▅▅        "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅    ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅    ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母戌土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅    ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅▅▅▅        "
+        }
+      ],
+      "editorial_notes": [
+        "PDF9上爻印妻财卯木；PDF17艮外卦纳戌子寅，校读为妻财寅木；原字保留。"
+      ]
+    },
+    {
+      "name": "火地晋",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅   ▅▅      "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅        "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财卯木 ▅▅   ▅▅      "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅        "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火天大有",
+      "palace": "乾",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "妻财寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "父母辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母未土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼巳火 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "坎为水",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "妻财午火 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅      ▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "妻财午火 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅      ▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水泽节",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财巳火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙卯木 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼丑土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅    ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅        ▅▅     "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财巳火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "子孙卯木 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼丑土 ▅▅        ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅    ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅        "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅        ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水雷屯",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟子水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "子孙寅木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼辰土 ▅▅   ▅▅      "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅   ▅▅      "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟子水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "子孙寅木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼辰土 ▅▅   ▅▅      "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅     ▅▅      "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅   ▅▅      "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水火既济",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼丑土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅    ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼丑土 ▅▅    ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 9,
+          "raw": "兄弟亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "父母申金 ▅▅    ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 9,
+          "raw": "官鬼戌土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 9,
+          "raw": "兄弟子水 ▅▅    ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽火革",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼未土 ▅▅      ▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼未土 ▅▅      ▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷火丰",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财午火 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "父母申金 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼戌土 ▅▅   ▅▅   "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财午火 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "父母",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "父母申金 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼戌土 ▅▅   ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地火明夷",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地水师",
+      "palace": "坎",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼辰土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼辰土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟亥水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母酉金 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "艮为山",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山火贲",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财亥水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅              "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财亥水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅              "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山天大畜",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山泽损",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财子水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火泽睽",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅            "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅            "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天泽履",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅▅▅▅     "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟戌土 ▅▅▅▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风泽中孚",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风山渐",
+      "palace": "艮",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母午火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "子孙申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "震为雷",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅      ▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅      ▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷地豫",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙巳火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟卯木 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅       ▅▅   "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙巳火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟卯木 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅       ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷水解",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷风恒",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "子孙午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地风升",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅      ▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅      ▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水风井",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅   ▅▅   "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼申金 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财戌土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅   ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽风大过",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽雷随",
+      "palace": "震",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "兄弟寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 10,
+          "raw": "妻财辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 10,
+          "raw": "官鬼酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 10,
+          "raw": "妻财未土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "巽为风",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风天小畜",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅              "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅              "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风火家人",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风雷益",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟卯木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天雷无妄",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅▅▅▅            "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅▅▅▅            "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火雷噬嗑",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅     "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财未土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙巳火 ▅▅▅▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山雷颐",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财辰土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山风蛊",
+      "palace": "巽",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财戌土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母子水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟寅木 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "离为火",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火山旅",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财申金 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅              "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "妻财",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财申金 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅              "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火风鼎",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "子孙",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼亥水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "火水未济",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "山水蒙",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼子水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅▅▅▅            "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼子水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅▅▅▅            "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "风水涣",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母卯木 ▅▅▅▅▅     "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟巳火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母卯木 ▅▅▅▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天水讼",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财申金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅▅▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财申金 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅▅▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "天火同人",
+      "palace": "离",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "未",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅▅▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙未土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙戌土 ▅▅▅▅▅ 应"
+        }
+      ],
+      "editorial_notes": [
+        "PDF11同人栏印内寅辰午、外未巳戌，部分六亲随之异常；PDF17离内卯丑亥、乾外午申戌及PDF18六亲规则校读。原图阴阳世应保留。"
+      ]
+    },
+    {
+      "name": "坤为地",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅      ▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟未土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅      ▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地雷复",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼寅木 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅       ▅▅   "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼寅木 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅       ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地泽临",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "父母巳火 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地天泰",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "官鬼寅木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟丑土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅   ▅▅"
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷天大壮",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "父母午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅      ▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "父母午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅      ▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽天夬",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟未土 ▅▅   ▅▅   "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "妻财",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财亥水 ▅▅▅▅▅              "
+        },
+        {
+          "relative": "子孙",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙酉金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟未土 ▅▅   ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水天需",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "妻财子水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "寅",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼寅木 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟辰土 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水地比",
+      "palace": "坤",
+      "rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母巳火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "兄弟",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟未土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母巳火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 11,
+          "raw": "官鬼卯木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "子孙申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 11,
+          "raw": "兄弟戌土 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 11,
+          "raw": "妻财子水 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "兑为泽",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅      ▅▅ 世"
+        }
+      ],
+      "shi": 6,
+      "ying": 3,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅      ▅▅ 世"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽水困",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅       ▅▅   "
+        }
+      ],
+      "shi": 1,
+      "ying": 4,
+      "bits": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "妻财",
+          "branch": "寅",
+          "element": "木",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅       ▅▅   "
+        }
+      ],
+      "editorial_notes": [
+        "PDF12初爻印妻财卯木；PDF17坎内卦纳寅辰午，校读为妻财寅木；原字保留。"
+      ]
+    },
+    {
+      "name": "泽地萃",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 2,
+      "ying": 5,
+      "bits": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅         "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅ 应"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "泽山咸",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅   ▅▅"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "未",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母未土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "水山蹇",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙子水 ▅▅      ▅▅       "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅      ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅      ▅▅       "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅      ▅▅ 世"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅▅▅▅            "
+        },
+        {
+          "relative": "子孙",
+          "branch": "子",
+          "element": "水",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "子孙子水 ▅▅      ▅▅       "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "地山谦",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅   ▅▅   "
+        }
+      ],
+      "shi": 5,
+      "ying": 2,
+      "bits": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅       ▅▅   "
+        },
+        {
+          "relative": "子孙",
+          "branch": "亥",
+          "element": "水",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "子孙亥水 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "酉",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟酉金 ▅▅   ▅▅   "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷山小过",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅   ▅▅     "
+        }
+      ],
+      "shi": 4,
+      "ying": 1,
+      "bits": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "父母",
+          "branch": "辰",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母辰土 ▅▅   ▅▅ 应"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅▅▅▅       "
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅▅▅▅ 世"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅   ▅▅     "
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅   ▅▅     "
+        }
+      ],
+      "editorial_notes": []
+    },
+    {
+      "name": "雷泽归妹",
+      "palace": "兑",
+      "rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "shi": 3,
+      "ying": 6,
+      "bits": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "checked_rows_bottom_up": [
+        {
+          "relative": "官鬼",
+          "branch": "巳",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼巳火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "妻财",
+          "branch": "卯",
+          "element": "木",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "妻财卯木 ▅▅▅▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "丑",
+          "element": "土",
+          "yang": 0,
+          "mark": "世",
+          "pdf_page": 12,
+          "raw": "父母丑土 ▅▅   ▅▅ 世"
+        },
+        {
+          "relative": "官鬼",
+          "branch": "午",
+          "element": "火",
+          "yang": 1,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "官鬼午火 ▅▅▅▅▅"
+        },
+        {
+          "relative": "兄弟",
+          "branch": "申",
+          "element": "金",
+          "yang": 0,
+          "mark": "",
+          "pdf_page": 12,
+          "raw": "兄弟申金 ▅▅   ▅▅"
+        },
+        {
+          "relative": "父母",
+          "branch": "戌",
+          "element": "土",
+          "yang": 0,
+          "mark": "应",
+          "pdf_page": 12,
+          "raw": "父母戌土 ▅▅   ▅▅ 应"
+        }
+      ],
+      "editorial_notes": []
+    }
+  ]
+}

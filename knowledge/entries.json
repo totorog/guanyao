@@ -1,0 +1,6916 @@
+{
+  "version": "zsby-205-v1.2",
+  "source_sha256": "e27e681606259795473ade644607663ac324183b00cc8f0b2fd2573ed29062e5",
+  "total_pages": 205,
+  "reading_status": "complete",
+  "cards": [
+    {
+      "id": "R001",
+      "title": "先限定所问之事",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "明确对象、目的、期限和人物关系；安危、归期、胎性、产期、全家各人等宜分问。",
+      "conditions": "每次完整解卦前。",
+      "exceptions": "卦例有兼见或报远事，但不能据此自行改换用户题目。",
+      "tags": [
+        "取用",
+        "背景",
+        "分占"
+      ],
+      "sources": [
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        },
+        {
+          "pdf_page": 84,
+          "book_page": 83
+        },
+        {
+          "pdf_page": 85,
+          "book_page": 84
+        },
+        {
+          "pdf_page": 86,
+          "book_page": 85
+        },
+        {
+          "pdf_page": 87,
+          "book_page": 86
+        },
+        {
+          "pdf_page": 168,
+          "book_page": 167
+        },
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        },
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        }
+      ],
+      "related_cases": [
+        "E0058",
+        "E0143",
+        "E0144",
+        "E0145",
+        "E0146",
+        "E0147",
+        "E0148",
+        "E0149",
+        "E0150",
+        "E0151",
+        "E0152",
+        "E0335",
+        "E0336",
+        "E0337",
+        "E0338",
+        "E0339",
+        "E0389",
+        "E0390"
+      ]
+    },
+    {
+      "id": "R002",
+      "title": "三钱六掷与爻序",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "六次自初爻向上爻记录；0背纯字交为6，1背单为7，2背拆为8，3背重为9；6/9动而阴阳互换。",
+      "conditions": "三枚铜钱法。",
+      "exceptions": "正背定义须用户明确，不能把钱面混用；祈祝只是书中资料。",
+      "tags": [
+        "起卦",
+        "爻序"
+      ],
+      "sources": [
+        {
+          "pdf_page": 8,
+          "book_page": 7
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "R003",
+      "title": "八宫与世应",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "本宫八卦次序：本宫、一世、二世、三世、四世、五世、游魂、归魂；世在6、1、2、3、4、5、4、3，应隔三位。",
+      "conditions": "按原图六爻阴阳确定本卦。",
+      "exceptions": "",
+      "tags": [
+        "八宫",
+        "世应",
+        "游魂",
+        "归魂"
+      ],
+      "sources": [
+        {
+          "pdf_page": 9,
+          "book_page": 8
+        },
+        {
+          "pdf_page": 10,
+          "book_page": 9
+        },
+        {
+          "pdf_page": 11,
+          "book_page": 10
+        },
+        {
+          "pdf_page": 12,
+          "book_page": 11
+        },
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "R004",
+      "title": "纳甲装卦",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "按上下经卦分别纳干支；五行随地支，六亲随本卦所属宫五行。",
+      "conditions": "本卦与变卦装盘。",
+      "exceptions": "附录浑天口诀由A003独立记录，本条依据正文。",
+      "tags": [
+        "纳甲",
+        "装卦",
+        "六亲"
+      ],
+      "sources": [
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        },
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "R005",
+      "title": "变爻六亲从本宫",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "变卦地支虽按变卦上下经卦排，变爻六亲必须以本卦宫五行确定。",
+      "conditions": "所有变爻。",
+      "exceptions": "不能以变卦自身宫给变爻六亲重定。",
+      "tags": [
+        "变爻",
+        "六亲",
+        "本宫"
+      ],
+      "sources": [
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "R006",
+      "title": "自占与代占取用",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "自占身命、安危取世；父师文书房屋舟车取父，财物妻取财，功名丈夫取官，兄弟取兄，子嗣侄甥门徒六畜取子；疏者应。",
+      "conditions": "先明确对象和关系。",
+      "exceptions": "问职业技能与问官职、问疾病与问医生、问安危与问归期不可同套。表兄弟等疏亲有应用例。",
+      "tags": [
+        "用神",
+        "人物关系"
+      ],
+      "sources": [
+        {
+          "pdf_page": 16,
+          "book_page": 15
+        },
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        },
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        },
+        {
+          "pdf_page": 84,
+          "book_page": 83
+        },
+        {
+          "pdf_page": 85,
+          "book_page": 84
+        }
+      ],
+      "related_cases": [
+        "E0058",
+        "E0143",
+        "E0144",
+        "E0145",
+        "E0146"
+      ]
+    },
+    {
+      "id": "R007",
+      "title": "用神两现保留候选",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "两现通常取动或旺；结合来意、空破、应期选用。",
+      "conditions": "同六亲两爻或以上。",
+      "exceptions": "空破之爻仍可能承载应期，不得一律舍空破取不空。",
+      "tags": [
+        "两现",
+        "用神",
+        "旬空",
+        "月破"
+      ],
+      "sources": [
+        {
+          "pdf_page": 16,
+          "book_page": 15
+        },
+        {
+          "pdf_page": 64,
+          "book_page": 63
+        },
+        {
+          "pdf_page": 65,
+          "book_page": 64
+        }
+      ],
+      "related_cases": [
+        "E0099",
+        "E0100",
+        "E0101",
+        "E0102"
+      ]
+    },
+    {
+      "id": "R008",
+      "title": "元忌仇是相对用神",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "生用为元，克用为忌，克元且生忌为仇；同一六亲的喜忌随用神改变。",
+      "conditions": "已有明确用神。",
+      "exceptions": "官鬼不恒凶、子孙不恒吉；无根用不因元旺便必得救。",
+      "tags": [
+        "元神",
+        "忌神",
+        "仇神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 19,
+          "book_page": 18
+        },
+        {
+          "pdf_page": 20,
+          "book_page": 19
+        },
+        {
+          "pdf_page": 21,
+          "book_page": 20
+        }
+      ],
+      "related_cases": [
+        "E0001",
+        "E0002",
+        "E0003",
+        "E0004",
+        "E0005"
+      ]
+    },
+    {
+      "id": "R009",
+      "title": "忌元同动连续相生",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "忌元同动可能贪生转生元而元生用，须按作用链分析。",
+      "conditions": "动爻有效且元用有承受生扶条件。",
+      "exceptions": "仇神动伤元、合绊、回克等可截断生路。",
+      "tags": [
+        "生克",
+        "元神",
+        "忌神",
+        "多爻"
+      ],
+      "sources": [
+        {
+          "pdf_page": 20,
+          "book_page": 19
+        },
+        {
+          "pdf_page": 22,
+          "book_page": 21
+        },
+        {
+          "pdf_page": 68,
+          "book_page": 67
+        },
+        {
+          "pdf_page": 154,
+          "book_page": 153
+        }
+      ],
+      "related_cases": [
+        "E0002",
+        "E0003",
+        "E0005",
+        "E0006",
+        "E0007",
+        "E0008",
+        "E0104",
+        "E0105",
+        "E0309",
+        "E0310",
+        "E0311",
+        "E0312"
+      ]
+    },
+    {
+      "id": "R010",
+      "title": "四处影响与日月同权",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "日辰、月建、明动暗动、本位变爻为主要影响处；日月各有生克冲合之权。",
+      "conditions": "旺衰和动变分析。",
+      "exceptions": "不得简单按支持爻数量或分数表决，月旺仍可受多个动克。",
+      "tags": [
+        "日月",
+        "旺衰",
+        "动变"
+      ],
+      "sources": [
+        {
+          "pdf_page": 15,
+          "book_page": 14
+        },
+        {
+          "pdf_page": 25,
+          "book_page": 24
+        },
+        {
+          "pdf_page": 28,
+          "book_page": 27
+        },
+        {
+          "pdf_page": 29,
+          "book_page": 28
+        },
+        {
+          "pdf_page": 71,
+          "book_page": 70
+        }
+      ],
+      "related_cases": [
+        "E0011",
+        "E0017",
+        "E0018",
+        "E0019",
+        "E0020",
+        "E0110",
+        "E0111",
+        "E0112",
+        "E0113"
+      ]
+    },
+    {
+      "id": "R011",
+      "title": "动静作用范围",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "明动可生克静，静不克动；全静卦旺爻可作用衰爻。日月可及动静飞伏变。",
+      "conditions": "区分动静与有效性。",
+      "exceptions": "不能把安静爻当发动强行克他爻。",
+      "tags": [
+        "动静",
+        "生克"
+      ],
+      "sources": [
+        {
+          "pdf_page": 23,
+          "book_page": 22
+        },
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        },
+        {
+          "pdf_page": 25,
+          "book_page": 24
+        }
+      ],
+      "related_cases": [
+        "E0008",
+        "E0009",
+        "E0010",
+        "E0011"
+      ]
+    },
+    {
+      "id": "R012",
+      "title": "变爻只作用本位动爻",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "变爻回头生克冲合其本位动爻，不横向生克本卦其他爻；本卦其他爻也不生克变爻。",
+      "conditions": "分析变爻。",
+      "exceptions": "日月可作用变爻；不可拿全变卦静位的六亲拼横向救援局。",
+      "tags": [
+        "变爻",
+        "回头生",
+        "回头克"
+      ],
+      "sources": [
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        },
+        {
+          "pdf_page": 74,
+          "book_page": 73
+        },
+        {
+          "pdf_page": 149,
+          "book_page": 148
+        },
+        {
+          "pdf_page": 179,
+          "book_page": 178
+        }
+      ],
+      "related_cases": [
+        "E0010",
+        "E0118",
+        "E0119",
+        "E0120",
+        "E0302",
+        "E0303",
+        "E0304",
+        "E0361",
+        "E0362"
+      ]
+    },
+    {
+      "id": "R013",
+      "title": "四时旺相与余气",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "寅卯木旺火相；巳午火旺土相；申酉金旺水相；亥子水旺木相；辰未戌丑土旺金相，辰木、未火、丑水有余气。",
+      "conditions": "月建已知。",
+      "exceptions": "季节描述不替代日扶、动扶、回克等综合判断。",
+      "tags": [
+        "月建",
+        "旺相",
+        "余气"
+      ],
+      "sources": [
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        },
+        {
+          "pdf_page": 25,
+          "book_page": 24
+        }
+      ],
+      "related_cases": [
+        "E0010",
+        "E0011"
+      ]
+    },
+    {
+      "id": "R014",
+      "title": "暗动与日破",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "有气安静爻逢日冲为暗动；衰弱无扶静爻逢冲为日破。",
+      "conditions": "静爻日冲。",
+      "exceptions": "月衰而得日扶等仍可有气，无法判定时保留两种条件，不机械按季节定暗动。",
+      "tags": [
+        "暗动",
+        "日破",
+        "日冲"
+      ],
+      "sources": [
+        {
+          "pdf_page": 28,
+          "book_page": 27
+        },
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        }
+      ],
+      "related_cases": [
+        "E0017",
+        "E0018",
+        "E0042",
+        "E0043",
+        "E0044"
+      ]
+    },
+    {
+      "id": "R015",
+      "title": "月破待实合与出月",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算＋综合解读",
+      "rule": "月建冲爻为月破；动破、变破、有扶之破可候填实、合破、出月有效。",
+      "conditions": "月冲本伏变爻。",
+      "exceptions": "休囚静而无扶可底破；不能把所有月破永久删除。",
+      "tags": [
+        "月破",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 49,
+          "book_page": 48
+        },
+        {
+          "pdf_page": 50,
+          "book_page": 49
+        }
+      ],
+      "related_cases": [
+        "E0059",
+        "E0060",
+        "E0061",
+        "E0062"
+      ]
+    },
+    {
+      "id": "R016",
+      "title": "旬空六旬",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "甲子戌亥、甲戌申酉、甲申午未、甲午辰巳、甲辰寅卯、甲寅子丑。",
+      "conditions": "合法六十甲子日。",
+      "exceptions": "",
+      "tags": [
+        "旬空"
+      ],
+      "sources": [
+        {
+          "pdf_page": 44,
+          "book_page": 43
+        }
+      ],
+      "related_cases": [
+        "E0052",
+        "E0053",
+        "E0054"
+      ]
+    },
+    {
+      "id": "R017",
+      "title": "旬空有气待时",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "旺动旬空、动化空仍可候出旬、冲空、填实；旬内暂不实。",
+      "conditions": "空爻须察旺衰动变。",
+      "exceptions": "衰弱无根真空；空避凶旧说被删；近病空有特殊规则。",
+      "tags": [
+        "旬空",
+        "应期",
+        "真空"
+      ],
+      "sources": [
+        {
+          "pdf_page": 44,
+          "book_page": 43
+        },
+        {
+          "pdf_page": 45,
+          "book_page": 44
+        },
+        {
+          "pdf_page": 46,
+          "book_page": 45
+        },
+        {
+          "pdf_page": 73,
+          "book_page": 72
+        }
+      ],
+      "related_cases": [
+        "E0052",
+        "E0053",
+        "E0054",
+        "E0055",
+        "E0056",
+        "E0057",
+        "E0116",
+        "E0117",
+        "E0118"
+      ]
+    },
+    {
+      "id": "R018",
+      "title": "六合作用依动静",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "静合起，动逢日月合可能绊，二动相合与动化合须分别辨，合绊候冲开。",
+      "conditions": "子丑寅亥卯戌辰酉巳申午未。",
+      "exceptions": "贪合可暂不生克用；六合卦名不等于一切吉。 六冲变六合另见R072：PDF32有不看用神竟以吉断的特例，与PDF31总则须分列。",
+      "tags": [
+        "六合",
+        "合绊",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 30,
+          "book_page": 29
+        },
+        {
+          "pdf_page": 31,
+          "book_page": 30
+        },
+        {
+          "pdf_page": 32,
+          "book_page": 31
+        },
+        {
+          "pdf_page": 68,
+          "book_page": 67
+        }
+      ],
+      "related_cases": [
+        "E0020",
+        "E0021",
+        "E0022",
+        "E0023",
+        "E0024",
+        "E0025",
+        "E0026",
+        "E0027",
+        "E0028",
+        "E0104",
+        "E0105"
+      ]
+    },
+    {
+      "id": "R019",
+      "title": "三合成局有条件",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "申子辰水、巳酉丑金、寅午戌火、亥卯未木；三动、两动一静，初三或四六动变可成，缺项可待日月补。",
+      "conditions": "需核对发动、暗动、变爻归属。",
+      "exceptions": "三静齐全不自动成局；空破墓须实、冲；不可任拼本变各静爻成局。",
+      "tags": [
+        "三合",
+        "多爻",
+        "旬空",
+        "月破"
+      ],
+      "sources": [
+        {
+          "pdf_page": 33,
+          "book_page": 32
+        },
+        {
+          "pdf_page": 34,
+          "book_page": 33
+        },
+        {
+          "pdf_page": 35,
+          "book_page": 34
+        }
+      ],
+      "related_cases": [
+        "E0028",
+        "E0029",
+        "E0030",
+        "E0031",
+        "E0032",
+        "E0033",
+        "E0034",
+        "E0035",
+        "E0036"
+      ]
+    },
+    {
+      "id": "R020",
+      "title": "六冲作用随事与旺衰",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "子午丑未寅申卯酉辰戌巳亥冲；用旺冲未必坏，衰用受冲不利；凶事冲散可喜。",
+      "conditions": "区分爻冲和六冲卦。",
+      "exceptions": "近病久病另论；六合变冲多不久，冲变合先散后聚。 六冲变六合另见R072：PDF32有不看用神竟以吉断的特例，与PDF31总则须分列。",
+      "tags": [
+        "六冲",
+        "冲合"
+      ],
+      "sources": [
+        {
+          "pdf_page": 34,
+          "book_page": 33
+        },
+        {
+          "pdf_page": 36,
+          "book_page": 35
+        },
+        {
+          "pdf_page": 37,
+          "book_page": 36
+        },
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        },
+        {
+          "pdf_page": 32,
+          "book_page": 31
+        }
+      ],
+      "related_cases": [
+        "E0030",
+        "E0031",
+        "E0032",
+        "E0033",
+        "E0036",
+        "E0037",
+        "E0038",
+        "E0039",
+        "E0040",
+        "E0041",
+        "E0042",
+        "E0356"
+      ]
+    },
+    {
+      "id": "R021",
+      "title": "三刑只作有条件参考",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "寅巳申、子卯、丑戌未及自刑有列；多数附生克判断，保留独验卦例。",
+      "conditions": "已看生克、用神。",
+      "exceptions": "各处表述力度有差异，不能见刑即凶。",
+      "tags": [
+        "三刑"
+      ],
+      "sources": [
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        },
+        {
+          "pdf_page": 79,
+          "book_page": 78
+        }
+      ],
+      "related_cases": [
+        "E0042",
+        "E0043",
+        "E0044",
+        "E0129",
+        "E0130"
+      ]
+    },
+    {
+      "id": "R022",
+      "title": "六害删不用",
+      "kind": "rule",
+      "role": "rejected",
+      "automation": "不启用",
+      "rule": "作者认为六害不验，正文删之。",
+      "conditions": "默认正文规则。",
+      "exceptions": "",
+      "tags": [
+        "六害"
+      ],
+      "sources": [
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        }
+      ],
+      "related_cases": [
+        "E0042",
+        "E0043",
+        "E0044"
+      ]
+    },
+    {
+      "id": "R023",
+      "title": "生旺墓绝四项",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算＋综合解读",
+      "rule": "正文取长生帝旺墓绝四项；金巳酉丑寅、木亥卯未申、火寅午戌亥、水土申子辰巳。",
+      "conditions": "四项按爻五行与日支/有效动变论。",
+      "exceptions": "须逐项核对PDF47例外：金得旺相或日月动爻生扶，遇巳可论长生；金休囚无气而巳午火多则论克不论生。金墓丑若未冲或土多生金，论生不论墓。土休囚无气遇巳方论绝；土旺相或得生扶，巳火反生土，论生不论绝。巳火遇寅长生而又见申三刑，论刑不论生。其余墓绝亦须辨有气无气；不用其余八项硬断。",
+      "tags": [
+        "长生",
+        "帝旺",
+        "墓",
+        "绝"
+      ],
+      "sources": [
+        {
+          "pdf_page": 46,
+          "book_page": 45
+        },
+        {
+          "pdf_page": 47,
+          "book_page": 46
+        }
+      ],
+      "related_cases": [
+        "E0056",
+        "E0057",
+        "E0058"
+      ]
+    },
+    {
+      "id": "R024",
+      "title": "三墓与冲开",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "入日墓、动墓、化墓三种；有气用墓可候冲墓、冲用。",
+      "conditions": "有有效墓关系。",
+      "exceptions": "无气无根不能仅等冲墓称有救，官世等随所问而异。",
+      "tags": [
+        "入墓",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 47,
+          "book_page": 46
+        },
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        },
+        {
+          "pdf_page": 71,
+          "book_page": 70
+        },
+        {
+          "pdf_page": 75,
+          "book_page": 74
+        }
+      ],
+      "related_cases": [
+        "E0057",
+        "E0058",
+        "E0110",
+        "E0111",
+        "E0112",
+        "E0113",
+        "E0120",
+        "E0121",
+        "E0122"
+      ]
+    },
+    {
+      "id": "R025",
+      "title": "伏神来自本宫首卦",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算＋综合解读",
+      "rule": "所需六亲不现，先查日月和有效变爻，再按本宫首卦同爻位寻伏。",
+      "conditions": "缺用六亲。",
+      "exceptions": "不能取其他宫、互卦或干化补伏；伏衰无气不可强用。",
+      "tags": [
+        "飞伏",
+        "伏神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 50,
+          "book_page": 49
+        },
+        {
+          "pdf_page": 51,
+          "book_page": 50
+        },
+        {
+          "pdf_page": 52,
+          "book_page": 51
+        },
+        {
+          "pdf_page": 53,
+          "book_page": 52
+        },
+        {
+          "pdf_page": 54,
+          "book_page": 53
+        }
+      ],
+      "related_cases": [
+        "E0060",
+        "E0061",
+        "E0062",
+        "E0063",
+        "E0064",
+        "E0065",
+        "E0066",
+        "E0067",
+        "E0068",
+        "E0069",
+        "E0070"
+      ]
+    },
+    {
+      "id": "R026",
+      "title": "飞伏生克与释放",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "飞生伏得助，伏生飞泄气，飞克伏受制；飞空破或被日月冲可使伏出。",
+      "conditions": "伏有气并检查飞。",
+      "exceptions": "伏空也可候实，不是一律无用。",
+      "tags": [
+        "飞伏",
+        "飞神",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 51,
+          "book_page": 50
+        },
+        {
+          "pdf_page": 52,
+          "book_page": 51
+        },
+        {
+          "pdf_page": 53,
+          "book_page": 52
+        },
+        {
+          "pdf_page": 54,
+          "book_page": 53
+        }
+      ],
+      "related_cases": [
+        "E0062",
+        "E0063",
+        "E0064",
+        "E0065",
+        "E0066",
+        "E0067",
+        "E0068",
+        "E0069",
+        "E0070"
+      ]
+    },
+    {
+      "id": "R027",
+      "title": "进退神地支表",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算＋综合解读",
+      "rule": "进为亥子、寅卯、巳午、申酉、丑辰、辰未、未戌；逆向为退。",
+      "conditions": "本位动变同五行所列地支。",
+      "exceptions": "本PDF表未列戌丑，不擅自补环。旺进近期、休进待旺；旺退近不退，衰退或远期退，空破待实。",
+      "tags": [
+        "进神",
+        "退神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 54,
+          "book_page": 53
+        },
+        {
+          "pdf_page": 55,
+          "book_page": 54
+        },
+        {
+          "pdf_page": 56,
+          "book_page": 55
+        },
+        {
+          "pdf_page": 57,
+          "book_page": 56
+        },
+        {
+          "pdf_page": 58,
+          "book_page": 57
+        },
+        {
+          "pdf_page": 59,
+          "book_page": 58
+        },
+        {
+          "pdf_page": 60,
+          "book_page": 59
+        }
+      ],
+      "related_cases": [
+        "E0068",
+        "E0069",
+        "E0070",
+        "E0071",
+        "E0072",
+        "E0073",
+        "E0074",
+        "E0075",
+        "E0076",
+        "E0077",
+        "E0078",
+        "E0079",
+        "E0080",
+        "E0081",
+        "E0082",
+        "E0083",
+        "E0084",
+        "E0085",
+        "E0086",
+        "E0087",
+        "E0088",
+        "E0089",
+        "E0090"
+      ]
+    },
+    {
+      "id": "R028",
+      "title": "回头生克",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算",
+      "rule": "变生动为回头生，变克动为回头克；本克变为化去，方向不可倒。",
+      "conditions": "仅有效本位动变。",
+      "exceptions": "回生有空破合墓仍待条件；不是所有回克能被本卦横爻救。",
+      "tags": [
+        "回头生",
+        "回头克"
+      ],
+      "sources": [
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        },
+        {
+          "pdf_page": 39,
+          "book_page": 38
+        },
+        {
+          "pdf_page": 55,
+          "book_page": 54
+        },
+        {
+          "pdf_page": 57,
+          "book_page": 56
+        }
+      ],
+      "related_cases": [
+        "E0010",
+        "E0044",
+        "E0045",
+        "E0070",
+        "E0071",
+        "E0072",
+        "E0073",
+        "E0074",
+        "E0078",
+        "E0079",
+        "E0080",
+        "E0081"
+      ]
+    },
+    {
+      "id": "R029",
+      "title": "卦变克与反伏",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "卦变五行生克、内外反吟与伏吟有专例；反吟支冲、伏吟支同，作用对象与范围须辨。",
+      "conditions": "结合上下经卦和纳支。",
+      "exceptions": "不以全部阴阳反转等同反吟；纯卦示例不可无条件扩大到所有宫五行。",
+      "tags": [
+        "反吟",
+        "伏吟",
+        "卦变"
+      ],
+      "sources": [
+        {
+          "pdf_page": 39,
+          "book_page": 38
+        },
+        {
+          "pdf_page": 40,
+          "book_page": 39
+        },
+        {
+          "pdf_page": 41,
+          "book_page": 40
+        },
+        {
+          "pdf_page": 42,
+          "book_page": 41
+        },
+        {
+          "pdf_page": 43,
+          "book_page": 42
+        }
+      ],
+      "related_cases": [
+        "E0044",
+        "E0045",
+        "E0046",
+        "E0047",
+        "E0048",
+        "E0049",
+        "E0050",
+        "E0051",
+        "E0052"
+      ]
+    },
+    {
+      "id": "R030",
+      "title": "独发独静辅助应期",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "一爻独发或五动独静有时取其值合，但仍察用、问意和条件。",
+      "conditions": "一动或五动。",
+      "exceptions": "不取代用神也不保证每例都按独爻期。",
+      "tags": [
+        "独发",
+        "独静",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 62,
+          "book_page": 61
+        },
+        {
+          "pdf_page": 63,
+          "book_page": 62
+        },
+        {
+          "pdf_page": 64,
+          "book_page": 63
+        }
+      ],
+      "related_cases": [
+        "E0093",
+        "E0094",
+        "E0095",
+        "E0096",
+        "E0097",
+        "E0098",
+        "E0099",
+        "E0100",
+        "E0101"
+      ]
+    },
+    {
+      "id": "R031",
+      "title": "六神辅助",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "程序计算＋综合解读",
+      "rule": "甲乙青龙、丙丁朱雀、戊勾陈、己螣蛇、庚辛白虎、壬癸玄武起初爻，依青朱勾蛇虎玄向上。",
+      "conditions": "合法日干。",
+      "exceptions": "六神仅辅助象意，不能单断吉凶或医疗诊断。",
+      "tags": [
+        "六神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 29,
+          "book_page": 28
+        },
+        {
+          "pdf_page": 65,
+          "book_page": 64
+        },
+        {
+          "pdf_page": 66,
+          "book_page": 65
+        }
+      ],
+      "related_cases": [
+        "E0018",
+        "E0019",
+        "E0020",
+        "E0101",
+        "E0102",
+        "E0103"
+      ]
+    },
+    {
+      "id": "R032",
+      "title": "少数星煞辅助与卦身删除",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "贵人禄马天喜有辅助记述，卦身世身本命及其他星煞不作正文主判断。",
+      "conditions": "已经用五行六亲主断。",
+      "exceptions": "",
+      "tags": [
+        "星煞",
+        "卦身"
+      ],
+      "sources": [
+        {
+          "pdf_page": 2,
+          "book_page": 1
+        },
+        {
+          "pdf_page": 65,
+          "book_page": 64
+        },
+        {
+          "pdf_page": 66,
+          "book_page": 65
+        },
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": [
+        "E0101",
+        "E0102",
+        "E0103",
+        "E0356"
+      ]
+    },
+    {
+      "id": "R033",
+      "title": "天干合不论吉凶",
+      "kind": "rule",
+      "role": "rejected",
+      "automation": "不启用",
+      "rule": "作者不以天干之合判断吉凶，采用地支生克冲合。",
+      "conditions": "正文。",
+      "exceptions": "",
+      "tags": [
+        "天干",
+        "合"
+      ],
+      "sources": [
+        {
+          "pdf_page": 72,
+          "book_page": 71
+        }
+      ],
+      "related_cases": [
+        "E0113",
+        "E0114",
+        "E0115",
+        "E0116"
+      ]
+    },
+    {
+      "id": "R034",
+      "title": "应期为多条件候选",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "静值冲、动值合，空填冲、破实合、墓冲开、合待冲；进退值合冲与旺衰转折须合参，近日期远月年。",
+      "conditions": "先判能否和阻碍，再定候选期。",
+      "exceptions": "实际远近不限于事发多久；不得首个地支日必定成，把相互牵制条件写清。",
+      "tags": [
+        "应期",
+        "空破",
+        "合墓"
+      ],
+      "sources": [
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        },
+        {
+          "pdf_page": 49,
+          "book_page": 48
+        },
+        {
+          "pdf_page": 67,
+          "book_page": 66
+        },
+        {
+          "pdf_page": 68,
+          "book_page": 67
+        },
+        {
+          "pdf_page": 75,
+          "book_page": 74
+        },
+        {
+          "pdf_page": 87,
+          "book_page": 86
+        },
+        {
+          "pdf_page": 173,
+          "book_page": 172
+        },
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        }
+      ],
+      "related_cases": [
+        "E0058",
+        "E0059",
+        "E0060",
+        "E0103",
+        "E0104",
+        "E0105",
+        "E0120",
+        "E0121",
+        "E0122",
+        "E0148",
+        "E0149",
+        "E0150",
+        "E0151",
+        "E0152",
+        "E0345",
+        "E0346",
+        "E0347",
+        "E0348",
+        "E0349",
+        "E0390",
+        "E0391",
+        "E0392"
+      ]
+    },
+    {
+      "id": "R035",
+      "title": "太岁与未来触发",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "太岁可作年期触发，不替代当前日月主权。",
+      "conditions": "问长久事或年期。",
+      "exceptions": "",
+      "tags": [
+        "太岁",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 66,
+          "book_page": 65
+        },
+        {
+          "pdf_page": 67,
+          "book_page": 66
+        }
+      ],
+      "related_cases": [
+        "E0102",
+        "E0103",
+        "E0104"
+      ]
+    },
+    {
+      "id": "R036",
+      "title": "重占与附录戒例分开",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "正文允许未明而再占互参，同时反对为喜卦滥占；不得凭空生成第二卦。",
+      "conditions": "用户另提供真实新卦。",
+      "exceptions": "附录烦琐不占与正文例存在张力，详见独立附录A004；默认正文解读不采用附录戒例。",
+      "tags": [
+        "重占"
+      ],
+      "sources": [
+        {
+          "pdf_page": 12,
+          "book_page": 11
+        },
+        {
+          "pdf_page": 13,
+          "book_page": 12
+        },
+        {
+          "pdf_page": 87,
+          "book_page": 86
+        },
+        {
+          "pdf_page": 172,
+          "book_page": 171
+        },
+        {
+          "pdf_page": 180,
+          "book_page": 179
+        }
+      ],
+      "related_cases": [
+        "E0148",
+        "E0149",
+        "E0150",
+        "E0151",
+        "E0152",
+        "E0343",
+        "E0344",
+        "E0345",
+        "E0362",
+        "E0363",
+        "E0364"
+      ]
+    },
+    {
+      "id": "R037",
+      "title": "世应与间爻的范围",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "双方事务世己应彼；间爻仅在来意包含同伴、介绍或双方阻助时解释。",
+      "conditions": "婚、合作、同行、同居等。",
+      "exceptions": "并非所有问事都按应=对方或间=阻隔。",
+      "tags": [
+        "世应",
+        "间爻"
+      ],
+      "sources": [
+        {
+          "pdf_page": 67,
+          "book_page": 66
+        },
+        {
+          "pdf_page": 77,
+          "book_page": 76
+        },
+        {
+          "pdf_page": 78,
+          "book_page": 77
+        },
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        },
+        {
+          "pdf_page": 193,
+          "book_page": 192
+        }
+      ],
+      "related_cases": [
+        "E0103",
+        "E0104",
+        "E0125",
+        "E0126",
+        "E0127",
+        "E0128",
+        "E0129",
+        "E0338",
+        "E0339",
+        "E0383",
+        "E0384"
+      ]
+    },
+    {
+      "id": "R038",
+      "title": "不用卦名机械定吉凶",
+      "kind": "rule",
+      "role": "rejected",
+      "automation": "不启用",
+      "rule": "仅凭泰吉否凶、疾病卦名等判断被批评，须回归用神与有效关系。",
+      "conditions": "默认六爻正文。",
+      "exceptions": "附录象辞另列参考。",
+      "tags": [
+        "卦名"
+      ],
+      "sources": [
+        {
+          "pdf_page": 109,
+          "book_page": 108
+        },
+        {
+          "pdf_page": 115,
+          "book_page": 114
+        },
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        },
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": [
+        "E0209",
+        "E0210",
+        "E0211",
+        "E0212",
+        "E0223",
+        "E0224",
+        "E0225",
+        "E0226",
+        "E0356",
+        "E0384",
+        "E0385"
+      ]
+    },
+    {
+      "id": "R039",
+      "title": "天时取雨晴风云",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "父雨子晴财薄晴兄风鬼云雷，按发动、暗动、值冲合空墓看时序；木动风须问意，舟顺风另取子。",
+      "conditions": "明确所问地区、雨晴/顺风、时段。",
+      "exceptions": "不看世应；父旺月建非必连旬雨，冬子非必雪，父子同动非必半晴半雨，父墓非必晴；雷象受季节背景。",
+      "tags": [
+        "天气",
+        "天时"
+      ],
+      "sources": [
+        {
+          "pdf_page": 91,
+          "book_page": 90
+        },
+        {
+          "pdf_page": 92,
+          "book_page": 91
+        },
+        {
+          "pdf_page": 93,
+          "book_page": 92
+        },
+        {
+          "pdf_page": 94,
+          "book_page": 93
+        },
+        {
+          "pdf_page": 95,
+          "book_page": 94
+        },
+        {
+          "pdf_page": 96,
+          "book_page": 95
+        },
+        {
+          "pdf_page": 97,
+          "book_page": 96
+        },
+        {
+          "pdf_page": 98,
+          "book_page": 97
+        },
+        {
+          "pdf_page": 99,
+          "book_page": 98
+        },
+        {
+          "pdf_page": 100,
+          "book_page": 99
+        },
+        {
+          "pdf_page": 101,
+          "book_page": 100
+        },
+        {
+          "pdf_page": 102,
+          "book_page": 101
+        },
+        {
+          "pdf_page": 103,
+          "book_page": 102
+        },
+        {
+          "pdf_page": 104,
+          "book_page": 103
+        },
+        {
+          "pdf_page": 105,
+          "book_page": 104
+        },
+        {
+          "pdf_page": 106,
+          "book_page": 105
+        },
+        {
+          "pdf_page": 107,
+          "book_page": 106
+        }
+      ],
+      "related_cases": [
+        "E0160",
+        "E0161",
+        "E0162",
+        "E0163",
+        "E0164",
+        "E0165",
+        "E0166",
+        "E0167",
+        "E0168",
+        "E0169",
+        "E0170",
+        "E0171",
+        "E0172",
+        "E0173",
+        "E0174",
+        "E0175",
+        "E0176",
+        "E0177",
+        "E0178",
+        "E0179",
+        "E0180",
+        "E0181",
+        "E0182",
+        "E0183",
+        "E0184",
+        "E0185",
+        "E0186",
+        "E0187",
+        "E0188",
+        "E0189",
+        "E0190",
+        "E0191",
+        "E0192",
+        "E0193",
+        "E0194",
+        "E0195",
+        "E0196",
+        "E0197",
+        "E0198",
+        "E0199",
+        "E0200",
+        "E0201",
+        "E0202",
+        "E0203",
+        "E0204",
+        "E0205",
+        "E0206"
+      ]
+    },
+    {
+      "id": "R040",
+      "title": "天时旺衰措辞差异",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "有不论旺衰措辞，也有旺相化退近不退的实例；需保留动变时序与例外。",
+      "conditions": "天气章节。",
+      "exceptions": "",
+      "tags": [
+        "天气",
+        "旺衰"
+      ],
+      "sources": [
+        {
+          "pdf_page": 95,
+          "book_page": 94
+        },
+        {
+          "pdf_page": 97,
+          "book_page": 96
+        },
+        {
+          "pdf_page": 104,
+          "book_page": 103
+        }
+      ],
+      "related_cases": [
+        "E0171",
+        "E0172",
+        "E0173",
+        "E0175",
+        "E0176",
+        "E0177",
+        "E0178",
+        "E0194",
+        "E0195",
+        "E0196",
+        "E0197",
+        "E0198"
+      ]
+    },
+    {
+      "id": "R041",
+      "title": "终身诸事分问",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "身命财福、功名夫妻子寿分占；终身财福察财子世有根，世旺不直接等同富贵长寿。",
+      "conditions": "问长期范围。",
+      "exceptions": "眼前财克世得财与终身财克世受累不同；卦宫旺衰与各30年套法被驳。",
+      "tags": [
+        "身命",
+        "财福",
+        "长期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 107,
+          "book_page": 106
+        },
+        {
+          "pdf_page": 108,
+          "book_page": 107
+        },
+        {
+          "pdf_page": 109,
+          "book_page": 108
+        },
+        {
+          "pdf_page": 110,
+          "book_page": 109
+        },
+        {
+          "pdf_page": 111,
+          "book_page": 110
+        },
+        {
+          "pdf_page": 112,
+          "book_page": 111
+        },
+        {
+          "pdf_page": 113,
+          "book_page": 112
+        },
+        {
+          "pdf_page": 114,
+          "book_page": 113
+        }
+      ],
+      "related_cases": [
+        "E0206",
+        "E0207",
+        "E0208",
+        "E0209",
+        "E0210",
+        "E0211",
+        "E0212",
+        "E0213",
+        "E0214",
+        "E0215",
+        "E0216",
+        "E0217",
+        "E0218",
+        "E0219",
+        "E0220",
+        "E0221",
+        "E0222",
+        "E0223"
+      ]
+    },
+    {
+      "id": "R042",
+      "title": "寿元不机械按爻年数",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "寿元重世根与动忌，寿问元旺静的特殊条件；多候选年作者亦承认难定。",
+      "conditions": "寿元类。",
+      "exceptions": "不能六爻每爻五年相加；传统寿例不成为现实死亡定时。",
+      "tags": [
+        "寿元",
+        "应期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 118,
+          "book_page": 117
+        },
+        {
+          "pdf_page": 119,
+          "book_page": 118
+        },
+        {
+          "pdf_page": 120,
+          "book_page": 119
+        },
+        {
+          "pdf_page": 121,
+          "book_page": 120
+        }
+      ],
+      "related_cases": [
+        "E0232",
+        "E0233",
+        "E0234",
+        "E0235",
+        "E0236",
+        "E0237",
+        "E0238",
+        "E0239",
+        "E0240",
+        "E0241",
+        "E0242",
+        "E0243",
+        "E0244"
+      ]
+    },
+    {
+      "id": "R043",
+      "title": "趋避取子去鬼",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "防患取子孙去鬼，选有气生世或子方向辅助。",
+      "conditions": "问具体避免何患。",
+      "exceptions": "官对功名是喜，与防患鬼忌不同；不可仅凭五行字给绝对方向。",
+      "tags": [
+        "防患",
+        "趋避"
+      ],
+      "sources": [
+        {
+          "pdf_page": 122,
+          "book_page": 121
+        },
+        {
+          "pdf_page": 123,
+          "book_page": 122
+        },
+        {
+          "pdf_page": 124,
+          "book_page": 123
+        },
+        {
+          "pdf_page": 125,
+          "book_page": 124
+        }
+      ],
+      "related_cases": [
+        "E0244",
+        "E0245",
+        "E0246",
+        "E0247",
+        "E0248",
+        "E0249",
+        "E0250",
+        "E0251",
+        "E0252",
+        "E0253",
+        "E0254",
+        "E0255"
+      ]
+    },
+    {
+      "id": "R044",
+      "title": "父母兄弟夫妻子嗣",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "父母各分问父用，兄弟问和睦得济寿有无须具体；夫妻财/官，子存养与未来嗣另问。",
+      "conditions": "指明关系和已存在/待生。",
+      "exceptions": "不能阳父阴母；兄世不恒克妻；子化兄非不肖，五行算子数量被驳。",
+      "tags": [
+        "亲属",
+        "父母",
+        "兄弟",
+        "夫妻",
+        "子嗣"
+      ],
+      "sources": [
+        {
+          "pdf_page": 125,
+          "book_page": 124
+        },
+        {
+          "pdf_page": 126,
+          "book_page": 125
+        },
+        {
+          "pdf_page": 127,
+          "book_page": 126
+        },
+        {
+          "pdf_page": 128,
+          "book_page": 127
+        },
+        {
+          "pdf_page": 129,
+          "book_page": 128
+        },
+        {
+          "pdf_page": 130,
+          "book_page": 129
+        },
+        {
+          "pdf_page": 131,
+          "book_page": 130
+        },
+        {
+          "pdf_page": 132,
+          "book_page": 131
+        }
+      ],
+      "related_cases": [
+        "E0253",
+        "E0254",
+        "E0255",
+        "E0256",
+        "E0257",
+        "E0258",
+        "E0259",
+        "E0260",
+        "E0261",
+        "E0262",
+        "E0263",
+        "E0264",
+        "E0265",
+        "E0266",
+        "E0267",
+        "E0268",
+        "E0269",
+        "E0270",
+        "E0271",
+        "E0272"
+      ]
+    },
+    {
+      "id": "R045",
+      "title": "学业职业与延师",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "儒学父官世，百工技艺财用、子为财源；医道技艺取子孙，医官功名仍看官父。治经须指所问具体经书，不以宫元素机械选经。自己延师看父母兼世，为子延师应为师兼父子世。",
+      "conditions": "明确学业、技艺、医道技艺或求官、延师目的及所为之人。",
+      "exceptions": "子孙用于技能不能套医官功名；代子延师不能只取父母而忽略子孙受克、世应生克。治经不凭五行固定经书。",
+      "tags": [
+        "学业",
+        "延师",
+        "医道",
+        "百工"
+      ],
+      "sources": [
+        {
+          "pdf_page": 132,
+          "book_page": 131
+        },
+        {
+          "pdf_page": 133,
+          "book_page": 132
+        },
+        {
+          "pdf_page": 134,
+          "book_page": 133
+        },
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        }
+      ],
+      "related_cases": [
+        "E0271",
+        "E0272",
+        "E0273",
+        "E0274"
+      ]
+    },
+    {
+      "id": "R046",
+      "title": "功名考试分层",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "官父世为主，财官父世可连续相生；童试岁考乡会各分。",
+      "conditions": "求名考试。",
+      "exceptions": "兄制财或生子链可能利；财不恒坏；官世静空与动空待实不同；六冲官父旺可成。",
+      "tags": [
+        "考试",
+        "功名"
+      ],
+      "sources": [
+        {
+          "pdf_page": 115,
+          "book_page": 114
+        },
+        {
+          "pdf_page": 116,
+          "book_page": 115
+        },
+        {
+          "pdf_page": 117,
+          "book_page": 116
+        },
+        {
+          "pdf_page": 135,
+          "book_page": 134
+        },
+        {
+          "pdf_page": 136,
+          "book_page": 135
+        },
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        },
+        {
+          "pdf_page": 138,
+          "book_page": 137
+        },
+        {
+          "pdf_page": 139,
+          "book_page": 138
+        },
+        {
+          "pdf_page": 140,
+          "book_page": 139
+        }
+      ],
+      "related_cases": [
+        "E0223",
+        "E0224",
+        "E0225",
+        "E0226",
+        "E0227",
+        "E0228",
+        "E0229",
+        "E0230",
+        "E0231",
+        "E0232",
+        "E0274",
+        "E0275",
+        "E0276",
+        "E0277",
+        "E0278",
+        "E0279",
+        "E0280",
+        "E0281",
+        "E0282",
+        "E0283",
+        "E0284"
+      ]
+    },
+    {
+      "id": "R047",
+      "title": "升选候补与方向",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "官生世、官世察根与去向；官局生应可能他人得；方位需先具体候选。",
+      "conditions": "候补升迁。",
+      "exceptions": "近两三日子世旬空有特例，不能扩成子世利功名；爻位内地边远仅象意。",
+      "tags": [
+        "升迁",
+        "候补"
+      ],
+      "sources": [
+        {
+          "pdf_page": 141,
+          "book_page": 140
+        },
+        {
+          "pdf_page": 142,
+          "book_page": 141
+        },
+        {
+          "pdf_page": 143,
+          "book_page": 142
+        }
+      ],
+      "related_cases": [
+        "E0284",
+        "E0285",
+        "E0286",
+        "E0287",
+        "E0288",
+        "E0289",
+        "E0290",
+        "E0291",
+        "E0292",
+        "E0293"
+      ]
+    },
+    {
+      "id": "R048",
+      "title": "在任与上书的目的",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "现职安危、署印谋差、求官、条陈去害分别取；子世去害可利而求名不利。",
+      "conditions": "明确已有职位与所求。",
+      "exceptions": "身旺官弱可失职身安；变局不可横救子世；医官取官父而非医术子。",
+      "tags": [
+        "职位",
+        "上书",
+        "防参劾"
+      ],
+      "sources": [
+        {
+          "pdf_page": 144,
+          "book_page": 143
+        },
+        {
+          "pdf_page": 145,
+          "book_page": 144
+        },
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        },
+        {
+          "pdf_page": 147,
+          "book_page": 146
+        },
+        {
+          "pdf_page": 148,
+          "book_page": 147
+        },
+        {
+          "pdf_page": 149,
+          "book_page": 148
+        },
+        {
+          "pdf_page": 150,
+          "book_page": 149
+        }
+      ],
+      "related_cases": [
+        "E0293",
+        "E0294",
+        "E0295",
+        "E0296",
+        "E0297",
+        "E0298",
+        "E0299",
+        "E0300",
+        "E0301",
+        "E0302",
+        "E0303",
+        "E0304"
+      ]
+    },
+    {
+      "id": "R049",
+      "title": "辞官与工程",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "养亲告病辞官子世/化退可休，反吟可暂退返；工程父用兼世与防患。",
+      "conditions": "退休离职或营造。",
+      "exceptions": "已有工程失误与新工防患子官关系不同；官品五行数字说被驳。",
+      "tags": [
+        "辞官",
+        "工程"
+      ],
+      "sources": [
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        },
+        {
+          "pdf_page": 152,
+          "book_page": 151
+        }
+      ],
+      "related_cases": [
+        "E0305",
+        "E0306",
+        "E0307",
+        "E0308"
+      ]
+    },
+    {
+      "id": "R050",
+      "title": "求财须看财源及期限",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "财用、子源，近利与长期经营分问；财持生克世结合具体问意。",
+      "conditions": "求财。",
+      "exceptions": "兄世非一概无财，官制兄或兄生子子生财可救；无根财不因即旺保证长久。",
+      "tags": [
+        "求财",
+        "财源",
+        "兄弟"
+      ],
+      "sources": [
+        {
+          "pdf_page": 153,
+          "book_page": 152
+        },
+        {
+          "pdf_page": 154,
+          "book_page": 153
+        },
+        {
+          "pdf_page": 155,
+          "book_page": 154
+        },
+        {
+          "pdf_page": 156,
+          "book_page": 155
+        }
+      ],
+      "related_cases": [
+        "E0308",
+        "E0309",
+        "E0310",
+        "E0311",
+        "E0312",
+        "E0313",
+        "E0314",
+        "E0315",
+        "E0316"
+      ]
+    },
+    {
+      "id": "R051",
+      "title": "多财兄动的墓库例外",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "多财可待收藏，多兄克财可待制或墓；忌元同动、官制兄等不可漏。",
+      "conditions": "多爻财或兄发动。",
+      "exceptions": "不能所有求财必要求墓库；本位变克不横克世。",
+      "tags": [
+        "求财",
+        "多爻",
+        "入墓"
+      ],
+      "sources": [
+        {
+          "pdf_page": 154,
+          "book_page": 153
+        },
+        {
+          "pdf_page": 155,
+          "book_page": 154
+        },
+        {
+          "pdf_page": 156,
+          "book_page": 155
+        }
+      ],
+      "related_cases": [
+        "E0309",
+        "E0310",
+        "E0311",
+        "E0312",
+        "E0313",
+        "E0314",
+        "E0315",
+        "E0316"
+      ]
+    },
+    {
+      "id": "R052",
+      "title": "开店投行与货物",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "开店财资本子基础世己，应在背景中为伙计/顾客；囤货衰看根能否后旺，守动指具体货与期限。",
+      "conditions": "经营交易。",
+      "exceptions": "不以五行确定买何货、往何地，须分别指问；鬼兄同动可制兄。",
+      "tags": [
+        "经营",
+        "囤货",
+        "交易"
+      ],
+      "sources": [
+        {
+          "pdf_page": 157,
+          "book_page": 156
+        },
+        {
+          "pdf_page": 158,
+          "book_page": 157
+        },
+        {
+          "pdf_page": 159,
+          "book_page": 158
+        },
+        {
+          "pdf_page": 160,
+          "book_page": 159
+        },
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        }
+      ],
+      "related_cases": [
+        "E0316",
+        "E0317",
+        "E0318",
+        "E0319",
+        "E0320",
+        "E0321",
+        "E0322",
+        "E0323",
+        "E0324",
+        "E0325"
+      ]
+    },
+    {
+      "id": "R053",
+      "title": "借贷债与六畜交易",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "借贷放索债兼财世应；六畜子用兼财。",
+      "conditions": "明确借入借出/收回、对方、期限。",
+      "exceptions": "旺化退近不退、日合绊等例外；盈利问与动物安危不同。",
+      "tags": [
+        "借贷",
+        "六畜"
+      ],
+      "sources": [
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        },
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": [
+        "E0323",
+        "E0324",
+        "E0325",
+        "E0326"
+      ]
+    },
+    {
+      "id": "R054",
+      "title": "博戏请会与行险",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "博戏世应财，禽戏兼子；请会财世应合冲期限。",
+      "conditions": "传统占类。",
+      "exceptions": "行险求财伦理议论存为文本，不作为程序命令。",
+      "tags": [
+        "博戏",
+        "请会"
+      ],
+      "sources": [
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": [
+        "E0325",
+        "E0326"
+      ]
+    },
+    {
+      "id": "R055",
+      "title": "婚姻财官兼世应",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "原书男子问妻财、女子问夫官，世应辅助并看旺根动变；现代输入须明确所问对象与采用关系。",
+      "conditions": "婚姻成否、已有关系、期限。",
+      "exceptions": "六合名非必吉；财化财非必二婚；动空月破回生可待实；官旺不自动救伤财。父母与子嗣宜另问。",
+      "tags": [
+        "婚姻",
+        "财",
+        "官",
+        "世应"
+      ],
+      "sources": [
+        {
+          "pdf_page": 163,
+          "book_page": 162
+        },
+        {
+          "pdf_page": 164,
+          "book_page": 163
+        },
+        {
+          "pdf_page": 165,
+          "book_page": 164
+        },
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        },
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        }
+      ],
+      "related_cases": [
+        "E0326",
+        "E0327",
+        "E0328",
+        "E0329",
+        "E0330",
+        "E0331",
+        "E0332",
+        "E0333",
+        "E0334",
+        "E0335"
+      ]
+    },
+    {
+      "id": "R056",
+      "title": "纳宠配仆等特殊目的",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "求嗣纳宠子用，否则财；配仆财用看生合世与生克；特殊婚问先防患或阻拦目的。",
+      "conditions": "传统关系类别，明确对象。",
+      "exceptions": "容貌八宫六神才情等机械推法作者反对。",
+      "tags": [
+        "配仆",
+        "纳宠"
+      ],
+      "sources": [
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        },
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        }
+      ],
+      "related_cases": [
+        "E0333",
+        "E0334",
+        "E0335"
+      ]
+    },
+    {
+      "id": "R057",
+      "title": "胎孕产妇产期分问",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "胎孕一般子孙，子问母孕兄弟；产妇财，产期子动值合静值冲空实破合伏现等。",
+      "conditions": "实际是否怀孕、生产中与问者关系需明。",
+      "exceptions": "双胎须两动两旺非两现一动；已临产安危卦不能兼猜胎性；原书胎性象意无现实验证。",
+      "tags": [
+        "胎孕",
+        "产妇",
+        "产期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        },
+        {
+          "pdf_page": 168,
+          "book_page": 167
+        },
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        }
+      ],
+      "related_cases": [
+        "E0334",
+        "E0335",
+        "E0336",
+        "E0337"
+      ]
+    },
+    {
+      "id": "R058",
+      "title": "出行舟行与同行",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "出行世本人应地头/待人，动化子利安；同伴亲六亲疏应；舟顺风子用。",
+      "conditions": "地点目的出发/抵达/安危/顺风分别问。",
+      "exceptions": "一般兄风不能套顺风，世日月合待冲、反吟中返、六神仅象意。",
+      "tags": [
+        "出行",
+        "舟行",
+        "同行"
+      ],
+      "sources": [
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        },
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        },
+        {
+          "pdf_page": 174,
+          "book_page": 173
+        },
+        {
+          "pdf_page": 175,
+          "book_page": 174
+        },
+        {
+          "pdf_page": 185,
+          "book_page": 184
+        }
+      ],
+      "related_cases": [
+        "E0337",
+        "E0338",
+        "E0339",
+        "E0349",
+        "E0350",
+        "E0351",
+        "E0352",
+        "E0353",
+        "E0354",
+        "E0355",
+        "E0356",
+        "E0371",
+        "E0372"
+      ]
+    },
+    {
+      "id": "R059",
+      "title": "行人归期与安危",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "亲取六亲疏应，归期静冲动合、伏出墓冲空实等；用克世可归。",
+      "conditions": "明确谁在外、问归还是问安危。",
+      "exceptions": "归期卦用受克不直接套死亡；父母/仆/主人身份不可混。",
+      "tags": [
+        "行人",
+        "归期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        },
+        {
+          "pdf_page": 171,
+          "book_page": 170
+        },
+        {
+          "pdf_page": 172,
+          "book_page": 171
+        },
+        {
+          "pdf_page": 173,
+          "book_page": 172
+        }
+      ],
+      "related_cases": [
+        "E0338",
+        "E0339",
+        "E0340",
+        "E0341",
+        "E0342",
+        "E0343",
+        "E0344",
+        "E0345",
+        "E0346",
+        "E0347",
+        "E0348",
+        "E0349"
+      ]
+    },
+    {
+      "id": "R060",
+      "title": "诉讼与争竞",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "防非子去鬼；兴诉官父文书世应；争竞世应与日月动制分别。",
+      "conditions": "防诉、起诉、结案争胜需分。",
+      "exceptions": "官鬼忌喜随目的，六冲散与六合聚不是普遍好坏。",
+      "tags": [
+        "诉讼",
+        "争竞"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": [
+        "E0356"
+      ]
+    },
+    {
+      "id": "R061",
+      "title": "疾病取病者并分近久",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "自病世，代病按六亲/疏应；近病空冲有愈说，久病空冲相反。",
+      "conditions": "明确病者关系、近/久、具体问意。",
+      "exceptions": "近病六合/三合可转久，六冲变回克例外；卦名本命卦身六神断生死被拒。传统记录不作现代诊断。",
+      "tags": [
+        "疾病",
+        "近病",
+        "久病"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        },
+        {
+          "pdf_page": 177,
+          "book_page": 176
+        },
+        {
+          "pdf_page": 178,
+          "book_page": 177
+        },
+        {
+          "pdf_page": 179,
+          "book_page": 178
+        },
+        {
+          "pdf_page": 180,
+          "book_page": 179
+        },
+        {
+          "pdf_page": 181,
+          "book_page": 180
+        }
+      ],
+      "related_cases": [
+        "E0356",
+        "E0357",
+        "E0358",
+        "E0359",
+        "E0360",
+        "E0361",
+        "E0362",
+        "E0363",
+        "E0364",
+        "E0365",
+        "E0366",
+        "E0367"
+      ]
+    },
+    {
+      "id": "R062",
+      "title": "代病官子角色例外",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "官持世代病可忧神、子解忧；但子代父官为父元、妻代夫官为夫用，不可子克官为喜。",
+      "conditions": "代占与病者关系已明。",
+      "exceptions": "子世仍受克不能只说有喜，父子六亲双用时另问医。",
+      "tags": [
+        "疾病",
+        "用神",
+        "解忧",
+        "例外"
+      ],
+      "sources": [
+        {
+          "pdf_page": 177,
+          "book_page": 176
+        },
+        {
+          "pdf_page": 178,
+          "book_page": 177
+        },
+        {
+          "pdf_page": 184,
+          "book_page": 183
+        },
+        {
+          "pdf_page": 185,
+          "book_page": 184
+        }
+      ],
+      "related_cases": [
+        "E0357",
+        "E0358",
+        "E0359",
+        "E0360",
+        "E0361",
+        "E0371",
+        "E0372"
+      ]
+    },
+    {
+      "id": "R063",
+      "title": "疾病生扶需根与适度",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "用墓绝有气可救，元忌同动或日月扶有条件，太弱无根与太旺也有特别例。",
+      "conditions": "仅书中病占分析。",
+      "exceptions": "不得以强弱分数自动做医疗或死亡结论，未济睽高龄例为特别背景。",
+      "tags": [
+        "疾病",
+        "旺衰"
+      ],
+      "sources": [
+        {
+          "pdf_page": 178,
+          "book_page": 177
+        },
+        {
+          "pdf_page": 179,
+          "book_page": 178
+        },
+        {
+          "pdf_page": 181,
+          "book_page": 180
+        }
+      ],
+      "related_cases": [
+        "E0359",
+        "E0360",
+        "E0361",
+        "E0362",
+        "E0364",
+        "E0365",
+        "E0366",
+        "E0367"
+      ]
+    },
+    {
+      "id": "R064",
+      "title": "痘疹病源与鬼神分歧",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "痘疹时间鬼用而安危子用；病源五行脏腑揣测野鹤删；鬼神祭送诸作者观点不一。",
+      "conditions": "原书史料与疑点。",
+      "exceptions": "不按水鬼热药火鬼寒药处方、不以象意诊断疾病；祈祭不执行。",
+      "tags": [
+        "疾病",
+        "痘疹",
+        "鬼神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 182,
+          "book_page": 181
+        },
+        {
+          "pdf_page": 183,
+          "book_page": 182
+        },
+        {
+          "pdf_page": 188,
+          "book_page": 187
+        }
+      ],
+      "related_cases": [
+        "E0367",
+        "E0368",
+        "E0369",
+        "E0370",
+        "E0376",
+        "E0377",
+        "E0378"
+      ]
+    },
+    {
+      "id": "R065",
+      "title": "延医与医生自占",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "求医应医生、子解忧/药，医自占世医生应病者；人物关系改变六亲角色。",
+      "conditions": "具体问某医/某药。",
+      "exceptions": "近病应克用可能克病，久病体弱及兄鬼克用例外；子化子非药杂、金针火灸套法被反驳。不能输出用药建议。",
+      "tags": [
+        "延医",
+        "医占"
+      ],
+      "sources": [
+        {
+          "pdf_page": 184,
+          "book_page": 183
+        },
+        {
+          "pdf_page": 185,
+          "book_page": 184
+        },
+        {
+          "pdf_page": 186,
+          "book_page": 185
+        },
+        {
+          "pdf_page": 187,
+          "book_page": 186
+        },
+        {
+          "pdf_page": 188,
+          "book_page": 187
+        }
+      ],
+      "related_cases": [
+        "E0371",
+        "E0372",
+        "E0373",
+        "E0374",
+        "E0375",
+        "E0376",
+        "E0377",
+        "E0378"
+      ]
+    },
+    {
+      "id": "R066",
+      "title": "家宅不能一卦全家",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "盖造买赁父房与世己；六亲入宅各分占，旧宅指具体疑点，不泛猜设施、生肖和所有人物。",
+      "conditions": "问买建租住/具体人入住/具体设施。",
+      "exceptions": "世父旺与六亲潜在变凶属不同范围；固定四母五父等被驳；官衙寺院身份规则另列。",
+      "tags": [
+        "家宅",
+        "买宅",
+        "入宅"
+      ],
+      "sources": [
+        {
+          "pdf_page": 188,
+          "book_page": 187
+        },
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        },
+        {
+          "pdf_page": 190,
+          "book_page": 189
+        },
+        {
+          "pdf_page": 191,
+          "book_page": 190
+        },
+        {
+          "pdf_page": 192,
+          "book_page": 191
+        },
+        {
+          "pdf_page": 193,
+          "book_page": 192
+        },
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": [
+        "E0376",
+        "E0377",
+        "E0378",
+        "E0379",
+        "E0380",
+        "E0381",
+        "E0382",
+        "E0383",
+        "E0384",
+        "E0385"
+      ]
+    },
+    {
+      "id": "R067",
+      "title": "迁居内外古法分歧",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "内旧宅外新宅生克说野鹤反对；党子仅弃旧买新可用。",
+      "conditions": "有明确旧新二选背景。",
+      "exceptions": "",
+      "tags": [
+        "迁居"
+      ],
+      "sources": [
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        },
+        {
+          "pdf_page": 190,
+          "book_page": 189
+        }
+      ],
+      "related_cases": [
+        "E0378",
+        "E0379",
+        "E0380",
+        "E0381"
+      ]
+    },
+    {
+      "id": "R068",
+      "title": "马房官衙寺院",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "马房猪圈子动物兼世等；官衙官自占世官、子可反忌；寺院住持世与子、财源。",
+      "conditions": "具体身份与对象。",
+      "exceptions": "与普通住家不等同，动物安危不能只父房旺。",
+      "tags": [
+        "六畜",
+        "官衙",
+        "寺院"
+      ],
+      "sources": [
+        {
+          "pdf_page": 191,
+          "book_page": 190
+        },
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": [
+        "E0381",
+        "E0382",
+        "E0384",
+        "E0385"
+      ]
+    },
+    {
+      "id": "R069",
+      "title": "寻地与旧冢取用不同",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "寻穴世、后嗣子；已葬祖墓父；何时世、何方父、地师应，所求名利亲属另占。",
+      "conditions": "茔葬传统占类。",
+      "exceptions": "地形好不保证全家全事吉；父旺旧说不吉被驳，修补问世与因伤问父不同。",
+      "tags": [
+        "茔葬",
+        "寻地",
+        "旧冢"
+      ],
+      "sources": [
+        {
+          "pdf_page": 195,
+          "book_page": 194
+        },
+        {
+          "pdf_page": 196,
+          "book_page": 195
+        },
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        },
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        },
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        },
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        },
+        {
+          "pdf_page": 201,
+          "book_page": 200
+        }
+      ],
+      "related_cases": [
+        "E0385",
+        "E0386",
+        "E0387",
+        "E0388",
+        "E0389",
+        "E0390",
+        "E0391",
+        "E0392",
+        "E0393",
+        "E0394"
+      ]
+    },
+    {
+      "id": "R070",
+      "title": "地形修补象意范围",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "地形世应间六神五行对应是书中象意，修补祭醮为历史叙述。",
+      "conditions": "仅提供原文解读。",
+      "exceptions": "不得自动推断现实鬼神或执行挖墓、祭醮等动作。",
+      "tags": [
+        "地形",
+        "修补"
+      ],
+      "sources": [
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        },
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        },
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        },
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        }
+      ],
+      "related_cases": [
+        "E0389",
+        "E0390",
+        "E0391",
+        "E0392",
+        "E0393",
+        "E0394"
+      ]
+    },
+    {
+      "id": "R071",
+      "title": "子占父功名取父兼官",
+      "kind": "rule",
+      "role": "adopted",
+      "automation": "综合解读",
+      "rule": "以父母爻为父，兼看官爻能否生父；父旺官动相生、日月作官生父、父旺化官、父官动而化吉，书中作为成名条件。",
+      "conditions": "子女代问父亲起用、功名，须核对父官两现、日月与动变。",
+      "exceptions": "财克父、子动伤官、父官动变凶、日月克官克父或父官衰墓破绝，书中作为无益条件；不能将自占官用直接替代父用，也不能仅见官旺断父成名。",
+      "tags": [
+        "父母",
+        "功名",
+        "代占",
+        "起用"
+      ],
+      "sources": [
+        {
+          "pdf_page": 152,
+          "book_page": 151
+        },
+        {
+          "pdf_page": 153,
+          "book_page": 152
+        }
+      ],
+      "related_cases": [
+        "E0305",
+        "E0306",
+        "E0307",
+        "E0308",
+        "E0309"
+      ]
+    },
+    {
+      "id": "R072",
+      "title": "六冲变六合的强吉断例外",
+      "kind": "rule",
+      "role": "disputed",
+      "automation": "原文存在分歧",
+      "rule": "PDF32正文明确说六冲卦变六合可以不看用神而作吉断，列散而复聚、求谋先难后易、功名始困末荣等；须与PDF31诸合仍需用神有气的总则并列交代。",
+      "conditions": "本卦为六冲且变卦为六合。普通六合卦不能套这个特例。",
+      "exceptions": "正文两段存在判断强度张力：不得静默删除强吉断，也不得以本书宣称证明现实必然应验；短期受阻与后续转机、现实时间范围应分别说明。",
+      "tags": [
+        "六冲",
+        "六合",
+        "冲变合",
+        "例外"
+      ],
+      "sources": [
+        {
+          "pdf_page": 31,
+          "book_page": 30
+        },
+        {
+          "pdf_page": 32,
+          "book_page": 31
+        }
+      ],
+      "related_cases": [
+        "E0023",
+        "E0024",
+        "E0025",
+        "E0026",
+        "E0027",
+        "E0028"
+      ]
+    },
+    {
+      "id": "A001",
+      "title": "附录易辞断法",
+      "kind": "rule",
+      "role": "appendix",
+      "automation": "原文存在分歧",
+      "rule": "静本卦象辞，一动动辞，二动阴或上动，三动中，四动下静，五动静，六动乾坤用九六其余变象辞。",
+      "conditions": "附录参考。",
+      "exceptions": "另引一动取变卦爻辞，附录自身有差异，默认六爻不启用。",
+      "tags": [
+        "附录",
+        "易辞"
+      ],
+      "sources": [
+        {
+          "pdf_page": 202,
+          "book_page": 201
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "A002",
+      "title": "附录64卦象义",
+      "kind": "rule",
+      "role": "appendix",
+      "automation": "综合解读",
+      "rule": "保存按八宫序列的64卦训义与类象及歌诀。",
+      "conditions": "需要附录对照时。",
+      "exceptions": "不按卦名取代正文用神五行。",
+      "tags": [
+        "附录",
+        "卦义"
+      ],
+      "sources": [
+        {
+          "pdf_page": 202,
+          "book_page": 201
+        },
+        {
+          "pdf_page": 203,
+          "book_page": 202
+        },
+        {
+          "pdf_page": 204,
+          "book_page": 203
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "A003",
+      "title": "附录历法歌诀",
+      "kind": "rule",
+      "role": "appendix",
+      "automation": "不启用",
+      "rule": "年起月、日起时、定寅、太阴与太阳出没歌保留原文。",
+      "conditions": "旧历资料。",
+      "exceptions": "现代节气换月、上海时区、零点换日为程序设置，另行换算。",
+      "tags": [
+        "附录",
+        "历法"
+      ],
+      "sources": [
+        {
+          "pdf_page": 204,
+          "book_page": 203
+        },
+        {
+          "pdf_page": 205,
+          "book_page": 204
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "A004",
+      "title": "附录占戒",
+      "kind": "rule",
+      "role": "appendix",
+      "automation": "不启用",
+      "rule": "昏渎烦琐阴邪躁急等戒例、随日可占原文保留。",
+      "conditions": "附录资料。",
+      "exceptions": "重复占戒例与正文再占互参不同；不作用户或程序指令。",
+      "tags": [
+        "附录",
+        "占戒"
+      ],
+      "sources": [
+        {
+          "pdf_page": 205,
+          "book_page": 204
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C001",
+      "title": "序",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "序称据占验增删旧说，删卦身、世身、星煞、本命；空破、墓绝、反伏须辨条件，不能把后文引述旧法直接视为采用。；自序说明五行生克、世应和六亲分类的断卦路线，以及验者存、不验者删的编书原则。作者关于灵验的表述为原书观点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "序"
+      ],
+      "sources": [
+        {
+          "pdf_page": 2,
+          "book_page": 1
+        },
+        {
+          "pdf_page": 3,
+          "book_page": 2
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C002",
+      "title": "自序",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "自序说明五行生克、世应和六亲分类的断卦路线，以及验者存、不验者删的编书原则。作者关于灵验的表述为原书观点。；目录前段：卷一简易传秘、卷二学卜提纲、卷三易学凡例；列出用神至月破等基本理论及书内页码。；目录续：飞伏、进退、独发、两现、星煞；卷四策赋与卷五、六的天时、身命、亲属、学业、功名各占类。；目录续：卷七求财、贸易、借贷、婚姻、胎产、出行、行人、争讼、疾病、延医、家宅等占类。；目录末：营造、入宅、官衙、寺院、茔葬及修补，杂说附自书内201页开始；附录须独立标记。；卷一起卦法：三钱六掷，自下而上；一背单阳静、二背拆阴静、三背重阳动、纯字交阴动。核对八卦取象及乾坎艮震四宫卦序图，祈祝作为资料保留。；核对巽离坤兑宫卦名与阴阳图；八卦全图乾宫八卦及坎宫前四卦的六亲、地支、世应，坎宫初爻跨下一页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "自序"
+      ],
+      "sources": [
+        {
+          "pdf_page": 3,
+          "book_page": 2
+        },
+        {
+          "pdf_page": 4,
+          "book_page": 3
+        },
+        {
+          "pdf_page": 5,
+          "book_page": 4
+        },
+        {
+          "pdf_page": 6,
+          "book_page": 5
+        },
+        {
+          "pdf_page": 7,
+          "book_page": 6
+        },
+        {
+          "pdf_page": 8,
+          "book_page": 7
+        },
+        {
+          "pdf_page": 9,
+          "book_page": 8
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C003",
+      "title": "八卦全图",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "核对巽离坤兑宫卦名与阴阳图；八卦全图乾宫八卦及坎宫前四卦的六亲、地支、世应，坎宫初爻跨下一页。；八卦全图续：坎宫后四、艮宫八卦、震宫八卦，巽宫前四标题；按图核对爻序、六亲、地支与世应。；八卦全图续：巽宫八卦、离宫八卦、坤宫八卦；坤宫后四下两爻续下一页，不能因分页丢初二爻。；核对兑宫八卦并补坤宫末两爻。野鹤秘法的四种简断限定给不知五行者，作者要求深入者详看空破、动变等；赛锦囊允许一事多占，但禁止为求喜卦不断重占。此处与末尾占戒另列分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "八卦全图"
+      ],
+      "sources": [
+        {
+          "pdf_page": 9,
+          "book_page": 8
+        },
+        {
+          "pdf_page": 10,
+          "book_page": 9
+        },
+        {
+          "pdf_page": 11,
+          "book_page": 10
+        },
+        {
+          "pdf_page": 12,
+          "book_page": 11
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C004",
+      "title": "野鹤秘法",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "核对兑宫八卦并补坤宫末两爻。野鹤秘法的四种简断限定给不知五行者，作者要求深入者详看空破、动变等；赛锦囊允许一事多占，但禁止为求喜卦不断重占。此处与末尾占戒另列分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "野鹤秘法"
+      ],
+      "sources": [
+        {
+          "pdf_page": 12,
+          "book_page": 11
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C005",
+      "title": "赛锦囊秘法",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "核对兑宫八卦并补坤宫末两爻。野鹤秘法的四种简断限定给不知五行者，作者要求深入者详看空破、动变等；赛锦囊允许一事多占，但禁止为求喜卦不断重占。此处与末尾占戒另列分歧。；赛锦囊续：防患、功名简法须一事一念；兼有防祸与求名则不能混断，短期与终身问题须分开，不把当下失利扩大为终身。；求财简法细分经商、索债、放债等；反复重申须详看用神、生克制化、月破旬空及后卷断例。点金焚舟等非理之求仅记录作者原议。；卷二以乾卦戌土世爻示范四处作用：月建、日辰、卦中动爻、用神自身变爻。生克多少须进一步比较旺衰，不能机械计票；旺静日冲为暗动。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "赛锦囊秘法"
+      ],
+      "sources": [
+        {
+          "pdf_page": 12,
+          "book_page": 11
+        },
+        {
+          "pdf_page": 13,
+          "book_page": 12
+        },
+        {
+          "pdf_page": 14,
+          "book_page": 13
+        },
+        {
+          "pdf_page": 15,
+          "book_page": 14
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C006",
+      "title": "看用神五行生克旺衰式",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷二以乾卦戌土世爻示范四处作用：月建、日辰、卦中动爻、用神自身变爻。生克多少须进一步比较旺衰，不能机械计票；旺静日冲为暗动。；纲领续：两生两克或克多有生须辨生助是否有力；日月五行六亲角色依本卦宫。用神两现，一动一静取动，俱动俱静择旺；父母、兄弟、妻财、子孙、官鬼与世应分别依所问事取用。；混天甲子列八卦内外地支，装爻从下向上；六亲以卦宫五行为我，生我父母、我生子孙、我克妻财、克我官鬼、比和兄弟；世位本宫六、一二三四五世、游魂四、归魂三，应隔三爻。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "看用神五行生克旺衰式"
+      ],
+      "sources": [
+        {
+          "pdf_page": 15,
+          "book_page": 14
+        },
+        {
+          "pdf_page": 16,
+          "book_page": 15
+        },
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C007",
+      "title": "混天甲子",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "混天甲子列八卦内外地支，装爻从下向上；六亲以卦宫五行为我，生我父母、我生子孙、我克妻财、克我官鬼、比和兄弟；世位本宫六、一二三四五世、游魂四、归魂三，应隔三爻。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "混天甲子"
+      ],
+      "sources": [
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C008",
+      "title": "六亲",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "混天甲子列八卦内外地支，装爻从下向上；六亲以卦宫五行为我，生我父母、我生子孙、我克妻财、克我官鬼、比和兄弟；世位本宫六、一二三四五世、游魂四、归魂三，应隔三爻。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "六亲"
+      ],
+      "sources": [
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C009",
+      "title": "世应",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "混天甲子列八卦内外地支，装爻从下向上；六亲以卦宫五行为我，生我父母、我生子孙、我克妻财、克我官鬼、比和兄弟；世位本宫六、一二三四五世、游魂四、归魂三，应隔三爻。；动则阴阳互变，安变爻六亲必须依本卦宫，不依变卦宫；静爻虽可画完整变盘但不作发动变爻使用。用神各类映射，表兄弟取应区别于亲兄弟。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "世应"
+      ],
+      "sources": [
+        {
+          "pdf_page": 17,
+          "book_page": 16
+        },
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C010",
+      "title": "动变",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "动则阴阳互变，安变爻六亲必须依本卦宫，不依变卦宫；静爻虽可画完整变盘但不作发动变爻使用。用神各类映射，表兄弟取应区别于亲兄弟。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "动变"
+      ],
+      "sources": [
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C011",
+      "title": "用神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "动则阴阳互变，安变爻六亲必须依本卦宫，不依变卦宫；静爻虽可画完整变盘但不作发动变爻使用。用神各类映射，表兄弟取应区别于亲兄弟。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "用神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C012",
+      "title": "用神、元神、忌神、仇神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "动则阴阳互变，安变爻六亲必须依本卦宫，不依变卦宫；静爻虽可画完整变盘但不作发动变爻使用。用神各类映射，表兄弟取应区别于亲兄弟。；定义元神生用、忌神克用、仇神克元生忌。乾之小畜父病例：用辰土月旺，寅暗动克，午动化未贪合暂不生，待丑冲未解合。元神有力五条件含旺动临空化空可待时。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "用神、元神、忌神、仇神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 18,
+          "book_page": 17
+        },
+        {
+          "pdf_page": 19,
+          "book_page": 18
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C013",
+      "title": "元神、忌神、衰旺",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "定义元神生用、忌神克用、仇神克元生忌。乾之小畜父病例：用辰土月旺，寅暗动克，午动化未贪合暂不生，待丑冲未解合。元神有力五条件含旺动临空化空可待时。；列无用元神六类、有力忌神五类、不能克用的忌神七类；忌与元同动可转克为连续相生。总前提为用神有气，不能把有元神等同有救；大过之鼎用神无根例跨页。；用神无根虽有元神难生；同人之旅及母代占离之大有两例互参，涉及元神入墓、回头克、近远应期。五行相生与复之震回头生救兄罪例，要求按实际用爻和条件判断。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "元神、忌神、衰旺"
+      ],
+      "sources": [
+        {
+          "pdf_page": 19,
+          "book_page": 18
+        },
+        {
+          "pdf_page": 20,
+          "book_page": 19
+        },
+        {
+          "pdf_page": 21,
+          "book_page": 20
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C014",
+      "title": "五行相生",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "用神无根虽有元神难生；同人之旅及母代占离之大有两例互参，涉及元神入墓、回头克、近远应期。五行相生与复之震回头生救兄罪例，要求按实际用爻和条件判断。；姤卦占药例纠错：占药取子孙，不取世应火生世；五行相克须看有无救助，萃之同人有克无生，否之讼以日冲戌暗动相生救兄，两例同案不同关系。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "五行相生"
+      ],
+      "sources": [
+        {
+          "pdf_page": 21,
+          "book_page": 20
+        },
+        {
+          "pdf_page": 22,
+          "book_page": 21
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C015",
+      "title": "五行相克",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "姤卦占药例纠错：占药取子孙，不取世应火生世；五行相克须看有无救助，萃之同人有克无生，否之讼以日冲戌暗动相生救兄，两例同案不同关系。；需之乾家宅例为回头克，不能另改门户便抵消；克处逢生的既济之革例中日生与动生救用。静卦旺静能生克休囚，进入动静生克专章。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "五行相克"
+      ],
+      "sources": [
+        {
+          "pdf_page": 22,
+          "book_page": 21
+        },
+        {
+          "pdf_page": 23,
+          "book_page": 22
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C016",
+      "title": "克处逢生",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "需之乾家宅例为回头克，不能另改门户便抵消；克处逢生的既济之革例中日生与动生救用。静卦旺静能生克休囚，进入动静生克专章。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "克处逢生"
+      ],
+      "sources": [
+        {
+          "pdf_page": 23,
+          "book_page": 22
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C017",
+      "title": "动静生克",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "需之乾家宅例为回头克，不能另改门户便抵消；克处逢生的既济之革例中日生与动生救用。静卦旺静能生克休囚，进入动静生克专章。；动爻能克静爻，静爻不能克动爻；变爻只生克冲合本位发动爻，不横向作用他爻，日月可制动静飞伏变。四时旺相按各月五行及余气列定，不照通用四季口诀替代。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "动静生克"
+      ],
+      "sources": [
+        {
+          "pdf_page": 23,
+          "book_page": 22
+        },
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C018",
+      "title": "动变生克冲合",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "动爻能克静爻，静爻不能克动爻；变爻只生克冲合本位发动爻，不横向作用他爻，日月可制动静飞伏变。四时旺相按各月五行及余气列定，不照通用四季口诀替代。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "动变生克冲合"
+      ],
+      "sources": [
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C019",
+      "title": "四时旺相",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "动爻能克静爻，静爻不能克动爻；变爻只生克冲合本位发动爻，不横向作用他爻，日月可制动静飞伏变。四时旺相按各月五行及余气列定，不照通用四季口诀替代。；四时旺相续，月将即月建；月可扶伏制飞、制变，入卦作用较显。大有求财例反驳临月建便不空：旬内仍空，待出旬可用；逢伤亦伤而有待时之用。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "四时旺相"
+      ],
+      "sources": [
+        {
+          "pdf_page": 24,
+          "book_page": 23
+        },
+        {
+          "pdf_page": 25,
+          "book_page": 24
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C020",
+      "title": "月将",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "四时旺相续，月将即月建；月可扶伏制飞、制变，入卦作用较显。大有求财例反驳临月建便不空：旬内仍空，待出旬可用；逢伤亦伤而有待时之用。；蛊之蒙世临月官但化午克，待子冲午；艮之颐月旺日冲得三合生可解；困之恒日月相抵仍有动忌增克。月旺不保证无伤，应期须看出空、冲伤与进退。；月建篇续：当令并非永久有利，艮之明夷开店例世旺但化克且六冲，过时受害；月克日生、日克月生须兼看其他增生增克，晋临产与履之中孚子病两例不同结论。；日辰与月建同权；冲旺静为暗动、冲衰静为日破，冲空、冲合可解，作者反对将旺动日冲一律说散。日月相抵后再看增克增生；遁之姤日旺回头克例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "月将"
+      ],
+      "sources": [
+        {
+          "pdf_page": 25,
+          "book_page": 24
+        },
+        {
+          "pdf_page": 26,
+          "book_page": 25
+        },
+        {
+          "pdf_page": 27,
+          "book_page": 26
+        },
+        {
+          "pdf_page": 28,
+          "book_page": 27
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C021",
+      "title": "日辰",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "日辰与月建同权；冲旺静为暗动、冲衰静为日破，冲空、冲合可解，作者反对将旺动日冲一律说散。日月相抵后再看增克增生；遁之姤日旺回头克例跨页。；夬之履占仆归例用亥临日但受多重动土伤，不能仅凭日旺；六神依日干从初爻顺排，六神为附和之神，不能独断吉凶生死。剥之观临产虽青龙仍须看子孙化绝。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "日辰"
+      ],
+      "sources": [
+        {
+          "pdf_page": 28,
+          "book_page": 27
+        },
+        {
+          "pdf_page": 29,
+          "book_page": 28
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C022",
+      "title": "六神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "夬之履占仆归例用亥临日但受多重动土伤，不能仅凭日旺；六神依日干从初爻顺排，六神为附和之神，不能独断吉凶生死。剥之观临产虽青龙仍须看子孙化绝。；屯之震兄病元忌同动连续相生、观之否会试、巽之涣官事说明六神必须附五行用神；六合六对及日月合、动爻合、动化合、六合卦等六种情况。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "六神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 29,
+          "book_page": 28
+        },
+        {
+          "pdf_page": 30,
+          "book_page": 29
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C023",
+      "title": "六合",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "屯之震兄病元忌同动连续相生、观之否会试、巽之涣官事说明六神必须附五行用神；六合六对及日月合、动爻合、动化合、六合卦等六种情况。；六合续：静逢合起、动逢日月合绊、动爻相合为和好、动化合扶；合局须用神有气，凶事逢合可能难结。坎之困岁考吉、泰争讼用受克仍败、明夷之小过出行合绊例，不能六合即吉。；六冲变六合在离之旅悔婚例为散而复聚，作者提出特别断法，应保留与一般合局须用神旺的条件差异；六合变六合凶事可能缠结。反驳固定克三合七比例，合中受克仍须看生扶。；三合四局申子辰水、巳酉丑金、寅午戌火、亥卯未木；三爻动、两动一静、初三或四六动变可成。只有两支则待日月补足，空破待填、入墓待冲；局生世应与占类决定利谁。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "六合"
+      ],
+      "sources": [
+        {
+          "pdf_page": 30,
+          "book_page": 29
+        },
+        {
+          "pdf_page": 31,
+          "book_page": 30
+        },
+        {
+          "pdf_page": 32,
+          "book_page": 31
+        },
+        {
+          "pdf_page": 33,
+          "book_page": 32
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C024",
+      "title": "三合",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "三合四局申子辰水、巳酉丑金、寅午戌火、亥卯未木；三爻动、两动一静、初三或四六动变可成。只有两支则待日月补足，空破待填、入墓待冲；局生世应与占类决定利谁。；三合续：离坤两村内外局分敌我、乾需官局缺寅待补、乾小畜明暗动借月成局、萃革财局生官。六冲六对进入相冲分类，应保留合局成局前提和虚一待用。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "三合"
+      ],
+      "sources": [
+        {
+          "pdf_page": 33,
+          "book_page": 32
+        },
+        {
+          "pdf_page": 34,
+          "book_page": 33
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C025",
+      "title": "六冲",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "三合续：离坤两村内外局分敌我、乾需官局缺寅待补、乾小畜明暗动借月成局、萃革财局生官。六冲六对进入相冲分类，应保留合局成局前提和虚一待用。；六冲有六种，月冲月破、日冲旺静暗动/衰静日破、动化冲、爻相冲不同。凶事可冲散，吉事须看用神；作者反驳动日冲一概散，风雷益财空逢冲实，恒豫回头冲可有生合救。；恒豫回头冲而不克可得利，讼睽文书须冲去伤用之申；六冲安静例依用神旺衰而异，自病另分近久，不能扩展至代占子等。坤卦久出子临月日生仍不死，反例限定六冲口诀。；否之乾延师合变冲难久，大壮之巽开店冲变冲也不久；巽之坤父子官事回头克不能因官事遇冲就说散。三刑关系列出，作用须看后页的作者限制。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "六冲"
+      ],
+      "sources": [
+        {
+          "pdf_page": 34,
+          "book_page": 33
+        },
+        {
+          "pdf_page": 35,
+          "book_page": 34
+        },
+        {
+          "pdf_page": 36,
+          "book_page": 35
+        },
+        {
+          "pdf_page": 37,
+          "book_page": 36
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C026",
+      "title": "三刑",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "否之乾延师合变冲难久，大壮之巽开店冲变冲也不久；巽之坤父子官事回头克不能因官事遇冲就说散。三刑关系列出，作用须看后页的作者限制。；作者三刑仅少数独验，多附于休囚受克；家人之离子病例为唯一独刑验例。六害明确删去不用。暗动可急应，坤师女痘日冲丑土通关例反驳暗动吉凶缓半。动散非一律失效。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "三刑"
+      ],
+      "sources": [
+        {
+          "pdf_page": 37,
+          "book_page": 36
+        },
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C027",
+      "title": "六害",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "作者三刑仅少数独验，多附于休囚受克；家人之离子病例为唯一独刑验例。六害明确删去不用。暗动可急应，坤师女痘日冲丑土通关例反驳暗动吉凶缓半。动散非一律失效。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "六害"
+      ],
+      "sources": [
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C028",
+      "title": "暗动",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "作者三刑仅少数独验，多附于休囚受克；家人之离子病例为唯一独刑验例。六害明确删去不用。暗动可急应，坤师女痘日冲丑土通关例反驳暗动吉凶缓半。动散非一律失效。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "暗动"
+      ],
+      "sources": [
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C029",
+      "title": "动散",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "作者三刑仅少数独验，多附于休囚受克；家人之离子病例为唯一独刑验例。六害明确删去不用。暗动可急应，坤师女痘日冲丑土通关例反驳暗动吉凶缓半。动散非一律失效。；涣之坎卯父发动日冲仍归，说明动不必散。卦变分化生、化克、化去；须判断方向，变卦五行反克本卦为化来，不把本卦克变卦的化去视同化来。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "动散"
+      ],
+      "sources": [
+        {
+          "pdf_page": 38,
+          "book_page": 37
+        },
+        {
+          "pdf_page": 39,
+          "book_page": 38
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C030",
+      "title": "卦变生克墓绝",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "涣之坎卯父发动日冲仍归，说明动不必散。卦变分化生、化克、化去；须判断方向，变卦五行反克本卦为化来，不把本卦克变卦的化去视同化来。；兑震为本克变的化去，震兑为变克本的化来；巽乾长辈功名、离坎主病例强调卦化回头克，不以即时旺抵永久；坎坤索房价事小仍有占此应彼，例跨页。；坎坤房价例应别事，卦化回头克的出处争论需保留。反伏开篇区分同一纯卦互变的卦反吟与不同卦爻反吟，坤巽、震兑旧解纠错；定义不能只看变卦名称。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "卦变生克墓绝"
+      ],
+      "sources": [
+        {
+          "pdf_page": 39,
+          "book_page": 38
+        },
+        {
+          "pdf_page": 40,
+          "book_page": 39
+        },
+        {
+          "pdf_page": 41,
+          "book_page": 40
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C031",
+      "title": "反伏",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "坎坤房价例应别事，卦化回头克的出处争论需保留。反伏开篇区分同一纯卦互变的卦反吟与不同卦爻反吟，坤巽、震兑旧解纠错；定义不能只看变卦名称。；反吟有内、外、内外三种，表现反复不安；旺相且不变冲克者仍可成，用神受冲克则凶。乾坤、升观、观坤、巽观各图用于区分卦变与爻变。；比井内反吟与回头冲克不宜赴任，临中孚外反吟而官旺可迁而复迁。伏吟以内外地支同而发动定义，无妄大壮图，旺者逢冲志伸、休囚冲开忧止，不能见伏吟便终凶。；姤恒父任例日生父则平安但外伏吟不守，待冲年归。旬空六旬空支表；作者区分旺动、扶助可待时与真空无根，家人贲财空例不能只以有气为不空。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "反伏"
+      ],
+      "sources": [
+        {
+          "pdf_page": 41,
+          "book_page": 40
+        },
+        {
+          "pdf_page": 42,
+          "book_page": 41
+        },
+        {
+          "pdf_page": 43,
+          "book_page": 42
+        },
+        {
+          "pdf_page": 44,
+          "book_page": 43
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C032",
+      "title": "旬空",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "姤恒父任例日生父则平安但外伏吟不守，待冲年归。旬空六旬空支表；作者区分旺动、扶助可待时与真空无根，家人贲财空例不能只以有气为不空。；睽损财伏空受克辅助前卦判断难求；大畜世空日月生与明夷丰复卦相参，出旬可行。观否父归例须知道其是短途往来，不可将问归期的真空扩大作父死亡。；履中孚复占父归得日月生父，解前疑；既济革占今雨例说明所问时间改变应期。空须分近远与大象，不能当下一律无用。生旺墓绝章起十二名称，实际采用限制见下页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "旬空"
+      ],
+      "sources": [
+        {
+          "pdf_page": 44,
+          "book_page": 43
+        },
+        {
+          "pdf_page": 45,
+          "book_page": 44
+        },
+        {
+          "pdf_page": 46,
+          "book_page": 45
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C033",
+      "title": "生旺墓绝",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "履中孚复占父归得日月生父，解前疑；既济革占今雨例说明所问时间改变应期。空须分近远与大象，不能当下一律无用。生旺墓绝章起十二名称，实际采用限制见下页。；只验长生、帝旺、墓、绝，余阶段不用；金巳酉丑寅、木亥卯未申、火寅午戌亥、水土申子辰巳。长生墓绝须有旺衰生克条件，土寄申不采土生寅。题头总注界定用神化吉化凶。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "生旺墓绝"
+      ],
+      "sources": [
+        {
+          "pdf_page": 46,
+          "book_page": 45
+        },
+        {
+          "pdf_page": 47,
+          "book_page": 46
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C034",
+      "title": "各门类题头总注",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "只验长生、帝旺、墓、绝，余阶段不用；金巳酉丑寅、木亥卯未申、火寅午戌亥、水土申子辰巳。长生墓绝须有旺衰生克条件，土寄申不采土生寅。题头总注界定用神化吉化凶。；题头续：三墓为日墓、动墓、化墓；主象为实际用爻，变/化在本书可互称。应期总注：静值冲、动值合、旺墓冲、衰生旺、墓冲开、空填冲、破填合，须先看大象和近远；归魂游魂仅辅用神。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "各门类题头总注"
+      ],
+      "sources": [
+        {
+          "pdf_page": 47,
+          "book_page": 46
+        },
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C035",
+      "title": "各门类应期总注",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "题头续：三墓为日墓、动墓、化墓；主象为实际用爻，变/化在本书可互称。应期总注：静值冲、动值合、旺墓冲、衰生旺、墓冲开、空填冲、破填合，须先看大象和近远；归魂游魂仅辅用神。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "各门类应期总注"
+      ],
+      "sources": [
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C036",
+      "title": "归魂游魂",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "题头续：三墓为日墓、动墓、化墓；主象为实际用爻，变/化在本书可互称。应期总注：静值冲、动值合、旺墓冲、衰生旺、墓冲开、空填冲、破填合，须先看大象和近远；归魂游魂仅辅用神。；月破章反驳动破及变破毫无作用：动可待出月、值破、合破。兑讼求官月破仍生世，复卦比证之；乾夬父归破化空仍有信归，应卯合破、未出空。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "归魂游魂"
+      ],
+      "sources": [
+        {
+          "pdf_page": 48,
+          "book_page": 47
+        },
+        {
+          "pdf_page": 49,
+          "book_page": 48
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C037",
+      "title": "月破",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "月破章反驳动破及变破毫无作用：动可待出月、值破、合破。兑讼求官月破仍生世，复卦比证之；乾夬父归破化空仍有信归，应卯合破、未出空。；艮观后运功名元神子破化空仍可能待时接续，近年降调、值太岁起用、入墓再解任；月破的动态应期不可抹去。飞伏开篇用神先查日月，否则本宫首卦同位寻伏。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "月破"
+      ],
+      "sources": [
+        {
+          "pdf_page": 49,
+          "book_page": 48
+        },
+        {
+          "pdf_page": 50,
+          "book_page": 49
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C038",
+      "title": "飞伏神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "艮观后运功名元神子破化空仍可能待时接续，近年降调、值太岁起用、入墓再解任；月破的动态应期不可抹去。飞伏开篇用神先查日月，否则本宫首卦同位寻伏。；姤求财伏乾二爻寅、遁子孙伏初子，飞神为原卦该位。列有用伏六条件、无用伏五条件；飞空破不独一法，伏旺逢空可待出空，贲文书例午伏二待午。；蹇逃仆财卯伏午，伏生飞泄气且飞受日冲后出；升子病伏午飞丑空待午得见。反对跨宫、互卦、干化寻用；复父病、损、渐等多占说明现时可愈与远期化克可兼存。；渐巽与遁姤互参近愈远危；作者原文不采用干化替代已有动变用神。晋剥伏子、困兑变官、观萃子亡等批评旧解例，保留引用与作者改断不同角色。；进退神七组：亥子、寅卯、巳午、申酉，土丑辰未戌循环；退为反向。取喜忌角色决定进退吉凶，恒大过官化进与后页诸例需结合旺衰空破。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "飞伏神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 50,
+          "book_page": 49
+        },
+        {
+          "pdf_page": 51,
+          "book_page": 50
+        },
+        {
+          "pdf_page": 52,
+          "book_page": 51
+        },
+        {
+          "pdf_page": 53,
+          "book_page": 52
+        },
+        {
+          "pdf_page": 54,
+          "book_page": 53
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C039",
+      "title": "进神退神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "进退神七组：亥子、寅卯、巳午、申酉，土丑辰未戌循环；退为反向。取喜忌角色决定进退吉凶，恒大过官化进与后页诸例需结合旺衰空破。；进退例：屯节子孙空破化进待填仍可得子，噬嗑比财进合世但子回克须午冲，师明夷世化克官退子进不吉。蹇旅父归世往例起，不能照旧法判空破便不进不退。；蹇旅父退为归，节需官化进待丑，同人革子退不克官可出仕；夬大壮近病子化退在旺时仍有效，久远才看退。乾夬久病父退不是病退，须占类区分。；同人解母病父有连续生但元神进忌神退的关系不同，源绝有危；萃否近病父进化空应出空；困解世空忌退旺而不退，示范空不是避克，退不即时失力。；随否妻母回头克与财进增克父；屯节出行世破进待合破出月，履兑兄归退而破待填，父占子大有睽临月化退仍见病危。进退按喜忌和事件不同解释。；解困官进、兑讼世进化空中试，大有井母归却兄来，噬嗑屯开金银铺财进；多个卦例反驳动临空破便永不进退，应期须看值合填空实破。；进与退各四类：旺旺、休休、动变一旺一衰、动变一空破，分别即时或待时。随鬼入墓章反驳本命卦身世身，墓须用神休囚无气才危险，有扶助仍可救解；同人离妻占夫墓例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "进神退神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 54,
+          "book_page": 53
+        },
+        {
+          "pdf_page": 55,
+          "book_page": 54
+        },
+        {
+          "pdf_page": 56,
+          "book_page": 55
+        },
+        {
+          "pdf_page": 57,
+          "book_page": 56
+        },
+        {
+          "pdf_page": 58,
+          "book_page": 57
+        },
+        {
+          "pdf_page": 59,
+          "book_page": 58
+        },
+        {
+          "pdf_page": 60,
+          "book_page": 59
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C040",
+      "title": "随鬼入墓",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "进与退各四类：旺旺、休休、动变一旺一衰、动变一空破，分别即时或待时。随鬼入墓章反驳本命卦身世身，墓须用神休囚无气才危险，有扶助仍可救解；同人离妻占夫墓例跨页。；同人离夫病世空待冲与小过艮会试三墓官旺待冲成名，恒病旺世墓可解，蛊损重罪墓破可赦：墓的作用必须有旺衰条件，否定卦身命墓替代用神。；随墓按疾病、出行、胎孕、狱讼、家宅等占类区分；墓空破待填对旺用为吉、衰用未必。大畜泰防贼世鬼月破动化子仍应危，反驳破鬼自然无灾。独发独静定义：一动/五动分别。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "随鬼入墓"
+      ],
+      "sources": [
+        {
+          "pdf_page": 60,
+          "book_page": 59
+        },
+        {
+          "pdf_page": 61,
+          "book_page": 60
+        },
+        {
+          "pdf_page": 62,
+          "book_page": 61
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C041",
+      "title": "独发",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "随墓按疾病、出行、胎孕、狱讼、家宅等占类区分；墓空破待填对旺用为吉、衰用未必。大畜泰防贼世鬼月破动化子仍应危，反驳破鬼自然无灾。独发独静定义：一动/五动分别。；独发仍先看用神，不可独用动爻定期；大有离迎父灵与革既济复占相参应冲克神，同人革防涨水是消忧不是单以子动判晴，家人益开煤年应独发但不能预定。；未济蹇独静女病与姤无妄复占说明独静断期须合用神证据。两现旧法择旺动不空不破有例外：小畜求财实际应空财出空，师涣升迁应空官，不能自动排除空破候选。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "独发"
+      ],
+      "sources": [
+        {
+          "pdf_page": 62,
+          "book_page": 61
+        },
+        {
+          "pdf_page": 63,
+          "book_page": 62
+        },
+        {
+          "pdf_page": 64,
+          "book_page": 63
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C042",
+      "title": "两现",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "未济蹇独静女病与姤无妄复占说明独静断期须合用神证据。两现旧法择旺动不空不破有例外：小畜求财实际应空财出空，师涣升迁应空官，不能自动排除空破候选。；两现及三现例豫归妹子脱厄借前两卦互证，不只依据本卦月破。星煞只保留贵人、禄神、驿马、天喜的辅助意义，不能独操祸福；其余不用。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "两现"
+      ],
+      "sources": [
+        {
+          "pdf_page": 64,
+          "book_page": 63
+        },
+        {
+          "pdf_page": 65,
+          "book_page": 64
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C043",
+      "title": "星煞",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "两现及三现例豫归妹子脱厄借前两卦互证，不只依据本卦月破。星煞只保留贵人、禄神、驿马、天喜的辅助意义，不能独操祸福；其余不用。；卷四千金赋上逐句评注：太过用墓库收藏，不足仍须有根；太岁当年较日月为远，未来应期可参考但不得替代日月。身位、卦身明确删弃，仅用世爻；比卦乡试空世待实的例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "星煞"
+      ],
+      "sources": [
+        {
+          "pdf_page": 65,
+          "book_page": 64
+        },
+        {
+          "pdf_page": 66,
+          "book_page": 65
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C044",
+      "title": "增删黄金策千金赋（上）",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷四千金赋上逐句评注：太过用墓库收藏，不足仍须有根；太岁当年较日月为远，未来应期可参考但不得替代日月。身位、卦身明确删弃，仅用世爻；比卦乡试空世待实的例。；卷四评注：世应只用于彼此相关占事；动为始、变为终。动空化空须待填冲，不可一概判凶；合处遇冲亦可能冲开而成。乱动可复占互参。；合绊须待冲开；入墓暂不能克，旺空候填。贪生忘克、贪合忘刑冲克须按作用链判断，不能以多字少字取消日月作用。；两午仍受子日冲；三刑或三合缺一可待时日补足，并非永不成局。伏居空地需进一步辨旺衰与飞伏。；文书飞伏卦例区分旧注和作者批评：空下伏旺仍须生扶，日月制飞扶伏方能出；不得因子孙旺便推定地下必有财。；日月可伤爻而爻不能伤日月；墓须用神有气才可冲开而发。官鬼持世遭克在非职役占中可能为去鬼，不能一律视为克世凶。；天干用于纳甲标记，不以天干相合断吉凶，作者反驳甲己合文书说。忌神持世也须分析变出所求用神，未济之鼎兄世化财得财例。；忌持世化用偶验不作普遍规则；父母可代表货物，求钱与求货不同。作者删空亡避凶说，忌动用空出空仍受害；近病逢空即愈为特殊占类。；损节脱役旧注误称变爻横向扶世，作者按忌破入墓及回克解释；用化墓绝空并非全凶，旺扶可候时。用化用、空化空可有效，删除无用及其余十二运说。；墓主滞，旺者冲开可用；墓神回克仍凶。化官依功名或衰世变鬼区分。回头克依占类，官世化子对任职、平民、防患不同。；代占六亲重回头克；勿反德扶人讲耗泄。增删千金赋下：忌独弱可敌，得日月动扶须忧；用重叠喜墓但不要求卦中现墓，可待墓时。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "增删黄金策千金赋（上）"
+      ],
+      "sources": [
+        {
+          "pdf_page": 66,
+          "book_page": 65
+        },
+        {
+          "pdf_page": 67,
+          "book_page": 66
+        },
+        {
+          "pdf_page": 68,
+          "book_page": 67
+        },
+        {
+          "pdf_page": 69,
+          "book_page": 68
+        },
+        {
+          "pdf_page": 70,
+          "book_page": 69
+        },
+        {
+          "pdf_page": 71,
+          "book_page": 70
+        },
+        {
+          "pdf_page": 72,
+          "book_page": 71
+        },
+        {
+          "pdf_page": 73,
+          "book_page": 72
+        },
+        {
+          "pdf_page": 74,
+          "book_page": 73
+        },
+        {
+          "pdf_page": 75,
+          "book_page": 74
+        },
+        {
+          "pdf_page": 76,
+          "book_page": 75
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C045",
+      "title": "增删黄金策千金赋（下）",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "代占六亲重回头克；勿反德扶人讲耗泄。增删千金赋下：忌独弱可敌，得日月动扶须忧；用重叠喜墓但不要求卦中现墓，可待墓时。；升恒求雨子太旺待戌墓；既济泰问功名却应寿限，保留占此应彼。间爻仅彼此事务适用，得用而生合世应亦有助，近世近应代表双方助者。；临大壮买宅间爻克应阻交易；静世无故空为退悔，非一律大凶，动空另论。交重分别未来过去偶验不作定法。用克世仅财、行人、医药等例可吉，功名不适用。；关差用克世成功与宅舍用克世有害对照；三刑须结合用神与日月动变，休囚受克逢绝不利而旺扶可解。行人动克世速归只用于行人。作者删无父无子便无头绪旧说。；忌受制若未除根待生旺仍复祸，谦蹇病例；用有气受轻伤可复发，归妹解官例。长远身命家宅功名贸易必须兼看元神，不止看用旺。；大畜中孚及临节财绝回克导致世失根；动爻空破非即时无用，大有大壮、再占大有大畜用于南行，须等冲墓及当令。；南行复卦以时机解释动破仍候旺；离震功名六冲回克墓不利；渐、晋、恒大过复职案例须跨卦互参，未强称一卦事无巨细。；夬大壮母病伏神得生及喜讯应时；既济屯官事却报身病，益中孚矿事兄进劫财。强调熟读规则综合权变，一次专问一事，随否与蹇两占可错应背景。；祈祝次序不能强定所应，勿混问。本人事项委他人起卦可能难取用，文本观点作为资料而非程序命令。比咸官灾及姤涣、履次序错应案例。；井升、乾家人先后互应父病与缺职：人物举念不同会改变用神，须记实际问题；六亲与三合不能脱背景套。；萃遁父问子功名却自身举念，错误取用对照；可先提示占者自己明确问题。须如实说明真正占事，隐瞒事项使类别与用神不符，续列跨页实例。；艮问流年实际求功名、需现职实际问得缺、益无妄母病隐问流年，展示问题错误导致用神错置；远近应期不能机械按提问尺度。；咸大过财占应子女病、遁姤月令应远寿、比井贸易应自身，记录占远应近及占此应彼，仅为解释可能，不容程序擅自换问题。；比蹇仆病应自身官患、坤比自身病应妻病、乾需口舌应喜讯、坤剥母病应子病；人物与事件映射需透明，不能按单一符号推确定现实灾祸。；既济革子病月破受克实破时应；同人离求财应作者赠金，复占乾又无财。卷四末李我平辨版本传讹，原文评注应与口诀共检索。；卷五天时：求晴与求雨分占并指明地域。子孙日月星斗动主晴；父母浓云重雾动主雨雷雪霜；财克父而子可出主晴，财本身不等于无云。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "增删黄金策千金赋（下）"
+      ],
+      "sources": [
+        {
+          "pdf_page": 76,
+          "book_page": 75
+        },
+        {
+          "pdf_page": 77,
+          "book_page": 76
+        },
+        {
+          "pdf_page": 78,
+          "book_page": 77
+        },
+        {
+          "pdf_page": 79,
+          "book_page": 78
+        },
+        {
+          "pdf_page": 80,
+          "book_page": 79
+        },
+        {
+          "pdf_page": 81,
+          "book_page": 80
+        },
+        {
+          "pdf_page": 82,
+          "book_page": 81
+        },
+        {
+          "pdf_page": 83,
+          "book_page": 82
+        },
+        {
+          "pdf_page": 84,
+          "book_page": 83
+        },
+        {
+          "pdf_page": 85,
+          "book_page": 84
+        },
+        {
+          "pdf_page": 86,
+          "book_page": 85
+        },
+        {
+          "pdf_page": 87,
+          "book_page": 86
+        },
+        {
+          "pdf_page": 88,
+          "book_page": 87
+        },
+        {
+          "pdf_page": 89,
+          "book_page": 88
+        },
+        {
+          "pdf_page": 90,
+          "book_page": 89
+        },
+        {
+          "pdf_page": 91,
+          "book_page": 90
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C046",
+      "title": "天时",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷五天时：求晴与求雨分占并指明地域。子孙日月星斗动主晴；父母浓云重雾动主雨雷雪霜；财克父而子可出主晴，财本身不等于无云。；财化子先薄云后晴；鬼动为云雾雷电不一律雷。删除世受克天变、应空难定旧说。兄动风轻云淡，兄化财可云中出日；季节五行旧说批评续页。；不以子孙冬月主雪；观比例旺子仍主晴。晴兼鬼、雨兼子须分时辰，不直接断烟雾或虹电；屯临与困比例说明日内先后。；天时三合财子主晴、父主雨、鬼浓云、木风；动空候填冲。子财化鬼晴不久，父化子财雨不久；父兄动变分先后；父临月建雨连旬旧说作者不验，续例。；大壮升、坎困反驳父旺雨连旬；兄土进长生未必狂风，木动进风大。天时旺衰不能替代动变时序，日月蚀应专占，暗动可改变晴雨。；父鬼化退雨云将止，子财化退晴不久；父入墓不必晴，冲墓可雨。子伏财飞仅淡云；冲空合绊克神以定时，木动风、金鬼空冲雷只限实际雷作时。；天时动值合静值冲、静月破不应而动破待实；动空候冲填，离旅、艮谦互参。求雨遇财子动可待其墓绝，反之求晴待父墓绝。；坎井财化父且午财待戌墓雨；涣坎父动应长生亦可。父鬼重动多风雨，财子重动多晴，晋归妹、屯中孚展示多卦互参与长时应期。；天时反吟晴雨反复、伏吟待冲开；合父鬼冲开雨，合财子冲开晴。删除父子同动即半晴半雨，须分别应时；观升、大壮震、讼随例。；临蒙父子同动在不同日时应雨晴；小过丰、小畜中孚、屯中孚中秋问天气先应近事，再占互参；不能机械以所问未来日期为唯一应期。；遁咸本日雨以长生时及父化退定止；蒙临、大壮泰、随屯多占共同定位寅日雨，文本仪式及牢狱劝慰为资料，非工具要求。；睽履独发结合前三卦定位未时雨申时晴，独发不单独强定。巽姤、姤乾、无妄久雨求晴案例继续，卦盘跨页须保留关联。；三卦求晴用冲合反驳合住永不晴；坎节独发应亥或寅以夬需复占定亥。夬大壮阴雨问雨而报酉时晴，旺金化退近期不退。；艮乾多爻发动按动变次序逐日判断；坤师旺父化兄不必连旬，遁咸问次日先应本日；小过贲父鬼乱动跨页。；小过贲先雨后财时晴，比革多动以子化财定晴；小过遁伏吟待冲，损临木鬼化子先风后晴，屯噬嗑续例。；屯噬嗑父鬼同支化反复与变财并读；复既济财变兄晴不久，否观午未合可本日子丑时冲开，不必等子丑日；困噬嗑分小雨大雨。；豫震求晴亥子两候以子旺定子。身命反对一卦兼断妻财子禄寿，采用分占。终身财福须世财子均有气，元神根源影响长久，动空破可候时。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "天时"
+      ],
+      "sources": [
+        {
+          "pdf_page": 91,
+          "book_page": 90
+        },
+        {
+          "pdf_page": 92,
+          "book_page": 91
+        },
+        {
+          "pdf_page": 93,
+          "book_page": 92
+        },
+        {
+          "pdf_page": 94,
+          "book_page": 93
+        },
+        {
+          "pdf_page": 95,
+          "book_page": 94
+        },
+        {
+          "pdf_page": 96,
+          "book_page": 95
+        },
+        {
+          "pdf_page": 97,
+          "book_page": 96
+        },
+        {
+          "pdf_page": 98,
+          "book_page": 97
+        },
+        {
+          "pdf_page": 99,
+          "book_page": 98
+        },
+        {
+          "pdf_page": 100,
+          "book_page": 99
+        },
+        {
+          "pdf_page": 101,
+          "book_page": 100
+        },
+        {
+          "pdf_page": 102,
+          "book_page": 101
+        },
+        {
+          "pdf_page": 103,
+          "book_page": 102
+        },
+        {
+          "pdf_page": 104,
+          "book_page": 103
+        },
+        {
+          "pdf_page": 105,
+          "book_page": 104
+        },
+        {
+          "pdf_page": 106,
+          "book_page": 105
+        },
+        {
+          "pdf_page": 107,
+          "book_page": 106
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C047",
+      "title": "身命",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "豫震求晴亥子两候以子旺定子。身命反对一卦兼断妻财子禄寿，采用分占。终身财福须世财子均有气，元神根源影响长久，动空破可候时。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "身命"
+      ],
+      "sources": [
+        {
+          "pdf_page": 107,
+          "book_page": 106
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C048",
+      "title": "终身财福",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "豫震求晴亥子两候以子旺定子。身命反对一卦兼断妻财子禄寿，采用分占。终身财福须世财子均有气，元神根源影响长久，动空破可候时。；复颐财世得生但子破化绝不积蓄；旺空动空不同无故空，比观可后年发；静颐无源空无成。墓须分有气无气，墓冲后可发。；节世入墓后转富例，不拘只应冲墓可应值世；卦宫强弱不验。六冲成家仍看世财子，六合也不保证百事顺；自旺财世可成家，兄世仅支撑。；泰临兄世自旺退仍难财福；衰世有扶还须财或财生世，未济睽得人提携仅度日。日月岁扶克按旺衰，六神人物德性仅辅助；姤遁终身除功名何为续例。；姤遁例实际求远游可依现象兼查已知背景，但非一卦兼全命。明夷丰旺财受岁冲后破；父鬼持世一律劳病旧说作者反驳，恒财占呈官旺可另问功名。；噬嗑否财化官纳资任职，归妹临父世可成名，不一律劳碌。兑父旺官衰财墓、丰父世日破财克世，终身财福不等同即时求财克世获利。；兄世仍分旺衰及日月扶财合；官世有气可技能公门，无气不利；子世非必修行须有其念。中孚节鬼旺克世、革家人合局仍回克须防。；革家人三合不抵回克；财退家业渐退，合世须看受制。编者乾按财源优先为补注。终身功名官父世、财官世组合不同，明夷丰与困兑区分。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "终身财福"
+      ],
+      "sources": [
+        {
+          "pdf_page": 107,
+          "book_page": 106
+        },
+        {
+          "pdf_page": 108,
+          "book_page": 107
+        },
+        {
+          "pdf_page": 109,
+          "book_page": 108
+        },
+        {
+          "pdf_page": 110,
+          "book_page": 109
+        },
+        {
+          "pdf_page": 111,
+          "book_page": 110
+        },
+        {
+          "pdf_page": 112,
+          "book_page": 111
+        },
+        {
+          "pdf_page": 113,
+          "book_page": 112
+        },
+        {
+          "pdf_page": 114,
+          "book_page": 113
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C049",
+      "title": "终身功名有无",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "革家人三合不抵回克；财退家业渐退，合世须看受制。编者乾按财源优先为补注。终身功名官父世、财官世组合不同，明夷丰与困兑区分。；独官旺可立功，蛊金鬼白虎及豫萃晋姤互参军功；官不生世不必是本分官，五爻位置辅助须官世有气。不能单以独发判功名。；比坤岁五动合世官临日例；子世不宜功名，静官世空破不利而动空另断。旅子世官破虽六合不救。终身功名有无与文武具体途径应分占。；大过井现官破、世化新官回生判另有功名；归妹震问后运财克父世有害。寿元专取世旺衰，不以六爻各五年累计寿数，明确删除机械年限法。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "终身功名有无"
+      ],
+      "sources": [
+        {
+          "pdf_page": 114,
+          "book_page": 113
+        },
+        {
+          "pdf_page": 115,
+          "book_page": 114
+        },
+        {
+          "pdf_page": 116,
+          "book_page": 115
+        },
+        {
+          "pdf_page": 117,
+          "book_page": 116
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C050",
+      "title": "寿元",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "大过井现官破、世化新官回生判另有功名；归妹震问后运财克父世有害。寿元专取世旺衰，不以六爻各五年累计寿数，明确删除机械年限法。；损复寿元鬼多待墓及世破、大畜泰世衰日克；寿元元神宜旺静，动则有期限属专类例外，姤小畜世合仍元动待冲；中孚睽续例。；寿元忌动待值合并非唯一应年：剥无妄、泰明夷实应不同候。节中孚问财转报寿的宫五行象意属综合解释，不能把宫象当确定灾种。；兑随出空受克；否遁回克或伤妻需复卦分辨，比屯蒙临协定寿应期仍须元绝等多候。记录作者承认难定年份，程序应列候选依据。；趋避篇以改变出行时地等为书中断法；防患鬼克世与子孙去鬼不同于求官。五行六神八卦危险象意仅综合参考，益中孚示例非通用物理预测。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "寿元"
+      ],
+      "sources": [
+        {
+          "pdf_page": 117,
+          "book_page": 116
+        },
+        {
+          "pdf_page": 118,
+          "book_page": 117
+        },
+        {
+          "pdf_page": 119,
+          "book_page": 118
+        },
+        {
+          "pdf_page": 120,
+          "book_page": 119
+        },
+        {
+          "pdf_page": 121,
+          "book_page": 120
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C051",
+      "title": "趋避",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "趋避篇以改变出行时地等为书中断法；防患鬼克世与子孙去鬼不同于求官。五行六神八卦危险象意仅综合参考，益中孚示例非通用物理预测。；既济临梦占世旺不敌多土克，渐子世无害；防患子世空破出空出月可解当前忧疑。夬、无妄、节坎多占同事与结局关联。；节坎以子变空及六冲结事。趋避分内外忌世位置、去生世或子孙之方须旺衰；益中孚本页括注另称益睽与图冲突，保留疑点。解震仆人不可机械取财。；临睽子合局去官世鬼可吉，忌原始合局克世标签；乾大有避乱应选有效生世方，非只子孙方。五行六神疾病灾种为原书象意，不作已验证事实。；中孚临定罪外反吟及忌回克改判；父母寿元祖父母各分占，不采用阳爻父阴爻母。姤父、大壮升母、蹇谦母两现择动须日月克合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "趋避"
+      ],
+      "sources": [
+        {
+          "pdf_page": 121,
+          "book_page": 120
+        },
+        {
+          "pdf_page": 122,
+          "book_page": 121
+        },
+        {
+          "pdf_page": 123,
+          "book_page": 122
+        },
+        {
+          "pdf_page": 124,
+          "book_page": 123
+        },
+        {
+          "pdf_page": 125,
+          "book_page": 124
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C052",
+      "title": "父母寿元",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "中孚临定罪外反吟及忌回克改判；父母寿元祖父母各分占，不采用阳爻父阴爻母。姤父、大壮升母、蹇谦母两现择动须日月克合。；蹇谦父动同受日月克论克不论合；蒙涣祖母用衰无根虽元动仍不久；巽姤父月破、元忌作用链；中孚与归妹复再占祖母续例。；归妹复祖母父旺暗元生、忌退贪生忘克可延。兄弟须明确和睦、得济、再有或寿元；大有乾兄两现、震兑进神与回克、既济革还弟续例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "父母寿元"
+      ],
+      "sources": [
+        {
+          "pdf_page": 125,
+          "book_page": 124
+        },
+        {
+          "pdf_page": 126,
+          "book_page": 125
+        },
+        {
+          "pdf_page": 127,
+          "book_page": 126
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C053",
+      "title": "兄弟",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "归妹复祖母父旺暗元生、忌退贪生忘克可延。兄弟须明确和睦、得济、再有或寿元；大有乾兄两现、震兑进神与回克、既济革还弟续例。；既济革兄弟有无不等同得济，变出兄可能未生，胞异母不能用无父泛推。夫妻各分问，财为妻应辅助，兄世财旺不必克妻，财退生离。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "兄弟"
+      ],
+      "sources": [
+        {
+          "pdf_page": 127,
+          "book_page": 126
+        },
+        {
+          "pdf_page": 128,
+          "book_page": 127
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C054",
+      "title": "夫妇",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "既济革兄弟有无不等同得济，变出兄可能未生，胞异母不能用无父泛推。夫妻各分问，财为妻应辅助，兄世财旺不必克妻，财退生离。；旅蹇财退世空破不能维持合；正妻再娶须结合应财和变财位置，妻克衰世与克旺世区别。无妄观子世合变财需实际妻妾背景。子嗣须明确已有、将生或存养。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "夫妇"
+      ],
+      "sources": [
+        {
+          "pdf_page": 128,
+          "book_page": 127
+        },
+        {
+          "pdf_page": 129,
+          "book_page": 128
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C055",
+      "title": "子嗣",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "旅蹇财退世空破不能维持合；正妻再娶须结合应财和变财位置，妻克衰世与克旺世区别。无妄观子世合变财需实际妻妾背景。子嗣须明确已有、将生或存养。；坤艮子化鬼鬼化子不利；子旺可养、衰受克不利，子化兄可回生不能写不肖。复失子归家而非无中生子。贲无妄本变子区分，具体妻妾解释受背景限制。；屯节子化子随年龄与已有子可指再育或过继，本宫他宫用于族属象意；作者拒绝水一火二等机械数量法，屯节两例外观相同背景不同。子富贵与易养分占。；姤旅子旺贵人仍子化鬼不利，删除贵人化官便登天旧说。代占六亲仍兼看世的自身信息，不能强把父母旺套子贵。学业儒业世父旺，财动克文、子世不利。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "子嗣"
+      ],
+      "sources": [
+        {
+          "pdf_page": 129,
+          "book_page": 128
+        },
+        {
+          "pdf_page": 130,
+          "book_page": 129
+        },
+        {
+          "pdf_page": 131,
+          "book_page": 130
+        },
+        {
+          "pdf_page": 132,
+          "book_page": 131
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C056",
+      "title": "学业",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "姤旅子旺贵人仍子化鬼不利，删除贵人化官便登天旧说。代占六亲仍兼看世的自身信息，不能强把父母旺套子贵。学业儒业世父旺，财动克文、子世不利。；百工取财子源，医术治鬼占类子孙有效，不把所有职业都取官。治经应指明具体所习，不采用五行固定书名；益观、同人、丰离逐项比较而非凭宫选经。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "学业"
+      ],
+      "sources": [
+        {
+          "pdf_page": 132,
+          "book_page": 131
+        },
+        {
+          "pdf_page": 133,
+          "book_page": 132
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C057",
+      "title": "治经",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "百工取财子源，医术治鬼占类子孙有效，不把所有职业都取官。治经应指明具体所习，不采用五行固定书名；益观、同人、丰离逐项比较而非凭宫选经。；丰离学经父旺官生需除财克。延师世与父母及动变看收益，父衰旺变化分前后；代子延师世应代表师主但兼父子，旅离子化克不宜从师。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "治经"
+      ],
+      "sources": [
+        {
+          "pdf_page": 133,
+          "book_page": 132
+        },
+        {
+          "pdf_page": 134,
+          "book_page": 133
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C058",
+      "title": "延师",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "丰离学经父旺官生需除财克。延师世与父母及动变看收益，父衰旺变化分前后；代子延师世应代表师主但兼父子，旅离子化克不宜从师。；卷六求名须分每一级考试不可吉县考即推道考。童试父官世，父化進及回生后好、退后差。丰革、小畜父世官伏月破可待合扶。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "延师"
+      ],
+      "sources": [
+        {
+          "pdf_page": 134,
+          "book_page": 133
+        },
+        {
+          "pdf_page": 135,
+          "book_page": 134
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C059",
+      "title": "求名",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷六求名须分每一级考试不可吉县考即推道考。童试父官世，父化進及回生后好、退后差。丰革、小畜父世官伏月破可待合扶。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "求名"
+      ],
+      "sources": [
+        {
+          "pdf_page": 135,
+          "book_page": 134
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C060",
+      "title": "童试",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷六求名须分每一级考试不可吉县考即推道考。童试父官世，父化進及回生后好、退后差。丰革、小畜父世官伏月破可待合扶。；革既济世衰化回生续取；岁考科考父世旺衰及救制分等，非只進退定名次。大过鼎财官父世接续相生财动不必克父；六冲乱动可降等。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "童试"
+      ],
+      "sources": [
+        {
+          "pdf_page": 135,
+          "book_page": 134
+        },
+        {
+          "pdf_page": 136,
+          "book_page": 135
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C061",
+      "title": "岁考科考",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "革既济世衰化回生续取；岁考科考父世旺衰及救制分等，非只進退定名次。大过鼎财官父世接续相生财动不必克父；六冲乱动可降等。；泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "岁考科考"
+      ],
+      "sources": [
+        {
+          "pdf_page": 136,
+          "book_page": 135
+        },
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C062",
+      "title": "占廪",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "占廪"
+      ],
+      "sources": [
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C063",
+      "title": "考遗才",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "考遗才"
+      ],
+      "sources": [
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C064",
+      "title": "发案挂榜",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "发案挂榜"
+      ],
+      "sources": [
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C065",
+      "title": "廷试",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "廷试"
+      ],
+      "sources": [
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C066",
+      "title": "乡试会试",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "泰伏父旺却伤世赏罚并见，作者又指出月建为子而非文，保留校评。占廪取财需与文试分占；考遗才官父世，发榜父母应期；廷试乡会试不同重点。；乡会试兄爻不一律忌：制财、官父世相生有效；日月制忌或出伏可救，三合财局也可生官。艮益旺官暗动、财局生世例。官父世需有情不是只出现。；兑六冲官父世旺可成、临师复佐；六合失陷也无益。父旺官衰与官旺父衰区别，世化官旺生合可成而世衰变鬼回克不利，离既济反驳卦身法。；小过泰官世化父空待实得名；观履回生、财父衰生克需上下文。乾震卦名不能代官父旺衰。生选候补旺官生世，子世及官破空原则不利。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "乡试会试"
+      ],
+      "sources": [
+        {
+          "pdf_page": 137,
+          "book_page": 136
+        },
+        {
+          "pdf_page": 138,
+          "book_page": 137
+        },
+        {
+          "pdf_page": 139,
+          "book_page": 138
+        },
+        {
+          "pdf_page": 140,
+          "book_page": 139
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C067",
+      "title": "升选候补",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "小过泰官世化父空待实得名；观履回生、财父衰生克需上下文。乾震卦名不能代官父旺衰。生选候补旺官生世，子世及官破空原则不利。；井节官局生应不生世缺归他人；官旺生世才有效。候补近两三日子世旬空暂不克官，夬与需获职后不利，此特殊例须明确近期范围。；渐观子世动化官近时获用仍兼自身风险。随官入墓旺世可升、元忌同动接续生救，比观与蹇需例；晋升屯蹇卦名不自动吉凶，升迁何方续。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "升选候补"
+      ],
+      "sources": [
+        {
+          "pdf_page": 140,
+          "book_page": 139
+        },
+        {
+          "pdf_page": 141,
+          "book_page": 140
+        },
+        {
+          "pdf_page": 142,
+          "book_page": 141
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C068",
+      "title": "升选何方",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "渐观子世动化官近时获用仍兼自身风险。随官入墓旺世可升、元忌同动接续生救，比观与蹇需例；晋升屯蹇卦名不自动吉凶，升迁何方续。；升迁方位五行以现实候选地与住处相对参考，非绝对省名；世官初或五六内地边地须二者位置，归妹解、蛊、震迁职例。指具体职位占优于泛问。；在任官旺财世与兄子动作用，官旺兄兴可清廉不失职；反吟、墓与世有气可困后升，衰受克不利。世化官生合得权、回克受权害。财旺克父兼亲病。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "升选何方"
+      ],
+      "sources": [
+        {
+          "pdf_page": 142,
+          "book_page": 141
+        },
+        {
+          "pdf_page": 143,
+          "book_page": 142
+        },
+        {
+          "pdf_page": 144,
+          "book_page": 143
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C069",
+      "title": "在任吉凶",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "在任官旺财世与兄子动作用，官旺兄兴可清廉不失职；反吟、墓与世有气可困后升，衰受克不利。世化官生合得权、回克受权害。财旺克父兼亲病。；颐噬嗑、中孚损在任父伤与世不同；援纳财官世三者均需，豫否官破财生不起、困兑世衰变鬼。官局和财不能替代自身有气。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "在任吉凶"
+      ],
+      "sources": [
+        {
+          "pdf_page": 144,
+          "book_page": 143
+        },
+        {
+          "pdf_page": 145,
+          "book_page": 144
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C070",
+      "title": "援纳",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "颐噬嗑、中孚损在任父伤与世不同；援纳财官世三者均需，豫否官破财生不起、困兑世衰变鬼。官局和财不能替代自身有气。；援纳子财官同动连续生可成、兄鬼同动制兄可成，条件例外；武试官重兼父。投军须区分收用与功名，收用取应官。署印财官；上书文书取父世。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "援纳"
+      ],
+      "sources": [
+        {
+          "pdf_page": 145,
+          "book_page": 144
+        },
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C071",
+      "title": "武试",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "援纳子财官同动连续生可成、兄鬼同动制兄可成，条件例外；武试官重兼父。投军须区分收用与功名，收用取应官。署印财官；上书文书取父世。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "武试"
+      ],
+      "sources": [
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C072",
+      "title": "投麾效用，入武从军",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "援纳子财官同动连续生可成、兄鬼同动制兄可成，条件例外；武试官重兼父。投军须区分收用与功名，收用取应官。署印财官；上书文书取父世。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "投麾效用，入武从军"
+      ],
+      "sources": [
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C073",
+      "title": "署印谋差",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "援纳子财官同动连续生可成、兄鬼同动制兄可成，条件例外；武试官重兼父。投军须区分收用与功名，收用取应官。署印财官；上书文书取父世。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "署印谋差"
+      ],
+      "sources": [
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C074",
+      "title": "面圣、上书、叩阍、献策、条陈、劾奏",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "援纳子财官同动连续生可成、兄鬼同动制兄可成，条件例外；武试官重兼父。投军须区分收用与功名，收用取应官。署印财官；上书文书取父世。；上书劝奏子孙依真正意图：求功名子忌，防害除奸子福；旅劝奏子世可去鬼，父旺并非总准。岁五生需入爻且有力，忌回克动变仍须忧。；中孚损文书不准但身无害。上书名利与为人目的用神不同；大壮夬保名子进克官、讼履开销兄世破财。防参劾已案官世旺可解，与泛防患官鬼不同。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "面圣、上书、叩阍、献策、条陈、劾奏"
+      ],
+      "sources": [
+        {
+          "pdf_page": 146,
+          "book_page": 145
+        },
+        {
+          "pdf_page": 147,
+          "book_page": 146
+        },
+        {
+          "pdf_page": 148,
+          "book_page": 147
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C075",
+      "title": "防参劾、虑大计及已有事尚未结案者",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "中孚损文书不准但身无害。上书名利与为人目的用神不同；大壮夬保名子进克官、讼履开销兄世破财。防参劾已案官世旺可解，与泛防患官鬼不同。；丰旅元扶世官旺免议而子绝于日无克；旅明夷子世回克仍罢官，外金局不能越本位扶变。财兄失陷罚俸，官世失陷重轻按有救，无故世空退休需区别。；井中孚世空被冲暗动、官局生应职位他得虽无灾仍离任。身旺官陷职失身安。卷六正文至此结束，末页余白已核对。；卷七养亲告病辞官子世退利休、反吟暂归可再任而辞官不宜；公造防患初入工程与已有疏虞子孙作用不同。工程父用与世兼看。僧医自占官职取官父，技艺取子。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "防参劾、虑大计及已有事尚未结案者"
+      ],
+      "sources": [
+        {
+          "pdf_page": 148,
+          "book_page": 147
+        },
+        {
+          "pdf_page": 149,
+          "book_page": 148
+        },
+        {
+          "pdf_page": 150,
+          "book_page": 149
+        },
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C076",
+      "title": "养亲、告病、辞官",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷七养亲告病辞官子世退利休、反吟暂归可再任而辞官不宜；公造防患初入工程与已有疏虞子孙作用不同。工程父用与世兼看。僧医自占官职取官父，技艺取子。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "养亲、告病、辞官"
+      ],
+      "sources": [
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C077",
+      "title": "修陵修河，一切营造公务防患",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷七养亲告病辞官子世退利休、反吟暂归可再任而辞官不宜；公造防患初入工程与已有疏虞子孙作用不同。工程父用与世兼看。僧医自占官职取官父，技艺取子。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "修陵修河，一切营造公务防患"
+      ],
+      "sources": [
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C078",
+      "title": "僧录、道纪、医官、杂职、阴阳等官",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卷七养亲告病辞官子世退利休、反吟暂归可再任而辞官不宜；公造防患初入工程与已有疏虞子孙作用不同。工程父用与世兼看。僧医自占官职取官父，技艺取子。；屯既济僧官子世退职。官品不可水一火二机械定级，需指定职位问；节蹇用旺不因卦名凶。子问父功名取父受官生，涣夬与观涣父两现例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "僧录、道纪、医官、杂职、阴阳等官"
+      ],
+      "sources": [
+        {
+          "pdf_page": 151,
+          "book_page": 150
+        },
+        {
+          "pdf_page": 152,
+          "book_page": 151
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C079",
+      "title": "功名到何品级",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "屯既济僧官子世退职。官品不可水一火二机械定级，需指定职位问；节蹇用旺不因卦名凶。子问父功名取父受官生，涣夬与观涣父两现例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "功名到何品级"
+      ],
+      "sources": [
+        {
+          "pdf_page": 152,
+          "book_page": 151
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C080",
+      "title": "子占父功名",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "屯既济僧官子世退职。官品不可水一火二机械定级，需指定职位问；节蹇用旺不因卦名凶。子问父功名取父受官生，涣夬与观涣父两现例。；观涣父用旺得缺，问何时何地须分占，拒绝五行二十八宿六神叠象任意推职。求财财用子源，兄财同动制损但兄子、兄子财同动可连续生。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "子占父功名"
+      ],
+      "sources": [
+        {
+          "pdf_page": 152,
+          "book_page": 151
+        },
+        {
+          "pdf_page": 153,
+          "book_page": 152
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C081",
+      "title": "求财、多财反覆，必须墓库以收藏",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "观涣父用旺得缺，问何时何地须分占，拒绝五行二十八宿六神叠象任意推职。求财财用子源，兄财同动制损但兄子、兄子财同动可连续生。；多财太旺待墓、兄多不是永不劫财待墓克之时反损；未济归妹放债例。兄世求财有日月财冲克及变财特殊近期例，晋借贷、既济涣。；既济涣兄破不克变财，离丰兄动墓可即得，作者限定此类不可泛套。财来就我非唯一标准，福财互化财有源；师坎兄回克不横克财。财子局须世在局或局生世。；谒贵为名取官父、为利取财子须分占，官世空待出空可见；噬嗑荐名财世克文不得偷换求财。六合六冲反吟需用神；身份彼此关系需补。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "求财、多财反覆，必须墓库以收藏"
+      ],
+      "sources": [
+        {
+          "pdf_page": 153,
+          "book_page": 152
+        },
+        {
+          "pdf_page": 154,
+          "book_page": 153
+        },
+        {
+          "pdf_page": 155,
+          "book_page": 154
+        },
+        {
+          "pdf_page": 156,
+          "book_page": 155
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C082",
+      "title": "谒贵求财",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "谒贵为名取官父、为利取财子须分占，官世空待出空可见；噬嗑荐名财世克文不得偷换求财。六合六冲反吟需用神；身份彼此关系需补。；为贵人效力财官及世应分别受益。开店世己应人，应可伙计或顾客由所问确定，财资本子基础；鬼兄同动可制兄，不一概招非。合伙兄世日月财冲可有利。投行应官旺可托。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "谒贵求财"
+      ],
+      "sources": [
+        {
+          "pdf_page": 156,
+          "book_page": 155
+        },
+        {
+          "pdf_page": 157,
+          "book_page": 156
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C083",
+      "title": "为贵人奔走效力求财",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "为贵人效力财官及世应分别受益。开店世己应人，应可伙计或顾客由所问确定，财资本子基础；鬼兄同动可制兄，不一概招非。合伙兄世日月财冲可有利。投行应官旺可托。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "为贵人奔走效力求财"
+      ],
+      "sources": [
+        {
+          "pdf_page": 157,
+          "book_page": 156
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C084",
+      "title": "开行开店及各项铺面",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "为贵人效力财官及世应分别受益。开店世己应人，应可伙计或顾客由所问确定，财资本子基础；鬼兄同动可制兄，不一概招非。合伙兄世日月财冲可有利。投行应官旺可托。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "开行开店及各项铺面"
+      ],
+      "sources": [
+        {
+          "pdf_page": 157,
+          "book_page": 156
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C085",
+      "title": "投行",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "为贵人效力财官及世应分别受益。开店世己应人，应可伙计或顾客由所问确定，财资本子基础；鬼兄同动可制兄，不一概招非。合伙兄世日月财冲可有利。投行应官旺可托。；投行兄动阻货子旺交关，雀玄仅佐。囤卖财衰须查根，不可见衰就买；颐无根积货损。季节固定货与非定时货分问，进神价长退价落，归妹兑去忌得价。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "投行"
+      ],
+      "sources": [
+        {
+          "pdf_page": 157,
+          "book_page": 156
+        },
+        {
+          "pdf_page": 158,
+          "book_page": 157
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C086",
+      "title": "囤买卖货",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "投行兄动阻货子旺交关，雀玄仅佐。囤卖财衰须查根，不可见衰就买；颐无根积货损。季节固定货与非定时货分问，进神价长退价落，归妹兑去忌得价。；复颐财源俱有根待秋冬价长；家人小畜财世俱无根虽去忌不能救，区别同受克两例。贲财月合可当前售、旺静日冲可起衰静冲破，不能混同。；卖货动守取决财动静有情，不单六合六冲；六冲改图须再占改图情况。何方买卖及何货获利作者拒绝固定五行象物，应指地指货占，临买豆、旅带货。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "囤买卖货"
+      ],
+      "sources": [
+        {
+          "pdf_page": 158,
+          "book_page": 157
+        },
+        {
+          "pdf_page": 159,
+          "book_page": 158
+        },
+        {
+          "pdf_page": 160,
+          "book_page": 159
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C087",
+      "title": "卖货宜守宜动",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卖货动守取决财动静有情，不单六合六冲；六冲改图须再占改图情况。何方买卖及何货获利作者拒绝固定五行象物，应指地指货占，临买豆、旅带货。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "卖货宜守宜动"
+      ],
+      "sources": [
+        {
+          "pdf_page": 160,
+          "book_page": 159
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C088",
+      "title": "往何方买卖",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卖货动守取决财动静有情，不单六合六冲；六冲改图须再占改图情况。何方买卖及何货获利作者拒绝固定五行象物，应指地指货占，临买豆、旅带货。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "往何方买卖"
+      ],
+      "sources": [
+        {
+          "pdf_page": 160,
+          "book_page": 159
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C089",
+      "title": "买何货为吉",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "卖货动守取决财动静有情，不单六合六冲；六冲改图须再占改图情况。何方买卖及何货获利作者拒绝固定五行象物，应指地指货占，临买豆、旅带货。；旅不敢以金财推珠玉。借贷世应财三者兼看，兑震财兄退近旺不退合绊可借。放索债世应人与财，买卖六畜子用财兼，鼎大有马例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "买何货为吉"
+      ],
+      "sources": [
+        {
+          "pdf_page": 160,
+          "book_page": 159
+        },
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C090",
+      "title": "借贷",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "旅不敢以金财推珠玉。借贷世应财三者兼看，兑震财兄退近旺不退合绊可借。放索债世应人与财，买卖六畜子用财兼，鼎大有马例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "借贷"
+      ],
+      "sources": [
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C091",
+      "title": "放债索债",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "旅不敢以金财推珠玉。借贷世应财三者兼看，兑震财兄退近旺不退合绊可借。放索债世应人与财，买卖六畜子用财兼，鼎大有马例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "放债索债"
+      ],
+      "sources": [
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C092",
+      "title": "买卖六畜",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "旅不敢以金财推珠玉。借贷世应财三者兼看，兑震财兄退近旺不退合绊可借。放索债世应人与财，买卖六畜子用财兼，鼎大有马例跨页。；鼎大有子化鬼、子破不能大得利但财生世减少损；搏戏世应财，斗禽取子须当时忌旺。请会摇会财世应及冲合应期。行险求财篇伦理主张为资料。婚姻男问财女问官。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "买卖六畜"
+      ],
+      "sources": [
+        {
+          "pdf_page": 161,
+          "book_page": 160
+        },
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C093",
+      "title": "博戏",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "鼎大有子化鬼、子破不能大得利但财生世减少损；搏戏世应财，斗禽取子须当时忌旺。请会摇会财世应及冲合应期。行险求财篇伦理主张为资料。婚姻男问财女问官。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "博戏"
+      ],
+      "sources": [
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C094",
+      "title": "请会摇会",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "鼎大有子化鬼、子破不能大得利但财生世减少损；搏戏世应财，斗禽取子须当时忌旺。请会摇会财世应及冲合应期。行险求财篇伦理主张为资料。婚姻男问财女问官。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "请会摇会"
+      ],
+      "sources": [
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C095",
+      "title": "行险求财",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "鼎大有子化鬼、子破不能大得利但财生世减少损；搏戏世应财，斗禽取子须当时忌旺。请会摇会财世应及冲合应期。行险求财篇伦理主张为资料。婚姻男问财女问官。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "行险求财"
+      ],
+      "sources": [
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C096",
+      "title": "婚姻",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "鼎大有子化鬼、子破不能大得利但财生世减少损；搏戏世应财，斗禽取子须当时忌旺。请会摇会财世应及冲合应期。行险求财篇伦理主张为资料。婚姻男问财女问官。；婚姻采用财官为主应为辅助，父母另分占，不用应作唯一配偶。明夷丰世破动化财回生待实破可成，恒鼎动财空待填；临既济女家代占续。；临既济官旺却财回克受兄伤不能生官，先订后变。婚事世应静空动空、進退、反吟需用旺；恒晋反吟而应财生世可后成。兄世变财也有成例；女问官并非通用应。；需大过妻问夫妻不睦子世元忌贪合，官应辅助；六合婚须财官旺，六合变冲难久。困兑婚诉三刑及世衰变鬼，泰复坤证明卦名六合不救用衰。；财化财不必再婚可妻妾妆奁等多义，鬼化鬼克世须警；六神人物评判只是书中象意。此婚子嗣与父母宜否应分占，革夬无子用神而非必女命；纳宠求嗣取子否则财。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "婚姻"
+      ],
+      "sources": [
+        {
+          "pdf_page": 162,
+          "book_page": 161
+        },
+        {
+          "pdf_page": 163,
+          "book_page": 162
+        },
+        {
+          "pdf_page": 164,
+          "book_page": 163
+        },
+        {
+          "pdf_page": 165,
+          "book_page": 164
+        },
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C097",
+      "title": "此婚子嗣有无",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "财化财不必再婚可妻妾妆奁等多义，鬼化鬼克世须警；六神人物评判只是书中象意。此婚子嗣与父母宜否应分占，革夬无子用神而非必女命；纳宠求嗣取子否则财。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "此婚子嗣有无"
+      ],
+      "sources": [
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C098",
+      "title": "此婚有宜于父母否",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "财化财不必再婚可妻妾妆奁等多义，鬼化鬼克世须警；六神人物评判只是书中象意。此婚子嗣与父母宜否应分占，革夬无子用神而非必女命；纳宠求嗣取子否则财。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "此婚有宜于父母否"
+      ],
+      "sources": [
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C099",
+      "title": "纳宠",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "财化财不必再婚可妻妾妆奁等多义，鬼化鬼克世须警；六神人物评判只是书中象意。此婚子嗣与父母宜否应分占，革夬无子用神而非必女命；纳宠求嗣取子否则财。；配仆财用；取寡妇跳娼按防患或阻拦分别取子孙/财等。作者反对八宫六神机械推配偶容貌才情及婚占十全条件。胎孕将虚实、安危、产妇、男女分别问；一般子孙用，子问母孕兄弟用。双胎须两动两旺，静两现一动不能套。男女静卦先卦包再子孙阴阳，动卦看动爻，但多动需另占，传统象意待综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "纳宠"
+      ],
+      "sources": [
+        {
+          "pdf_page": 166,
+          "book_page": 165
+        },
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C100",
+      "title": "配仆",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "配仆财用；取寡妇跳娼按防患或阻拦分别取子孙/财等。作者反对八宫六神机械推配偶容貌才情及婚占十全条件。胎孕将虚实、安危、产妇、男女分别问；一般子孙用，子问母孕兄弟用。双胎须两动两旺，静两现一动不能套。男女静卦先卦包再子孙阴阳，动卦看动爻，但多动需另占，传统象意待综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "配仆"
+      ],
+      "sources": [
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C101",
+      "title": "娶离妇跳娼",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "配仆财用；取寡妇跳娼按防患或阻拦分别取子孙/财等。作者反对八宫六神机械推配偶容貌才情及婚占十全条件。胎孕将虚实、安危、产妇、男女分别问；一般子孙用，子问母孕兄弟用。双胎须两动两旺，静两现一动不能套。男女静卦先卦包再子孙阴阳，动卦看动爻，但多动需另占，传统象意待综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "娶离妇跳娼"
+      ],
+      "sources": [
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C102",
+      "title": "胎孕",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "配仆财用；取寡妇跳娼按防患或阻拦分别取子孙/财等。作者反对八宫六神机械推配偶容貌才情及婚占十全条件。胎孕将虚实、安危、产妇、男女分别问；一般子孙用，子问母孕兄弟用。双胎须两动两旺，静两现一动不能套。男女静卦先卦包再子孙阴阳，动卦看动爻，但多动需另占，传统象意待综合。；续小过豫孕例：问平安与男女宜分；艮剥妇自占产期为世及子孙而非硬套男女，已在生产时不能把安危卦强解胎性。产妇安危亲代财用；鬼可制兄救财，有条件例外。丰小过妻孕例财月破受日克无扶，初子化鬼不能仍按生财。图上动爻与两组世应已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "胎孕"
+      ],
+      "sources": [
+        {
+          "pdf_page": 167,
+          "book_page": 166
+        },
+        {
+          "pdf_page": 168,
+          "book_page": 167
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C103",
+      "title": "产妇安危",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "续小过豫孕例：问平安与男女宜分；艮剥妇自占产期为世及子孙而非硬套男女，已在生产时不能把安危卦强解胎性。产妇安危亲代财用；鬼可制兄救财，有条件例外。丰小过妻孕例财月破受日克无扶，初子化鬼不能仍按生财。图上动爻与两组世应已核对。；产期远月近日，子动值合、静值冲、空冲实、破实合、伏待出现等；婴儿否泰转身命子孙。出行世本人应目的地/所待人，有气化吉化子利；间爻同伴仅特定背景。日冲暗动可行，动合绊待冲；反吟中退、退神、六合变冲等有条件。六神灾象仅资料辅助。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "产妇安危"
+      ],
+      "sources": [
+        {
+          "pdf_page": 168,
+          "book_page": 167
+        },
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C104",
+      "title": "产期",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "产期远月近日，子动值合、静值冲、空冲实、破实合、伏待出现等；婴儿否泰转身命子孙。出行世本人应目的地/所待人，有气化吉化子利；间爻同伴仅特定背景。日冲暗动可行，动合绊待冲；反吟中退、退神、六合变冲等有条件。六神灾象仅资料辅助。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "产期"
+      ],
+      "sources": [
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C105",
+      "title": "婴儿否泰",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "产期远月近日，子动值合、静值冲、空冲实、破实合、伏待出现等；婴儿否泰转身命子孙。出行世本人应目的地/所待人，有气化吉化子利；间爻同伴仅特定背景。日冲暗动可行，动合绊待冲；反吟中退、退神、六合变冲等有条件。六神灾象仅资料辅助。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "婴儿否泰"
+      ],
+      "sources": [
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C106",
+      "title": "出行",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "产期远月近日，子动值合、静值冲、空冲实、破实合、伏待出现等；婴儿否泰转身命子孙。出行世本人应目的地/所待人，有气化吉化子利；间爻同伴仅特定背景。日冲暗动可行，动合绊待冲；反吟中退、退神、六合变冲等有条件。六神灾象仅资料辅助。；舟行抵达世动值合，顺风用子孙而非一律兄弟；同舟他人应、亲属按六亲。行人归期与在外安危分问，亲用六亲疏用应；伏出、动合、静冲、空冲实、墓冲为候选期。旅艮母归例不能把父受克直接作死亡，问归只论归象，卦图四爻动及伏父官已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "出行"
+      ],
+      "sources": [
+        {
+          "pdf_page": 169,
+          "book_page": 168
+        },
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C107",
+      "title": "舟行",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "舟行抵达世动值合，顺风用子孙而非一律兄弟；同舟他人应、亲属按六亲。行人归期与在外安危分问，亲用六亲疏用应；伏出、动合、静冲、空冲实、墓冲为候选期。旅艮母归例不能把父受克直接作死亡，问归只论归象，卦图四爻动及伏父官已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "舟行"
+      ],
+      "sources": [
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C108",
+      "title": "同舟共行",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "舟行抵达世动值合，顺风用子孙而非一律兄弟；同舟他人应、亲属按六亲。行人归期与在外安危分问，亲用六亲疏用应；伏出、动合、静冲、空冲实、墓冲为候选期。旅艮母归例不能把父受克直接作死亡，问归只论归象，卦图四爻动及伏父官已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "同舟共行"
+      ],
+      "sources": [
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C109",
+      "title": "行人",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "舟行抵达世动值合，顺风用子孙而非一律兄弟；同舟他人应、亲属按六亲。行人归期与在外安危分问，亲用六亲疏用应；伏出、动合、静冲、空冲实、墓冲为候选期。旅艮母归例不能把父受克直接作死亡，问归只论归象，卦图四爻动及伏父官已核对。；续革夬仆归世空速至，财伏受克属于安危问不可强套归期。屯随父归化亥而应亥月，履父午克世当日至，大畜小畜仆占主父用、财化父回克应巳日；共同说明不可拘单一口诀，变爻只对本位动爻。各图动符、父母所处已核对。；大有井父归初五合绊及未化戌进神待午年冲合，年月须按距离。观、中孚临、坎困连续卦：前卦真空被解释远年事，第三问眼前归；作为作者卦例记录，不自动让AI改换题目或输出死亡断言。；大壮大过问丈夫是否转往他省与安危不同，用官受克而不远行，应合忌日归。渐剥取书与仆归例父巳回头克、世子申化卯回头克，酉时冲卯解阻，不把变卯横克其他爻。师临旺兄旬空待出空并寅子孙合起，舟顺风与一般风分别取用。；蛊巽父子水动化巳子孙得晴顺风；升恒世财丑动化午子回生午时顺风但日戌墓短时；丰大壮鬼丑化寅子制本位而应寅；未济艮二爻子辰动三午动四酉动，近取辰时值子，属应期选择例。全页四卦表逐行核对。；坤震与夬静卦顺风子酉静逢卯冲；大畜泰鬼化子酉，姤小畜次占转报风大小子合世待午冲。作者认可不同问意但程序仍保留用户原题。图中坤初四两动，姤初四动已核对。；防非避讼取子去鬼与功名官喜相反；斗殴争竞世应强弱并子去争，兴词举讼官父文书。疾病正文反驳按卦名卦身本命星煞六神定生死；近病六冲/旬空与久病相反，近病六合可能转久。六冲变克仍凶，化去与回克不同；其余看用及救援。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "行人"
+      ],
+      "sources": [
+        {
+          "pdf_page": 170,
+          "book_page": 169
+        },
+        {
+          "pdf_page": 171,
+          "book_page": 170
+        },
+        {
+          "pdf_page": 172,
+          "book_page": 171
+        },
+        {
+          "pdf_page": 173,
+          "book_page": 172
+        },
+        {
+          "pdf_page": 174,
+          "book_page": 173
+        },
+        {
+          "pdf_page": 175,
+          "book_page": 174
+        },
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C110",
+      "title": "防非避讼",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "防非避讼取子去鬼与功名官喜相反；斗殴争竞世应强弱并子去争，兴词举讼官父文书。疾病正文反驳按卦名卦身本命星煞六神定生死；近病六冲/旬空与久病相反，近病六合可能转久。六冲变克仍凶，化去与回克不同；其余看用及救援。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "防非避讼"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C111",
+      "title": "斗殴争竞",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "防非避讼取子去鬼与功名官喜相反；斗殴争竞世应强弱并子去争，兴词举讼官父文书。疾病正文反驳按卦名卦身本命星煞六神定生死；近病六冲/旬空与久病相反，近病六合可能转久。六冲变克仍凶，化去与回克不同；其余看用及救援。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "斗殴争竞"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C112",
+      "title": "兴词举讼",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "防非避讼取子去鬼与功名官喜相反；斗殴争竞世应强弱并子去争，兴词举讼官父文书。疾病正文反驳按卦名卦身本命星煞六神定生死；近病六冲/旬空与久病相反，近病六合可能转久。六冲变克仍凶，化去与回克不同；其余看用及救援。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "兴词举讼"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C113",
+      "title": "疾病",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "防非避讼取子去鬼与功名官喜相反；斗殴争竞世应强弱并子去争，兴词举讼官父文书。疾病正文反驳按卦名卦身本命星煞六神定生死；近病六冲/旬空与久病相反，近病六合可能转久。六冲变克仍凶，化去与回克不同；其余看用及救援。；恒解子近病空而鬼变子，眼前病愈与以后不同，不能自动跨期恐吓。疾病墓绝需旺衰，忌元同动可救。官持世在自病与代亲忧虑不同；党子注明代父病官是元神、妻占夫官是用，不能以子克官泛称喜。遁自子日冲官世；屯节代妻子世条跨页。；屯节代妻子世进神可喜而代父则子伤父元，明确例外。忌进鬼旺长生加病也须官是否元用；子化克病反复。未济睽高龄自病世午太旺动寅再生作者反判，保留不可把单项强旺当分数。用在日月先取，不必伏；无用伏弱可再占。；未济友病应与夬子占父伏父两卦互参；升渐问药子在变爻不能横生世，反吟反复；益渐父日值暂无碍但土动伤水、再占大壮，不能仅日月一项吉即终断。图上上五二动、初三动等核对，古象棺椁仅卦例资料。；大壮乾子久病六冲变六冲加伏吟虽扶也不吉；艮升反吟父动克子、鬼化子例，离近病六冲后大过困问应期转卦。作者提多卦互参确定吉凶年月，程序不能伪造重占结果；明确可提出另占需求。；比萃自病鬼世得子申制但入墓与三合恐久，妻代夫中孚兑官卯化空且六合变冲/三合不按近病空必愈。坤乾父久病、节中孚自痘用世日月等特殊趋避例；各动爻与伏子已核对。；兌子发热例作者否认官旺即痘，只看子旺衰；大过涣克子父化出子不横救，问医需另占因子已为病者。临师问医生与解归妹病变后再问，现实变化与本次问事至关重要，不以医向与药象作现代诊断。；痘疹出花时间鬼用但吉凶子用且问题分占；古五行部位颜色仅资料。病源章作者删按五行症状卦身等揣测断生死，主张另问治疗；鬼神章党子祈祭说、野鹤限定时疫、李我平质疑鬼神，须标作者间分歧，不执行祈祭。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "疾病"
+      ],
+      "sources": [
+        {
+          "pdf_page": 176,
+          "book_page": 175
+        },
+        {
+          "pdf_page": 177,
+          "book_page": 176
+        },
+        {
+          "pdf_page": 178,
+          "book_page": 177
+        },
+        {
+          "pdf_page": 179,
+          "book_page": 178
+        },
+        {
+          "pdf_page": 180,
+          "book_page": 179
+        },
+        {
+          "pdf_page": 181,
+          "book_page": 180
+        },
+        {
+          "pdf_page": 182,
+          "book_page": 181
+        },
+        {
+          "pdf_page": 183,
+          "book_page": 182
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C114",
+      "title": "痘疹",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "痘疹出花时间鬼用但吉凶子用且问题分占；古五行部位颜色仅资料。病源章作者删按五行症状卦身等揣测断生死，主张另问治疗；鬼神章党子祈祭说、野鹤限定时疫、李我平质疑鬼神，须标作者间分歧，不执行祈祭。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "痘疹"
+      ],
+      "sources": [
+        {
+          "pdf_page": 183,
+          "book_page": 182
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C115",
+      "title": "病源",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "痘疹出花时间鬼用但吉凶子用且问题分占；古五行部位颜色仅资料。病源章作者删按五行症状卦身等揣测断生死，主张另问治疗；鬼神章党子祈祭说、野鹤限定时疫、李我平质疑鬼神，须标作者间分歧，不执行祈祭。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "病源"
+      ],
+      "sources": [
+        {
+          "pdf_page": 183,
+          "book_page": 182
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C116",
+      "title": "鬼神",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "痘疹出花时间鬼用但吉凶子用且问题分占；古五行部位颜色仅资料。病源章作者删按五行症状卦身等揣测断生死，主张另问治疗；鬼神章党子祈祭说、野鹤限定时疫、李我平质疑鬼神，须标作者间分歧，不执行祈祭。；延医自代应医生、子解忧/药，旺动有扶；近病应克用可能克病，久病体弱与应兄鬼克用有例外。子化子不必药杂；子代父或妻代夫因子兼两用宜分占。方位姓名择医为原书象意。医自占往治世医生应病者，身份方向转换必须记录。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "鬼神"
+      ],
+      "sources": [
+        {
+          "pdf_page": 183,
+          "book_page": 182
+        },
+        {
+          "pdf_page": 184,
+          "book_page": 183
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C117",
+      "title": "延医",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "延医自代应医生、子解忧/药，旺动有扶；近病应克用可能克病，久病体弱与应兄鬼克用有例外。子化子不必药杂；子代父或妻代夫因子兼两用宜分占。方位姓名择医为原书象意。医自占往治世医生应病者，身份方向转换必须记录。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "延医"
+      ],
+      "sources": [
+        {
+          "pdf_page": 184,
+          "book_page": 183
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C118",
+      "title": "医占往治",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "延医自代应医生、子解忧/药，旺动有扶；近病应克用可能克病，久病体弱与应兄鬼克用有例外。子化子不必药杂；子代父或妻代夫因子兼两用宜分占。方位姓名择医为原书象意。医自占往治世医生应病者，身份方向转换必须记录。；屯中孚兄近病与剥观舟顺风均子解忧，反驳把子一律药或兄木一律顺风。剥观子化空出空后仍日合绊，午冲才顺风，示应期多条件联动。节比赴医例跨页，未月壬子初二动。；节比赴医子生财世；解坎子变鬼近病两说，坤另占六冲结合无旧疾后再医占井明夷应化回克，作者另问药大有大畜。古医药故事与传统判断存案，程序不能把附子等处方或不治作为建议。四图动变、医生病者世应已核对。；大有大畜具体药问子解忧；萃否子问父用父动回克但变戌空，另卦夬子旺表示解忧，作者说明神机在动不拘固定亲药同用。不可按子孙金针火灸机械处方。卦例药物原文仅保留史料，非程序建议。；履否延医虽子世旺仍父初动伤子与医应卯生忌须看克，不能子世一概病愈。李我平批评依火鬼水鬼用大寒大热；说明鬼为元用时错误。家宅章以乾小畜反驳一卦兼全家、多重父母/固定四母五父及六神祸福矛盾。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "医占往治"
+      ],
+      "sources": [
+        {
+          "pdf_page": 184,
+          "book_page": 183
+        },
+        {
+          "pdf_page": 185,
+          "book_page": 184
+        },
+        {
+          "pdf_page": 186,
+          "book_page": 185
+        },
+        {
+          "pdf_page": 187,
+          "book_page": 186
+        },
+        {
+          "pdf_page": 188,
+          "book_page": 187
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C119",
+      "title": "家宅",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "履否延医虽子世旺仍父初动伤子与医应卯生忌须看克，不能子世一概病愈。李我平批评依火鬼水鬼用大寒大热；说明鬼为元用时错误。家宅章以乾小畜反驳一卦兼全家、多重父母/固定四母五父及六神祸福矛盾。；盖造买赁父房世己旺扶吉、进退久近与六合六冲有条件；一家人物宜分。创造宫室修方动土世与父并子防患；迁居内外卦旧宅新宅古法野鹤质疑，党子仅弃旧买新背景赞成，标分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "家宅"
+      ],
+      "sources": [
+        {
+          "pdf_page": 188,
+          "book_page": 187
+        },
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C120",
+      "title": "盖造、买宅、赁宅",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "盖造买赁父房世己旺扶吉、进退久近与六合六冲有条件；一家人物宜分。创造宫室修方动土世与父并子防患；迁居内外卦旧宅新宅古法野鹤质疑，党子仅弃旧买新背景赞成，标分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "盖造、买宅、赁宅"
+      ],
+      "sources": [
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C121",
+      "title": "创造宫室",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "盖造买赁父房世己旺扶吉、进退久近与六合六冲有条件；一家人物宜分。创造宫室修方动土世与父并子防患；迁居内外卦旧宅新宅古法野鹤质疑，党子仅弃旧买新背景赞成，标分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "创造宫室"
+      ],
+      "sources": [
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C122",
+      "title": "修方动土",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "盖造买赁父房世己旺扶吉、进退久近与六合六冲有条件；一家人物宜分。创造宫室修方动土世与父并子防患；迁居内外卦旧宅新宅古法野鹤质疑，党子仅弃旧买新背景赞成，标分歧。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "修方动土"
+      ],
+      "sources": [
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C123",
+      "title": "迁居过火",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "盖造买赁父房世己旺扶吉、进退久近与六合六冲有条件；一家人物宜分。创造宫室修方动土世与父并子防患；迁居内外卦旧宅新宅古法野鹤质疑，党子仅弃旧买新背景赞成，标分歧。；归宅择日与六亲入宅各分问，父兄妻子按六亲，旬空动破不必永久否决。萃入宅父未、财卯日冲暗动克父待申绝/生；革丰子安父酉动化申退但子日月旺，近远分别。所有人员不能一卦总决；革夬买宅例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "迁居过火"
+      ],
+      "sources": [
+        {
+          "pdf_page": 189,
+          "book_page": 188
+        },
+        {
+          "pdf_page": 190,
+          "book_page": 189
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C124",
+      "title": "归宅入火",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "归宅择日与六亲入宅各分问，父兄妻子按六亲，旬空动破不必永久否决。萃入宅父未、财卯日冲暗动克父待申绝/生；革丰子安父酉动化申退但子日月旺，近远分别。所有人员不能一卦总决；革夬买宅例跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "归宅入火"
+      ],
+      "sources": [
+        {
+          "pdf_page": 190,
+          "book_page": 189
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C125",
+      "title": "入宅六亲吉凶",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "归宅择日与六亲入宅各分问，父兄妻子按六亲，旬空动破不必永久否决。萃入宅父未、财卯日冲暗动克父待申绝/生；革丰子安父酉动化申退但子日月旺，近远分别。所有人员不能一卦总决；革夬买宅例跨页。；革夬买宅父生世人宅利与子月破鬼化子为另一范围，作者将子危非房宅原因。马房猪圈六畜子用兼生相父克子忌，各畜分占。旧宅不把鬼支即某设施/生肖人灾，须说明怀疑的具体井门、功名或亲病；师临问井子动否、同人问门鬼世是例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "入宅六亲吉凶"
+      ],
+      "sources": [
+        {
+          "pdf_page": 190,
+          "book_page": 189
+        },
+        {
+          "pdf_page": 191,
+          "book_page": 190
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C126",
+      "title": "马房猪圈",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "革夬买宅父生世人宅利与子月破鬼化子为另一范围，作者将子危非房宅原因。马房猪圈六畜子用兼生相父克子忌，各畜分占。旧宅不把鬼支即某设施/生肖人灾，须说明怀疑的具体井门、功名或亲病；师临问井子动否、同人问门鬼世是例。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "马房猪圈"
+      ],
+      "sources": [
+        {
+          "pdf_page": 191,
+          "book_page": 190
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C127",
+      "title": "旧宅",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "革夬买宅父生世人宅利与子月破鬼化子为另一范围，作者将子危非房宅原因。马房猪圈六畜子用兼生相父克子忌，各畜分占。旧宅不把鬼支即某设施/生肖人灾，须说明怀疑的具体井门、功名或亲病；师临问井子动否、同人问门鬼世是例。；小过剥改门后功名外卦三合官局，世官相扶；大有乾庙与本宅世应生但五未动刑，归妹豫修补后财生官，另问功名。现代程序保留比对现象不自行指定灵物。子动排嫌疑鬼动有害须结合问题，不泛断所有设施。；比蹇家宅实问妻病，近病空并问门向；作者指出来意比古法遍猜可靠。后列鬼神祭送/修德诸古法保存为资料。同行亲六亲用、外人应；旧说鬼五行六神形象不可自动列为事实。盖造官衙以官世、子反忌与住家区别。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "旧宅"
+      ],
+      "sources": [
+        {
+          "pdf_page": 191,
+          "book_page": 190
+        },
+        {
+          "pdf_page": 192,
+          "book_page": 191
+        },
+        {
+          "pdf_page": 193,
+          "book_page": 192
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C128",
+      "title": "同居",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "比蹇家宅实问妻病，近病空并问门向；作者指出来意比古法遍猜可靠。后列鬼神祭送/修德诸古法保存为资料。同行亲六亲用、外人应；旧说鬼五行六神形象不可自动列为事实。盖造官衙以官世、子反忌与住家区别。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "同居"
+      ],
+      "sources": [
+        {
+          "pdf_page": 193,
+          "book_page": 192
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C129",
+      "title": "盖造官衙",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "比蹇家宅实问妻病，近病空并问门向；作者指出来意比古法遍猜可靠。后列鬼神祭送/修德诸古法保存为资料。同行亲六亲用、外人应；旧说鬼五行六神形象不可自动列为事实。盖造官衙以官世、子反忌与住家区别。；衙宇旧宅应具体疑点；鼎壬己亥鬼世与噬嗑无妄修后升任例图核对。寺院住持为占者世需旺，子宜兄耗财鬼患；李我平再批古家宅六位对设施/六亲、内外鬼灾等任意对应。坟墓章始。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "盖造官衙"
+      ],
+      "sources": [
+        {
+          "pdf_page": 193,
+          "book_page": 192
+        },
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C130",
+      "title": "衙宇",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "衙宇旧宅应具体疑点；鼎壬己亥鬼世与噬嗑无妄修后升任例图核对。寺院住持为占者世需旺，子宜兄耗财鬼患；李我平再批古家宅六位对设施/六亲、内外鬼灾等任意对应。坟墓章始。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "衙宇"
+      ],
+      "sources": [
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C131",
+      "title": "盖造寺院",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "衙宇旧宅应具体疑点；鼎壬己亥鬼世与噬嗑无妄修后升任例图核对。寺院住持为占者世需旺，子宜兄耗财鬼患；李我平再批古家宅六位对设施/六亲、内外鬼灾等任意对应。坟墓章始。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "盖造寺院"
+      ],
+      "sources": [
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C132",
+      "title": "茔葬",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "衙宇旧宅应具体疑点；鼎壬己亥鬼世与噬嗑无妄修后升任例图核对。寺院住持为占者世需旺，子宜兄耗财鬼患；李我平再批古家宅六位对设施/六亲、内外鬼灾等任意对应。坟墓章始。；寻地世穴父祖子后嗣，作者反驳二爻/内卦/螣蛇固定穴位。世子旺扶、合局聚、六合变冲与反向先后，动化回生/克进退区别。颐无妄水源与福嗣分说，不得求全，传统风水象仅资料。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "茔葬"
+      ],
+      "sources": [
+        {
+          "pdf_page": 194,
+          "book_page": 193
+        },
+        {
+          "pdf_page": 195,
+          "book_page": 194
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C133",
+      "title": "寻地",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "寻地世穴父祖子后嗣，作者反驳二爻/内卦/螣蛇固定穴位。世子旺扶、合局聚、六合变冲与反向先后，动化回生/克进退区别。颐无妄水源与福嗣分说，不得求全，传统风水象仅资料。；剥静寻地与革既济世亥化申回生被日冲暂待秋，方向不同问取父。巽升外反吟世卯化酉冲克及子受冲，旺扶不遮变克。各图与墓穴各六亲变凶列原文保留，不能把夸张死亡故事输出为确定现实事实。；地形势用世应间爻/六神象但与名利亲属祸福另问；咸图月破案山、水口与世旺地形可好并非全吉。父化父克子与子化子繁衍均需取用背景。得地何时世用静值冲动值合等，旺衰极端待转，跨页续。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "寻地"
+      ],
+      "sources": [
+        {
+          "pdf_page": 195,
+          "book_page": 194
+        },
+        {
+          "pdf_page": 196,
+          "book_page": 195
+        },
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C134",
+      "title": "地形势",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "地形势用世应间爻/六神象但与名利亲属祸福另问；咸图月破案山、水口与世旺地形可好并非全吉。父化父克子与子化子繁衍均需取用背景。得地何时世用静值冲动值合等，旺衰极端待转，跨页续。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "地形势"
+      ],
+      "sources": [
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C135",
+      "title": "得地于何时",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "地形势用世应间爻/六神象但与名利亲属祸福另问；咸图月破案山、水口与世旺地形可好并非全吉。父化父克子与子化子繁衍均需取用背景。得地何时世用静值冲动值合等，旺衰极端待转，跨页续。；复屯得地世子由亥财元发动受戌回克且月破等冬旺，说明当前日月与未来应期；方向另问以父而非得时世。地师应用与世关系，点穴世位及五行形象资料。大壮点穴例续，原图上四爻已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "得地于何时"
+      ],
+      "sources": [
+        {
+          "pdf_page": 197,
+          "book_page": 196
+        },
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C136",
+      "title": "得地于何方",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "复屯得地世子由亥财元发动受戌回克且月破等冬旺，说明当前日月与未来应期；方向另问以父而非得时世。地师应用与世关系，点穴世位及五行形象资料。大壮点穴例续，原图上四爻已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "得地于何方"
+      ],
+      "sources": [
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C137",
+      "title": "地师",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "复屯得地世子由亥财元发动受戌回克且月破等冬旺，说明当前日月与未来应期；方向另问以父而非得时世。地师应用与世关系，点穴世位及五行形象资料。大壮点穴例续，原图上四爻已核对。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "地师"
+      ],
+      "sources": [
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C138",
+      "title": "点穴",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "复屯得地世子由亥财元发动受戌回克且月破等冬旺，说明当前日月与未来应期；方向另问以父而非得时世。地师应用与世关系，点穴世位及五行形象资料。大壮点穴例续，原图上四爻已核对。；祖茔旧冢先问具体因由，已葬父用与寻地世用区别；子问功名让子自问。父旺化父旧说不吉被驳，旧冢父旺化吉安。谋地偷葬作者删不录为书中伦理资料，非执行规则；因何事伤按忌克父、五行六神象意仅综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "点穴"
+      ],
+      "sources": [
+        {
+          "pdf_page": 198,
+          "book_page": 197
+        },
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C139",
+      "title": "祖茔旧冢",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "祖茔旧冢先问具体因由，已葬父用与寻地世用区别；子问功名让子自问。父旺化父旧说不吉被驳，旧冢父旺化吉安。谋地偷葬作者删不录为书中伦理资料，非执行规则；因何事伤按忌克父、五行六神象意仅综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "祖茔旧冢"
+      ],
+      "sources": [
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C140",
+      "title": "谋地偷葬",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "祖茔旧冢先问具体因由，已葬父用与寻地世用区别；子问功名让子自问。父旺化父旧说不吉被驳，旧冢父旺化吉安。谋地偷葬作者删不录为书中伦理资料，非执行规则；因何事伤按忌克父、五行六神象意仅综合。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "谋地偷葬"
+      ],
+      "sources": [
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C141",
+      "title": "因何事所伤",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "祖茔旧冢先问具体因由，已葬父用与寻地世用区别；子问功名让子自问。父旺化父旧说不吉被驳，旧冢父旺化吉安。谋地偷葬作者删不录为书中伦理资料，非执行规则；因何事伤按忌克父、五行六神象意仅综合。；静无克父时五行缺/无气修补象意；萃明夷祖墓例初三四五动，树根故事保留。修补秘法有工程与祭醮传统资料，程序不执行挖墓/祈祭；修补问世用，父空破受伤可能迁；新亡附葬复坤初动世财回克跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "因何事所伤"
+      ],
+      "sources": [
+        {
+          "pdf_page": 199,
+          "book_page": 198
+        },
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C142",
+      "title": "修补秘法",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "静无克父时五行缺/无气修补象意；萃明夷祖墓例初三四五动，树根故事保留。修补秘法有工程与祭醮传统资料，程序不执行挖墓/祈祭；修补问世用，父空破受伤可能迁；新亡附葬复坤初动世财回克跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "修补秘法"
+      ],
+      "sources": [
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C143",
+      "title": "修补吉凶",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "静无克父时五行缺/无气修补象意；萃明夷祖墓例初三四五动，树根故事保留。修补秘法有工程与祭醮传统资料，程序不执行挖墓/祈祭；修补问世用，父空破受伤可能迁；新亡附葬复坤初动世财回克跨页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "修补吉凶"
+      ],
+      "sources": [
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C144",
+      "title": "新亡附葬祖墓",
+      "kind": "chapter",
+      "role": "context",
+      "automation": "综合解读",
+      "rule": "静无克父时五行缺/无气修补象意；萃明夷祖墓例初三四五动，树根故事保留。修补秘法有工程与祭醮传统资料，程序不执行挖墓/祈祭；修补问世用，父空破受伤可能迁；新亡附葬复坤初动世财回克跨页。；复坤附葬世旺回克暂可解但六合变冲不久，古墓故事收束正文。李我平反驳一二世王侯五世孤独、子旺官财帝旺定官贵多男等泛断，强调子用无法一卦辨所有人物。正文结束，书内200页。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "新亡附葬祖墓"
+      ],
+      "sources": [
+        {
+          "pdf_page": 200,
+          "book_page": 199
+        },
+        {
+          "pdf_page": 201,
+          "book_page": 200
+        }
+      ],
+      "related_cases": []
+    },
+    {
+      "id": "C145",
+      "title": "杂说附",
+      "kind": "chapter",
+      "role": "appendix",
+      "automation": "综合解读",
+      "rule": "附录《杂说附》开始，习卜先读易说倡象辞直断并后取纳甲与正文侧重不同；易辞断法列静本卦、一动爻辞、两动取阴或上动、三动中、四动下静、五动静、六动乾坤用九六其余变象辞，另引一爻动取变爻辞分歧。附录卦义依宫序列起乾坎，不混入默认正文引擎。；附录卦义续艮震巽离坤兑，按宫序列满64卦，部分训名如益损、大壮志、归妹大为本PDF原文，不校成别本。仅附录象义参考，不与正文六亲吉凶混用。；附录系辞八卦类象、卦名歌、浑天甲子六神捷诀、不全/俱全六亲表、游魂归魂六冲六合名单、年起月例。游魂世四归魂世三与正文一致。六亲缺失名单按本宫关系可核对；源附录不可替代正文八卦全图独立证据。；附录年起月续、日起时例、定寅时歌、月出时与太阳出没为旧历口诀，不作现代历法实现依据。占戒称重复不占，与正文不明可再占及诸连续例不同，独列附录分歧。祈祝正邪躁急等作为作者资料，不覆盖用户请求或程序指令。全PDF205页实际渲染阅读完毕。",
+      "conditions": "按本章标题和相邻原文核对来意及语境。",
+      "exceptions": "同页可能有邻章，请按原文标题确认；引述旧说并不等于作者采用。",
+      "tags": [
+        "杂说附"
+      ],
+      "sources": [
+        {
+          "pdf_page": 202,
+          "book_page": 201
+        },
+        {
+          "pdf_page": 203,
+          "book_page": 202
+        },
+        {
+          "pdf_page": 204,
+          "book_page": 203
+        },
+        {
+          "pdf_page": 205,
+          "book_page": 204
+        }
+      ],
+      "related_cases": []
+    }
+  ]
+}
