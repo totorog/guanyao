@@ -35,7 +35,7 @@ async def invalid(request,error):return JSONResponse({'detail':str(error)},statu
 
 @app.get('/')
 @app.get('/settings')
-def index():return FileResponse(ROOT/'web/index.html')
+def index():return FileResponse(ROOT/'web/index.html',headers={'Cache-Control':'no-store'})
 
 @app.get('/api/docs')
 def interface_docs():return FileResponse(ROOT/'web/api.html')

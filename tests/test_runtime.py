@@ -49,3 +49,28 @@ def test_linux_xdg_location(monkeypatch, tmp_path):
     monkeypatch.setattr(sys, 'platform', 'linux')
     monkeypatch.setenv('XDG_DATA_HOME', str(tmp_path / 'xdg'))
     assert runtime.data_directory() == tmp_path / 'xdg' / 'guanyao'
+
+
+@pytest.mark.parametrize('version,expected', [('old-version', False), (None, False), ('current', True)])
+def test_launcher_does_not_reuse_an_old_running_version(monkeypatch, version, expected):
+    import io
+    import json
+    from scripts import launch
+    reply = dict(application='zsby-local', reading_pages=205, instance_id=launch.INSTANCE_ID,
+                 app_version=launch.APP_VERSION if version == 'current' else version)
+    class LocalProbe:
+        def open(self, url, timeout):
+            assert url == 'http://127.0.0.1:8765/api/meta'
+            return io.BytesIO(json.dumps(reply).encode())
+    monkeypatch.setattr(launch.urllib.request, 'build_opener', lambda *args: LocalProbe())
+    assert launch.is_our_server(8765) is expected
+
+
+@pytest.mark.parametrize('settings', [False, True])
+def test_upgrade_opens_a_versioned_page_url(settings):
+    from urllib.parse import urlsplit, parse_qs
+    from scripts import launch
+    address = urlsplit(launch.browser_url(8765, settings))
+    assert address.netloc == '127.0.0.1:8765'
+    assert address.path == ('/settings' if settings else '/')
+    assert parse_qs(address.query) == {'v': [launch.APP_VERSION]}

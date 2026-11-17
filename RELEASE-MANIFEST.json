@@ -1,7 +1,7 @@
 {
   "project": "guanyao",
   "name": "观爻 · 增删卜易",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "kb_version": "zsby-205-v1.2",
   "source_pdf_included": false,
   "page_images_included": false,
@@ -53,8 +53,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12876,
-      "sha256": "5d50bd5fdcda8c492d313fbfcaff83a2a070bba5623093d894551da2055a5cca"
+      "bytes": 13403,
+      "sha256": "6e1fd57343864bb0b9002a89a0792a87fb35f7d6e9f038cba1f3194241a48be8"
     },
     {
       "path": "SECURITY.md",
@@ -64,7 +64,7 @@
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "d915cc95d6ca8f47ae297713ed46d4e5c5d99ddd29fc3c61e263bdf305f2b5b0"
+      "sha256": "40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79"
     },
     {
       "path": "app/__init__.py",
@@ -98,8 +98,8 @@
     },
     {
       "path": "app/main.py",
-      "bytes": 7470,
-      "sha256": "6b3b87f51983f4a419cb1e7f5a55d2dcaeb357f588c37324a350732ba0feb8b8"
+      "bytes": 7507,
+      "sha256": "b207843dc970a5f36965c709d76463a4d08c8907104575948d82761b3e1e078c"
     },
     {
       "path": "app/runtime.py",
@@ -113,13 +113,28 @@
     },
     {
       "path": "docs/desktop.md",
-      "bytes": 3527,
-      "sha256": "65ffac3fc60dbe1516a9c0c6d9d0b539086af531fe5df30e6ecd088c774515eb"
+      "bytes": 3545,
+      "sha256": "fd9d64f8be1b2dbea6e1a02714216a728e99b494a8cdfbf708320b03fee938f7"
+    },
+    {
+      "path": "docs/release-0.4.0.md",
+      "bytes": 2022,
+      "sha256": "fd329c5deccc9779df2895db96a251c66ab471f40ca36b7407c22f7aa5124539"
+    },
+    {
+      "path": "docs/screenshots/home-20261117.jpg",
+      "bytes": 57297,
+      "sha256": "8ac75c5e15f8c720d7573517fe3d6334f4ff678c16e03a0e8ebd5898fc1aa2f3"
     },
     {
       "path": "docs/screenshots/home.png",
       "bytes": 671917,
       "sha256": "a6c18b41ad384b68d0172f8643fcb283e6b315bcc2ec81a56073cabe31251a8c"
+    },
+    {
+      "path": "docs/screenshots/settings-20261117.jpg",
+      "bytes": 74898,
+      "sha256": "0b0849db0c42bca603d6b208182090fd205d1c6ed1f2d3517f60db15d3f93893"
     },
     {
       "path": "docs/screenshots/settings.png",
@@ -128,8 +143,8 @@
     },
     {
       "path": "docs/visual-assets.md",
-      "bytes": 2117,
-      "sha256": "8c3c2c8697cee22fa24488441af7560ec294a6a052007624071191766893bcad"
+      "bytes": 2179,
+      "sha256": "9a4bb0b2fa9e98f060c025f991a9c280ff892982d07a5781f76f03d43af2ede0"
     },
     {
       "path": "knowledge/64卦原图对照.json",
@@ -228,8 +243,8 @@
     },
     {
       "path": "scripts/launch.py",
-      "bytes": 5403,
-      "sha256": "6e4f6492382717917bdb9b8cc88199dfdaede438f12641f78b0a9b9f968f9f2e"
+      "bytes": 5607,
+      "sha256": "c20771ff8a85e89380147390ce4d61148a9eaf78cb451752a7109aff6306c3e1"
     },
     {
       "path": "scripts/make_desktop.py",
@@ -238,8 +253,8 @@
     },
     {
       "path": "scripts/make_release.py",
-      "bytes": 9089,
-      "sha256": "fc4d1d248128fc68ebe94a0181b4a775810d0b0473a4dab6c3bd5745cacbf3f1"
+      "bytes": 9140,
+      "sha256": "4d6e0bb5ce66bb413e2e091238b8c80bbeda16da3e83a9e90003f7e221dbe8da"
     },
     {
       "path": "scripts/prepare_pdf.py",
@@ -1318,8 +1333,8 @@
     },
     {
       "path": "tests/test_api.py",
-      "bytes": 7380,
-      "sha256": "4bacfef644031dc82966b9810c735eef1b134ad323492de2d76a412fb69ae7cf"
+      "bytes": 7520,
+      "sha256": "8b1ff51654a333f6e747dee4e909c553f511a271211a154c05add3239eb587bd"
     },
     {
       "path": "tests/test_chart_sources.py",
@@ -1353,8 +1368,8 @@
     },
     {
       "path": "tests/test_runtime.py",
-      "bytes": 2169,
-      "sha256": "2d2c61a335b3c0b8fcfac7d2a56c412c3950d7feb012b85131c8e090ca4ae37d"
+      "bytes": 3345,
+      "sha256": "e58cb6c28e739a5718a1f073768d3eb5f7b77298634dff28d4debce93c557167"
     },
     {
       "path": "tests/test_settings_connection.py",
@@ -1368,8 +1383,8 @@
     },
     {
       "path": "web/app.js",
-      "bytes": 37985,
-      "sha256": "1188ca790eba0af421092bd83446782356eccf61329b9c5660ae0e70efa06b6a"
+      "bytes": 42194,
+      "sha256": "b812314c57ec924327c8373004a5aa09da56f9aeb0465dd2c20f2eae7ac1f8c4"
     },
     {
       "path": "web/assets/bagua.svg",
@@ -1403,8 +1418,8 @@
     },
     {
       "path": "web/experience.js",
-      "bytes": 15095,
-      "sha256": "5d830c85ac544aec50ce5e30f15a200ec4cd5807ca684e2234b64530501d9410"
+      "bytes": 15801,
+      "sha256": "3c0beafc9c6b062cea25d8d118de16d70a3218b6de88a5166939f7b5568d7a01"
     },
     {
       "path": "web/immersive.css",
@@ -1413,8 +1428,18 @@
     },
     {
       "path": "web/index.html",
-      "bytes": 19272,
-      "sha256": "6179b864b78b904f8ae14a08c2b9dc7e01fdd6e53c750db48b2097dd55c07047"
+      "bytes": 21594,
+      "sha256": "89017b92e70052755689d3fd45bf090e77e5499faf3c5826e7af9e1cd8ed2972"
+    },
+    {
+      "path": "web/refined.css",
+      "bytes": 31843,
+      "sha256": "b99ab95a9c7a09ebf3ed489178855e8cd6d8dd8d5935c6726fdf285e7c3a3cce"
+    },
+    {
+      "path": "web/refined.js",
+      "bytes": 4740,
+      "sha256": "47ec1358edb75b20a00dd64503b033daaf16d6bbbfd5c5ecfe4664488a246d49"
     },
     {
       "path": "web/style.css",

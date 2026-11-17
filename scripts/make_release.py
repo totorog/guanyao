@@ -18,14 +18,14 @@ ROOT = Path(__file__).resolve().parents[1]
 TOP = ('README.md', 'LICENSE', 'NOTICE.md', 'CONTRIBUTING.md', 'SECURITY.md',
        'VERSION', '.gitignore', '.dockerignore', 'Dockerfile', 'requirements.txt',
        'requirements-dev.txt', 'requirements-build.txt', 'start.sh', 'start.bat', '启动.command',
-       'docs/visual-assets.md', 'docs/desktop.md')
+       'docs/visual-assets.md', 'docs/desktop.md', 'docs/release-0.4.0.md')
 SCRIPTS = ('launch.py', 'make_release.py', 'verify_release.py', 'prepare_pdf.py',
            'sync_knowledge.py', 'validate_charts.py', 'extract_secondary_charts.py', 'import_codex_review.py', 'make_desktop.py')
 PATTERNS = ('app/*.py', 'web/*.html', 'web/*.css', 'web/*.js', 'web/assets/*.svg',
             'web/assets/*.png', 'web/assets/*.webp', 'web/assets/*.jpg', 'web/assets/*.jpeg',
             'knowledge/*.json', 'knowledge/*.md', 'knowledge/knowledge.sqlite3',
             'notes/*.json', 'notes/*.md', 'source/text/*.txt', 'tests/test_*.py',
-            'docs/screenshots/*.png', 'tests/fixtures/*.json')
+            'docs/screenshots/*.png', 'docs/screenshots/*.jpg', 'tests/fixtures/*.json')
 PRIVATE_PATH = re.compile(rb'(?:/(?:Users|home)/[^/\s\x00]+/|' +
     ('/private/' + 'var/' + 'folders/').encode() + rb'|[A-Za-z]:\\Users\\[^\\\s]+\\)')
 SECRET = re.compile(rb'(?:sk-(?:proj-)?[A-Za-z0-9_-]{24,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|glpat-[A-Za-z0-9_-]{20,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')

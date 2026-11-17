@@ -19,6 +19,7 @@ FROZEN = getattr(sys, 'frozen', False)
 ROOT = Path(sys._MEIPASS).resolve() if FROZEN else Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from app.runtime import instance_root
+APP_VERSION = (ROOT / 'VERSION').read_text(encoding='utf-8').strip()
 INSTANCE_ID = hashlib.sha256(str(instance_root()).encode('utf-8')).hexdigest()[:16]
 
 
@@ -45,9 +46,15 @@ def is_our_server(port):
             info = json.load(response)
         return (info.get('application') == 'zsby-local'
                 and info.get('reading_pages') == 205
-                and info.get('instance_id') == INSTANCE_ID)
+                and info.get('instance_id') == INSTANCE_ID
+                and info.get('app_version') == APP_VERSION)
     except (OSError, ValueError, urllib.error.URLError):
         return False
+
+
+def browser_url(port, settings=False):
+    route = 'settings' if settings else ''
+    return f'http://127.0.0.1:{port}/{route}?v={APP_VERSION}'
 
 
 def main():
@@ -79,7 +86,7 @@ def main():
     ports = [args.port] if args.port else range(8765, 8796)
     for port in ports:
         if is_our_server(port):
-            url = f'http://127.0.0.1:{port}/' + ('settings' if args.settings else '')
+            url = browser_url(port, args.settings)
             print('已复用正在运行的本机工具：' + url, flush=True)
             if not args.no_browser:
                 open_browser(url)
@@ -98,7 +105,7 @@ def main():
     if bound is None:
         print('未找到空闲端口。关闭占用程序后重试，或用 --port 指定端口。')
         return 1
-    url = f'http://127.0.0.1:{port}/' + ('settings' if args.settings else '')
+    url = browser_url(port, args.settings)
     print('本机工具地址：' + url, flush=True)
     print('此终端保持打开；按Control+C停止服务。', flush=True)
 

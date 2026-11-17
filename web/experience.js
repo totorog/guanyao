@@ -5,6 +5,7 @@
   const body = document.body;
   if (!body) return;
   const canvas = document.getElementById('atmosphere');
+  const surface = canvas?.closest('.cast-hero');
   const toggle = document.getElementById('motion-toggle');
   const status = document.getElementById('motion-status');
   const stage = document.querySelector('.oracle-stage');
@@ -41,7 +42,7 @@
 
   const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
   const normalize = value => ((value % 360) + 360) % 360;
-  const isVisible = () => !document.hidden;
+  const isVisible = () => !document.hidden && (!surface || surface.offsetParent !== null);
 
   function createParticles() {
     const count = compactScreen.matches ? 25 : 54;
@@ -53,14 +54,15 @@
   }
 
   function sizeCanvas() {
-    width = Math.max(1, window.innerWidth);
-    height = Math.max(1, window.innerHeight);
+    const bounds = surface?.getBoundingClientRect();
+    width = Math.max(1, bounds?.width || width);
+    height = Math.max(1, bounds?.height || height);
     ratio = Math.min(window.devicePixelRatio || 1, 1.5);
     if (canvas && context) {
       canvas.width = Math.round(width * ratio);
       canvas.height = Math.round(height * ratio);
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
+      canvas.style.width = '100%';
+      canvas.style.height = '100%';
       context.setTransform(ratio, 0, 0, ratio, 0, 0);
     }
     if (!particles.length) createParticles();
@@ -173,9 +175,13 @@
     }
   }
 
-  function burst(x = width * .5, y = height * .5) {
+  function burst(x, y) {
     if (!motion || !isVisible() || !context) return;
+    const bounds = canvas.getBoundingClientRect();
+    x = x === undefined ? width * .5 : x - bounds.left;
+    y = y === undefined ? height * .5 : y - bounds.top;
     if (!Number.isFinite(x) || !Number.isFinite(y)) return;
+    if (x < 0 || y < 0 || x > width || y > height) return;
     ripples.push({
       x: clamp(x, 0, width), y: clamp(y, 0, height), life: 0,
       duration: 1.8, radius: compactScreen.matches ? 100 : 170, phase: Math.random()
@@ -341,8 +347,9 @@
   });
 
   window.addEventListener('pointermove', event => {
-    pointer.targetX = clamp(event.clientX / width, 0, 1);
-    pointer.targetY = clamp(event.clientY / height, 0, 1);
+    const bounds = canvas?.getBoundingClientRect();
+    pointer.targetX = clamp((event.clientX - (bounds?.left || 0)) / width, 0, 1);
+    pointer.targetY = clamp((event.clientY - (bounds?.top || 0)) / height, 0, 1);
   }, { passive: true });
   window.addEventListener('pointerdown', event => {
     if (event.isPrimary === false || event.button !== 0) return;
@@ -352,6 +359,10 @@
   window.addEventListener('resize', sizeCanvas, { passive: true });
   window.addEventListener('blur', () => { if (drag) endDrag(); });
   document.addEventListener('visibilitychange', syncMotion);
+  for (const name of ['guanyao:view', 'guanyao:step']) document.addEventListener(name, () => {
+    queueMicrotask(() => { sizeCanvas(); syncMotion(); });
+  });
+  if (surface && typeof ResizeObserver !== 'undefined') new ResizeObserver(sizeCanvas).observe(surface);
   if (progress) new MutationObserver(readCastProgress).observe(progress, { childList: true, characterData: true, subtree: true });
   readCastProgress();
   sizeCanvas();

@@ -5,7 +5,7 @@ const statusNames={superseded:'已有修订解释',awaiting_codex:'等待当前 
 const statusName=s=>statusNames[s]||s;
 function node(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
 async function api(url,data){const r=await fetch(url,data?{method:'POST',headers:{'Content-Type':'application/json','X-Local-Client':'zsby'},body:JSON.stringify(data)}:{});let value;try{value=await r.json();}catch{throw Error('本机服务返回格式异常。');}if(!r.ok)throw Error(typeof value.detail==='string'?value.detail:JSON.stringify(value.detail));return value;}
-function show(view,refresh=true){document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==view);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(refresh&&view==='knowledge')loadKnowledge();if(refresh&&view==='history')loadHistory();if(refresh&&view==='settings')loadSettings();const address=new URL(window.location.href);address.pathname=view==='settings'?'/settings':'/';window.history.replaceState(null,'',address);window.scrollTo({top:0});}
+function show(view,refresh=true){document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==view);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));if(refresh&&view==='knowledge')loadKnowledge();if(refresh&&view==='history')loadHistory();if(refresh&&view==='settings'){$('settings-status').textContent='';$('settings-status').className='';loadSettings();}const address=new URL(window.location.href);address.pathname=view==='settings'?'/settings':'/';window.history.replaceState(null,'',address);document.body.dataset.view=view;document.dispatchEvent(new CustomEvent('guanyao:view',{detail:{view}}));window.scrollTo({top:0,behavior:'instant'});}
 function buildTosses(){
   const mode=$('input-mode').value,area=$('tosses');area.replaceChildren();
   for(let i=1;i<=6;i++){
@@ -44,29 +44,35 @@ function fillInput(d){
 function shanghaiNow(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date()).replace(' ','T');}
 function goCastStep(step){
   if(step===3){try{valuesFromForm();renderCastReview();}catch(e){$('cast-step-error').textContent=e.message;return;}}
-  castStep=step;$('input').dataset.step=step;document.querySelectorAll('.cast-page').forEach((page,i)=>page.hidden=i+1!==step);
+  castStep=step;$('input').dataset.step=step;document.body.dataset.castStep=step;document.dispatchEvent(new CustomEvent('guanyao:step',{detail:{step}}));document.querySelectorAll('.cast-page').forEach((page,i)=>page.hidden=i+1!==step);
   document.querySelectorAll('.cast-steps li').forEach(li=>{const active=Number(li.dataset.step)===step;li.classList.toggle('active',active);if(active)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');});
   $('cast-title').textContent=['先准备，再抛六次','逐次记录朝上的三面','核对记录，说明这次所问'][step-1];
   $('cast-subtitle').textContent=['每次三枚硬币一起抛。你只需记录朝上的正反面，程序会生成卦象。','抛一次记一次，共六次。按顺序填写，输错可以修改。','核对实际起卦时间与问题，随后由你配置的 AI 对照原书解读。'][step-1];
   if(step===2){renderFaceRecorder();updateCastNext();}
-  window.scrollTo({top:0});
+  window.scrollTo({top:0,behavior:'instant'});
 }
 function updateCastNext(){
   let ready=true;try{valuesFromForm();}catch{ready=false;}
-  $('cast-next').disabled=!ready;
+  $('cast-next').disabled=!ready;const finalStep=document.querySelector('[data-cast-step="3"]');if(finalStep)finalStep.disabled=!ready;
   const mode=$('input-mode').value;
+  $('cast-record-label').textContent=mode==='hexagram'?'录入卦象':'记录六次';
+  $('cast-record-note').textContent=mode==='hexagram'?'选择本卦与动爻':'由初爻到上爻';
+  if(castStep===2){
+    const headings={faces:['逐次记录朝上的三面','抛一次记一次，共六次。按顺序填写，输错可以修改。'],hexagram:['输入已有本卦与动爻','选择本卦，再勾选发动的爻。没有动爻时，留空即可。'],lines:['填写六次摇卦数值','按初爻到上爻填写 6、7、8、9，下一步核对卦象。'],coins:['填写六次铜钱背数','每次填写 0 至 3 个背面，先确认正反约定，六次保持一致。']};
+    const [title,subtitle]=headings[mode];$('cast-title').textContent=title;$('cast-subtitle').textContent=subtitle;
+  }
   $('cast-next').textContent=mode==='hexagram'?'卦象选好了，下一步':'六次记好了，下一步';
   $('recording-status').textContent=mode==='faces'&&coinEdit!==null?`请先保存正在修改的第${coinEdit+1}次结果。`:ready?'已记录完整，可以进入下一步核对。':mode==='faces'?`已记录 ${coinResults.filter(Boolean).length} / 6 次；填齐后可进入下一步。`:mode==='hexagram'?'请选择本卦，动爻可留空。':'请填齐六次结果。';
 }
 function showFaceFeedback(){
   const text=$('toss-entry').value;$('toss-error').textContent='';
-  if(!text.trim()){$('toss-feedback').textContent='';return;}
-  try{const v=CoinCast.valueOf(text,$('back-face').value);$('toss-feedback').textContent=`本次：${CoinCast.normalize(text)} · ${['老阴（动爻）','少阳（静爻）','少阴（静爻）','老阳（动爻）'][v-6]}`;}
-  catch{$('toss-feedback').textContent='请填三个正 / 反。';}
+  if(!text.trim()){$('toss-feedback').textContent='';$('record-toss').disabled=true;return;}
+  try{const v=CoinCast.valueOf(text,$('back-face').value);$('record-toss').disabled=$('toss-entry').disabled;$('toss-feedback').textContent=`本次：${CoinCast.normalize(text)} · ${['老阴（动爻）','少阳（静爻）','少阴（静爻）','老阳（动爻）'][v-6]}`;}
+  catch{$('record-toss').disabled=true;$('toss-feedback').textContent='请填三个正 / 反。';}
 }
 function renderFaceRecorder(){
   const count=coinResults.filter(Boolean).length,index=coinEdit!==null?coinEdit:coinResults.findIndex(v=>!v),finished=index<0;
-  $('toss-progress').textContent=`${count} / 6`;$('toss-counter').textContent=finished?'六次均已记录':`${coinEdit!==null?'正在修改第':'第'} ${index+1} 次 · 共 6 次`;
+  $('toss-progress').textContent=`${count} / 6`;$('record-progress-fill').style.width=`${count/6*100}%`;$('toss-counter').textContent=finished?'六次均已记录':`${coinEdit!==null?'正在修改第':'第'} ${index+1} 次 · 共 6 次`;
   $('toss-title').textContent=finished?'先核对六次记录，再进入下一步':'三枚硬币朝上是什么？';
   $('face-convention').textContent=`本次约定：“${$('back-face').value}”按原书的背计算，六次保持一致。`;
   $('toss-entry').disabled=$('record-toss').disabled=finished;document.querySelectorAll('#face-options button').forEach(b=>b.disabled=finished);
@@ -74,13 +80,13 @@ function renderFaceRecorder(){
   $('clear-confirmation').hidden=true;const rows=$('face-records');rows.replaceChildren();
   for(let i=0;i<6;i++){
     const row=node('div',undefined,'face-record'),label=node('div');label.append(node('span',`第${i+1}次 · ${i===0?'初爻':i===5?'上爻':i+1+'爻'}`,'help'),node('strong',coinResults[i]||'尚未记录'));
-    row.append(label);if(coinResults[i]){const button=node('button','修改','secondary small');button.type='button';button.setAttribute('aria-label',`修改第${i+1}次结果`);button.onclick=()=>{coinEdit=i;$('toss-entry').value=coinResults[i];renderFaceRecorder();showFaceFeedback();$('toss-entry').focus();};row.append(button);}rows.append(row);
+    row.classList.toggle('is-pending',!coinResults[i]);row.classList.toggle('is-current',i===index);row.append(label);if(coinResults[i]){const button=node('button','修改','secondary small');button.type='button';button.setAttribute('aria-label',`修改第${i+1}次结果`);button.onclick=()=>{coinEdit=i;$('toss-entry').value=coinResults[i];renderFaceRecorder();showFaceFeedback();$('toss-entry').focus();};row.append(button);}rows.append(row);
   }
   showFaceFeedback();updateCastNext();
 }
 function recordFace(){
   const index=coinEdit!==null?coinEdit:coinResults.findIndex(v=>!v);if(index<0)return;
-  try{coinResults[index]=CoinCast.normalize($('toss-entry').value);coinEdit=null;$('toss-entry').value='';renderFaceRecorder();if(coinResults.some(v=>!v))$('toss-entry').focus();}
+  try{coinResults[index]=CoinCast.normalize($('toss-entry').value);coinEdit=null;$('toss-entry').value='';renderFaceRecorder();if(coinResults.some(v=>!v)){if($('toss-entry').dataset.inputSource==='coins')document.querySelector('.oracle-coin[data-coin="0"]').focus({preventScroll:true});else $('toss-entry').focus();}else $('cast-next').focus({preventScroll:true});}
   catch(e){$('toss-error').textContent=e.message;$('toss-entry').focus();}
 }
 function renderCastReview(){
@@ -149,7 +155,7 @@ function originalSourcesContent(s){
   if(!s.examples.length)content.append(node('p',s.no_match_message,'notice'));
   else{
     content.append(node('p',`检出 ${s.exact_case_count} 例，展示 ${s.examples.length} 例。这里只按六爻阴阳和动爻匹配；判断仍须结合各自占事、日月与用神。`,'help'));
-    s.examples.forEach((c,i)=>{const d=node('details',undefined,'original-case');d.dataset.sourceKind='case';d.open=i===0;d.append(node('summary',c.id+' · '+c.title));const cal=c.calendar;const origin={explicit_printed_date:'原文明列',explicit_same_day_or_repeat:'原文明示同日或再占，日期承接',hypothetical_no_calendar:'教学假设，无实际日期',not_explicit_missing:'日期未明确'};d.append(node('p',`${cal.month_branch?cal.month_branch+'月':'月建未列'} · ${cal.day_ganzhi?cal.day_ganzhi+'日':'日干支未列'} · ${origin[cal.provenance]||cal.provenance}`,'help'),node('p',c.same_month_day?'原书日月与本次相同；占事及其他背景仍须另行核对。':'原书日月另列，不能照搬书例结论。','notice'));refs(d,c.sources);if(c.context_before){const context=node('details');context.append(node('summary','查看卦盘近前文节选'));(c.context_excerpts||[]).forEach(e=>{context.append(node('p',`近前文 · PDF ${e.pdf_page} / 书内 ${e.book_page}`,'help'));refs(context,[e]);context.append(node('pre',e.text,'original-quote'));});d.append(context);}c.excerpts.forEach(e=>{d.append(node('h4',`原页节选 · PDF ${e.pdf_page} / 书内 ${e.book_page}`),node('pre',e.text,'original-quote'));if(e.truncated)d.append(node('p','节选至此，后文请打开对应原页阅读。','help'));});(c.followups||[]).forEach(f=>{d.append(node('h4','原文还有后续占卦：'+f.id+' · '+f.title),node('p',f.note,'help'));refs(d,f.sources);});d.append(node('p',c.scope,'help'));content.append(d);});
+    s.examples.forEach((c,i)=>{const d=node('details',undefined,'original-case');d.dataset.sourceKind='case';d.open=false;d.append(node('summary',c.id+' · '+c.title));const cal=c.calendar;const origin={explicit_printed_date:'原文明列',explicit_same_day_or_repeat:'原文明示同日或再占，日期承接',hypothetical_no_calendar:'教学假设，无实际日期',not_explicit_missing:'日期未明确'};d.append(node('p',`${cal.month_branch?cal.month_branch+'月':'月建未列'} · ${cal.day_ganzhi?cal.day_ganzhi+'日':'日干支未列'} · ${origin[cal.provenance]||cal.provenance}`,'help'),node('p',c.same_month_day?'原书日月与本次相同；占事及其他背景仍须另行核对。':'原书日月另列，不能照搬书例结论。','notice'));refs(d,c.sources);if(c.context_before){const context=node('details');context.append(node('summary','查看卦盘近前文节选'));(c.context_excerpts||[]).forEach(e=>{context.append(node('p',`近前文 · PDF ${e.pdf_page} / 书内 ${e.book_page}`,'help'));refs(context,[e]);context.append(node('pre',e.text,'original-quote'));});d.append(context);}c.excerpts.forEach(e=>{d.append(node('h4',`原页节选 · PDF ${e.pdf_page} / 书内 ${e.book_page}`),node('pre',e.text,'original-quote'));if(e.truncated)d.append(node('p','节选至此，后文请打开对应原页阅读。','help'));});(c.followups||[]).forEach(f=>{d.append(node('h4','原文还有后续占卦：'+f.id+' · '+f.title),node('p',f.note,'help'));refs(d,f.sources);});d.append(node('p',c.scope,'help'));content.append(d);});
   }
   content.append(node('p',`原文展示索引：${s.version} · ${s.book}`,'help'));return content;
 }
@@ -178,12 +184,15 @@ async function refreshInterpretation(id){
 function renderResult(record,preview=false){
   currentRecord=preview?null:record;const address=new URL(window.location.href);if(preview)address.searchParams.delete('record');else address.searchParams.set('record',record.id);window.history.replaceState(null,'',address);const root=$('result-content');root.replaceChildren();const ch=record.chart;
   root.append(node('p',record.input?.question||(preview?'排盘预览':'尚未填写所问'),'result-question'));
+  const overview=node('div',undefined,'result-overview'),identity=node('div');identity.append(node('span','这一卦 · 已计算','eyebrow'),node('h2',ch.base.name+' → '+ch.changed.name),node('p',`${ch.base.palace}宫 · ${ch.moving_positions.length?'第 '+ch.moving_positions.join('、')+' 爻发动':'六爻皆静'} · 用神${ch.use_context.use_relative||'待补充'}`));overview.append(identity,node('span',record.ai?'解读已完成':preview?'卦盘预览':statusName(record.status),'badge'));root.append(overview);
+  const toc=node('div',undefined,'result-toc');for(const [id,label] of [['reading-conclusion','综合解读'],['chart-facts','六爻排盘'],['original-source-panel','原书与卦例']]){if(id==='reading-conclusion'&&!record.ai)continue;const b=node('button',label);b.type='button';b.onclick=()=>document.getElementById(id)?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});toc.append(b);}root.append(toc);
   if(record.ai){
-    const panel=node('div',undefined,'panel interpretation-panel');
+    const panel=node('div',undefined,'panel interpretation-panel');panel.id='reading-conclusion';
     panel.append(node('span',record.interpretation_origin==='codex_session'?'Codex 最终解释':'AI 综合判断','badge'),node('h2','这件事的判断'),node('p',record.ai.summary,'ai-summary'));
-    for(const [key,title] of [['favorable','有利的地方'],['unfavorable','主要阻碍'],['timing','先解决什么，以及何时观察'],['uncertainty','解释的限度']]){
-      panel.append(node('h3',title));(record.ai[key]||[]).forEach(x=>panel.append(node('p',x,'item')));
-    }
+    const sections=node('div',undefined,'reading-sections');
+    for(const [key,title] of [['favorable','有利的地方'],['unfavorable','主要阻碍'],['timing','何时观察与行动'],['uncertainty','解释的限度']]){
+      if(!(record.ai[key]||[]).length)continue;const section=node('section',undefined,'reading-section');section.append(node('h3',title));record.ai[key].forEach(x=>section.append(node('p',x,'item')));sections.append(section);
+    }panel.append(sections);
     const reasoning=node('details');reasoning.append(node('summary','查看取用理由、动变分析与逐条原文核对'),node('h3','取用理由'),node('p',record.ai.use_reason),node('h3','动变分析'));
     (record.ai.movement||[]).forEach(x=>reasoning.append(node('p',x,'item')));
     (record.ai.rule_checks||[]).forEach(r=>reasoning.append(node('h3',r.id),node('p',r.application),node('p','例外核对：'+r.exception_check,'help')));
@@ -212,7 +221,7 @@ function renderResult(record,preview=false){
     }
     ['md','json'].forEach(f=>{const link=node('a','导出 '+f.toUpperCase());link.href=`/api/history/${record.id}/export/${f}`;actions.append(link);});
   }
-  root.append(actions);const raw=rawCoinPanel(record.input);if(raw)root.append(raw);root.append(chartPanel(ch));
+  root.append(actions);const raw=rawCoinPanel(record.input);if(raw)root.append(raw);const facts=chartPanel(ch);facts.id='chart-facts';root.append(facts);
   const original=node('div',undefined,'panel original-sources');original.id='original-source-panel';original.append(node('h2','卦象对应的原书'),node('p','正在读取本卦、变卦原图与同盘书例…','help'));root.append(original);loadOriginalSources(original,record);
   if(record.references?.length){const panel=node('div',undefined,'panel');panel.append(node('h2','原书依据 · 已校验引用'));record.references.forEach(r=>{const line=node('div');line.append(node('strong',r.id+' '+r.title+' '));refs(line,r.sources);panel.append(line);});root.append(panel);}
   else{const panel=node('div',undefined,'panel');panel.append(node('h2','可供核对的正文依据'),node('p','下列是排盘与取用相关条目；最终解释完成后会显示实际使用的依据。','help'));(record.retrieved_ids||ch.rules).filter(id=>id.startsWith('R')).slice(0,15).forEach(id=>{const b=node('button',id,'reference');b.onclick=()=>viewCard(id);panel.append(b);});root.append(panel);}
@@ -220,11 +229,12 @@ function renderResult(record,preview=false){
 }
 async function perform(d,preview,route='api'){
   if(busy)return;busy=true;['preview','interpret','codex-interpret'].forEach(id=>$(id).disabled=true);$('input-status').className='';
-  const pendingText=preview?'正在排盘…':route==='api'?'正在对照原书解读，请稍候，通常需要一至两分钟…':'正在检查背景并保存给当前 Codex 的资料…';$('input-status').textContent=pendingText;
+  document.body.dataset.busy='true';$('cast-form').setAttribute('aria-busy','true');
+  const pendingText=preview?'正在排盘…':route==='api'?'正在对照原书解读，请稍候，通常需要一至两分钟…':'正在检查背景并保存给当前 Codex 的资料…';$('input-status').textContent=pendingText;$('app-operation').hidden=false;$('app-operation').textContent=pendingText;
   if(!$('result').hidden){const pending=node('p',pendingText,'notice');pending.id='result-request-status';pending.setAttribute('role','status');$('result-content').prepend(pending);$('result-content').querySelectorAll('.actions button').forEach(b=>b.disabled=true);}
   try{lastInput=d;const value=await api(preview?'/api/chart':route==='api'?'/api/interpret':'/api/codex/prepare',d);renderResult(preview?{input:d,chart:value}:value,preview);$('input-status').textContent='';}
   catch(e){$('input-status').textContent=e.message;$('input-status').className='error';if(!$('result').hidden){const pending=$('result-request-status');if(pending){pending.textContent=e.message;pending.className='notice error';}}}
-  finally{busy=false;$('result-content').querySelectorAll('.actions button').forEach(b=>b.disabled=false);['preview','interpret','codex-interpret'].forEach(id=>$(id).disabled=false);}
+  finally{busy=false;document.body.dataset.busy='false';$('cast-form').setAttribute('aria-busy','false');$('app-operation').hidden=true;$('result-content').querySelectorAll('.actions button').forEach(b=>b.disabled=false);['preview','interpret','codex-interpret'].forEach(id=>$(id).disabled=false);}
 }
 
 function renderCard(r){
@@ -245,32 +255,34 @@ function renderCard(r){
 }
 async function viewCard(id){try{const r=await api('/api/knowledge/'+id);knowledgeRequest++;show('knowledge',false);$('search').value=id;if(r.kind==='case')$('scope').value='cases';const root=$('knowledge-results');root.replaceChildren(renderCard(r));}catch(e){alert(e.message);}}
 async function loadKnowledge(){const request=++knowledgeRequest;try{const q=$('search').value;const r=/^[RACEDP]\d+$/.test(q.trim())?{entries:[await api('/api/knowledge/'+q.trim())]}:await api('/api/knowledge?q='+encodeURIComponent(q)+'&scope='+$('scope').value);if(request!==knowledgeRequest)return;$('knowledge-results').replaceChildren(...r.entries.map(renderCard));if(r.entries.length)$('knowledge-results').prepend(node('p',`当前显示${r.entries.length}条。关键词过宽时，可用卦名、页码或条目ID缩小范围。`,'help'));if(!r.entries.length)$('knowledge-results').append(node('p','未找到条目，请换一个关键词。','empty'));}catch(e){if(request!==knowledgeRequest)return;$('knowledge-results').textContent=e.message;}}
-async function loadHistory(){try{const rows=await api('/api/history');const root=$('history-results');root.replaceChildren();if(!rows.length)root.append(node('p','卦录尚空。完成第一次 AI 解卦后，问题、卦象与解释会保存在这里。','empty'));const completeIds=new Set(rows.map(r=>r.id));const visibleRows=rows.filter(r=>r.status!=='superseded'&&(r.status!=='codex_completed'||!completeIds.has(r.completed_record_id)));visibleRows.forEach(r=>{const panel=node('div',undefined,'panel list-row');const info=node('div');info.append(node('h2',r.question||'未填写问题'),node('p',`${r.base} → ${r.changed} · ${r.interpretation_origin==='codex_session'&&r.status==='complete'?'当前 Codex 已完成':statusName(r.status)} · ${r.created_at}`,'help'));const b=node('button','查看与导出','secondary');b.onclick=async()=>{try{renderResult(await readCompletedRecord(r.id));}catch(e){root.prepend(node('p',e.message,'error'));}};panel.append(info,b);root.append(panel);});}catch(e){$('history-results').textContent=e.message;}}
+async function loadHistory(){try{const rows=await api('/api/history');const root=$('history-results');root.replaceChildren();if(!rows.length)root.append(node('p','卦录尚空。完成第一次 AI 解卦后，问题、卦象与解释会保存在这里。','empty'));const completeIds=new Set(rows.map(r=>r.id));const visibleRows=rows.filter(r=>r.status!=='superseded'&&(r.status!=='codex_completed'||!completeIds.has(r.completed_record_id)));visibleRows.forEach(r=>{const panel=node('div',undefined,'panel list-row');const info=node('div');info.append(node('h2',r.question||'未填写问题'),node('p',`${r.base} → ${r.changed} · ${r.interpretation_origin==='codex_session'&&r.status==='complete'?'当前 Codex 已完成':statusName(r.status)} · ${r.created_at}`,'help'));const b=node('button','查看与导出','secondary');b.onclick=async()=>{try{renderResult(await readCompletedRecord(r.id));}catch(e){root.prepend(node('p',e.message,'error'));}};panel.append(info,b);root.append(panel);});}catch(e){$('history-results').textContent=e.message;}document.dispatchEvent(new CustomEvent('guanyao:history'));}
 function updateApiState(s){
+  $('model-status-card').dataset.state=s.configured?'ready':'empty';$('connection-title').textContent=s.configured?'配置已保存 · 待测试':'尚未配置';$('connection-description').textContent=s.configured?'模型 '+s.model+'。测试通过后，可返回卦象开始解读。':'填写自己的接口地址、模型名称与密钥。未配置时仍可排盘和检索原文。';
   $('api-state').classList.toggle('configured',s.configured);
   $('api-state').replaceChildren(document.createTextNode(s.configured?'API 已配置':'配置我的 API'),node('span','↗'));
 }
 async function loadSettings(){try{
   const s=await api('/api/settings');$('base-url').value=s.base_url;$('model').value=s.model;$('api-key').value='';
   $('key-state').textContent=s.has_key?'密钥已保存在本机，页面不回显。留空保存会保留原密钥。':'尚未保存密钥。排盘和知识检索可直接使用，AI 解读需要先配置。';
-  $('return-to-cast').hidden=!lastInput&&!currentRecord;updateApiState(s);
+  $('return-to-cast').hidden=!lastInput&&!currentRecord;updateApiState(s);document.dispatchEvent(new CustomEvent('guanyao:model',{detail:s}));
 }catch(e){$('settings-status').textContent=e.message;}}
 async function saveSettings(){
   const buttons=['save-settings','test-connection'];buttons.forEach(id=>$(id).disabled=true);$('settings-status').className='';$('settings-status').textContent='正在保存…';
   try{
     const s=await api('/api/settings',{base_url:$('base-url').value,model:$('model').value,api_key:$('api-key').value,clear_key:$('clear-key').checked});
-    $('api-key').value='';$('clear-key').checked=false;
-    $('settings-status').textContent=s.configured?'设置已保存。可测试连接，或返回卦象开始解读。':'设置已保存；请补齐模型名称和密钥后开始解读。';await loadSettings();
-  }catch(err){$('settings-status').textContent=err.message;$('settings-status').className='error';}
+    $('api-key').value='';$('api-key').type='password';$('toggle-key').textContent='显示';$('toggle-key').setAttribute('aria-pressed','false');$('toggle-key').setAttribute('aria-label','显示API密钥');$('clear-key').checked=false;
+    $('settings-status').textContent=s.configured?'设置已保存。可测试连接，或返回卦象开始解读。':'设置已保存；请补齐模型名称和密钥后开始解读。';await loadSettings();return true;
+  }catch(err){$('settings-status').textContent=err.message;$('settings-status').className='error';return false;}
   finally{buttons.forEach(id=>$(id).disabled=false);}
 }
 async function testConnection(){
+  if(!await saveSettings())return;
   $('test-connection').disabled=$('save-settings').disabled=true;$('settings-status').className='';$('settings-status').textContent='正在测试已保存的模型配置…';
-  try{const result=await api('/api/settings/test',{});$('settings-status').textContent=result.message;$('settings-status').className=result.ok?'success':'error';}
-  catch(err){$('settings-status').textContent=err.message;$('settings-status').className='error';}
+  try{const result=await api('/api/settings/test',{});$('settings-status').textContent=result.message;$('settings-status').className=result.ok?'success':'error';document.dispatchEvent(new CustomEvent('guanyao:model-test',{detail:result}));}
+  catch(err){$('settings-status').textContent=err.message;$('settings-status').className='error';document.dispatchEvent(new CustomEvent('guanyao:model-test',{detail:{ok:false,message:err.message}}));}
   finally{$('test-connection').disabled=$('save-settings').disabled=false;}
 }
-async function boot(){try{meta=await api('/api/meta');$('version').textContent='v'+(meta.app_version||'0.1.0')+' · '+meta.kb_version+' · 全文 205 页';meta.hexagrams.forEach(h=>$('hexagram').add(new Option(`${h.name} · ${h.palace}宫`,h.name)));meta.categories.forEach(c=>$('category').add(new Option(c.label,c.id)));for(const b of '子丑寅卯辰巳午未申酉戌亥')$('month').add(new Option(b,b));for(let i=1;i<=6;i++){const label=node('label',i+'爻'),check=node('input');check.type='checkbox';check.value=i;check.setAttribute('aria-label','动爻'+i);label.prepend(check);$('moving').append(label);}buildTosses();categoryHint();goCastStep(1);await loadSettings();const requested=new URL(window.location.href).searchParams.get('record');if(window.location.pathname==='/settings')show('settings',false);else if(requested)renderResult(await readCompletedRecord(requested));}catch(e){$('input-status').textContent='服务初始化失败：'+e.message;}}
+async function boot(){try{meta=await api('/api/meta');$('version').textContent='v'+(meta.app_version||'0.1.0')+' · '+meta.kb_version+' · 全文 205 页';meta.hexagrams.forEach(h=>$('hexagram').add(new Option(`${h.name} · ${h.palace}宫`,h.name)));meta.categories.forEach(c=>$('category').add(new Option(c.label,c.id)));for(const b of '子丑寅卯辰巳午未申酉戌亥')$('month').add(new Option(b,b));for(let i=1;i<=6;i++){const label=node('label',i+'爻'),check=node('input');check.type='checkbox';check.value=i;check.setAttribute('aria-label','动爻'+i);label.prepend(check);$('moving').append(label);}buildTosses();categoryHint();goCastStep(1);await loadSettings();const requested=new URL(window.location.href).searchParams.get('record');const settingsRoute=window.location.pathname==='/settings';if(requested)renderResult(await readCompletedRecord(requested));if(settingsRoute){$('return-to-cast').hidden=!currentRecord;show('settings',false);}}catch(e){$('input-status').textContent='服务初始化失败：'+e.message;}}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.view));
 $('api-state').onclick=()=>show('settings');
 $('input-mode').onchange=buildTosses;$('category').onchange=categoryHint;$('study-purpose').onchange=categoryHint;

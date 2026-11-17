@@ -29,6 +29,8 @@ def post(client, path, data):
 def test_read_routes_and_source_bounds(client):
     assert client.get('/').status_code == 200
     assert client.get('/settings').status_code == 200
+    assert client.get('/').headers['cache-control'] == 'no-store'
+    assert client.get('/settings').headers['cache-control'] == 'no-store'
     assert b'id="settings-form"' in client.get('/settings').content
     info = client.get('/api/meta').json()
     assert info['reading_pages'] == 205 and len(info['hexagrams']) == 64
