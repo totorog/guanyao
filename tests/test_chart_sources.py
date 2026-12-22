@@ -153,7 +153,9 @@ def test_original_page_latest_click_wins_and_late_closed_request_is_ignored():
     script=r"""
 const assert=require('node:assert/strict');
 let sourceRequest=0;
-const elements={'source-title':{},'source-image':{removeAttribute(k){delete this[k]}},'source-text':{parentElement:{}},'source-availability':{},'pdf-link':{removeAttribute(k){delete this[k]}},'source-dialog':{open:false,shows:0,showModal(){this.open=true;this.shows++}}};
+const meta={reading_pages:205};
+const matchMedia=()=>({matches:false});
+const elements={'source-prev':{},'source-next':{},'source-status':{},'source-title':{},'source-image':{removeAttribute(k){delete this[k]}},'source-text':{},'source-toggle':{},'source-transcript':{},'source-availability':{},'pdf-link':{removeAttribute(k){delete this[k]}},'source-dialog':{open:false,shows:0,showModal(){this.open=true;this.shows++}}};
 const $=id=>elements[id];
 const pending=new Map();
 const api=url=>new Promise(resolve=>pending.set(url,resolve));
@@ -186,9 +188,52 @@ const alert=message=>{throw Error(message)};
  assert.equal(elements['pdf-link'].hidden,true);
  assert.equal(elements['pdf-link'].href,undefined);
  assert.equal(elements['source-availability'].hidden,false);
- assert.equal(elements['source-text'].parentElement.open,true);
+ assert.equal(elements['source-transcript'].hidden,false);
+ assert.equal(elements['source-toggle'].hidden,true);
  assert.equal(elements['source-text'].textContent,'以钱代蓍正文');
+ const next=elements['source-next'].onclick();
+ pending.get('/api/page/9')({image:'/source/page/9.png',text:'第9页正文',pdf:'/source/book.pdf#page=9'});
+ await next;
+ assert.equal(elements['source-title'].textContent,'原书 · PDF 第 9 页');
+ assert.equal(elements['source-toggle'].hidden,false);
+ elements['source-toggle'].onclick();
+ assert.equal(elements['source-image'].hidden,true);
+ assert.equal(elements['source-transcript'].hidden,false);
+ elements['source-toggle'].onclick();
+ assert.equal(elements['source-image'].hidden,false);
+ assert.equal(elements['source-transcript'].hidden,true);
+ for(const p of [1,205]){
+   const ready=openSource(p);
+   pending.get('/api/page/'+p)({text:'正文',image_available:false,pdf_available:false});
+   await ready;
+   assert.equal(elements['source-prev'].disabled,p===1);
+   assert.equal(elements['source-next'].disabled,p===205);
+ }
 })().catch(e=>{process.stderr.write(String(e));process.exitCode=1});
 """
     result=subprocess.run(['node','-e',script],capture_output=True,text=True)
     assert result.returncode==0,result.stderr
+
+
+def test_reading_paragraph_links_only_verified_sources_as_text_nodes():
+    source = (ROOT/'web/app.js').read_text(encoding='utf-8')
+    fn = source[source.index('function readingParagraph('):source.index('function renderResult(')]
+    script = """
+const assert=require('node:assert/strict');
+let pages=[];
+function openSource(page){ pages.push(page); }
+function node(tag,text,cls){
+  return {tag,text,cls,children:[],append(x){this.children.push(x)},setAttribute(){}};
+}
+""" + fn + """
+const refs=['R001','R005'].map((id,i)=>({id,title:id,sources:[{pdf_page:[48,18][i]}]}));
+const p=readingParagraph('测试【R001、R005】及［Ｒ００５］[R999]<img>','answer',refs);
+const buttons=p.children.filter(x=>x.tag==='button');
+assert.equal(buttons.length,3);
+buttons.forEach(b=>b.onclick());
+assert.deepEqual(pages,[48,18,18]);
+assert(p.children.includes('[R999]'));
+assert(p.children.includes('<img>'));
+assert.equal(readingParagraph('[R001]','',[]).children.join(''),'[R001]');
+"""
+    subprocess.run(['node','-e',script], check=True, capture_output=True, text=True)

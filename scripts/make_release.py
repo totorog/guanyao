@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOP = ('README.md', 'LICENSE', 'NOTICE.md', 'CONTRIBUTING.md', 'SECURITY.md',
        'VERSION', '.gitignore', '.dockerignore', 'Dockerfile', 'requirements.txt',
        'requirements-dev.txt', 'requirements-build.txt', 'start.sh', 'start.bat', '启动.command',
-       'docs/visual-assets.md', 'docs/desktop.md', 'docs/release-0.4.0.md')
+       'docs/visual-assets.md', 'docs/desktop.md', 'docs/release-0.4.0.md', 'docs/release-0.5.0.md')
 SCRIPTS = ('launch.py', 'make_release.py', 'verify_release.py', 'prepare_pdf.py',
            'sync_knowledge.py', 'validate_charts.py', 'extract_secondary_charts.py', 'import_codex_review.py', 'make_desktop.py')
 PATTERNS = ('app/*.py', 'web/*.html', 'web/*.css', 'web/*.js', 'web/assets/*.svg',

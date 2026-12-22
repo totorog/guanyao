@@ -27,12 +27,12 @@
   }
 
   byId('hero-existing').onclick=()=>{
-    byId('input-mode').value='hexagram';buildTosses();byId('start-cast').click();
+    byId('input-mode').value='hexagram';buildTosses();beginRecording();
     byId('hexagram').focus({preventScroll:true});
   };
   document.querySelectorAll('[data-cast-step]').forEach(button=>button.addEventListener('click',()=>{
     const step=Number(button.dataset.castStep);
-    if(step===2)byId('start-cast').click();else goCastStep(step);
+    if(step===2)beginRecording();else goCastStep(step);
   }));
   document.addEventListener('guanyao:step',event=>{
     document.querySelectorAll('.cast-steps li').forEach(item=>item.classList.toggle('complete',Number(item.dataset.step)<event.detail.step));
@@ -65,8 +65,8 @@
   function filterHistory() {
     const query=byId('history-filter').value.trim().toLocaleLowerCase();
     const rows=[...byId('history-results').querySelectorAll('.list-row')];let visible=0;
-    for(const row of rows){row.hidden=!!query&&!row.textContent.toLocaleLowerCase().includes(query);if(!row.hidden)visible++;}
-    byId('history-filter-status').textContent=rows.length?(query?`找到 ${visible} 条，共 ${rows.length} 条记录`:`共 ${rows.length} 条记录，保存在本机`):'';
+    for(const row of rows){row.hidden=!!query&&!row.firstElementChild.textContent.toLocaleLowerCase().includes(query);if(!row.hidden)visible++;}
+    byId('history-filter-status').textContent=rows.length?(query?'当前列表匹配 '+visible+' / '+rows.length+' 条':'当前显示 '+rows.length+' 条本机卦录'):'';
   }
   byId('history-filter').addEventListener('input',filterHistory);
   document.addEventListener('guanyao:history',filterHistory);

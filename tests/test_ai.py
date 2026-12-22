@@ -25,6 +25,37 @@ def test_valid_mock_has_real_ids_and_identity():
     assert ai.validate_result(json.dumps(result),chart,ev)==result
 
 
+@pytest.mark.parametrize('summary',[
+    '结论没有任何依据', '参考 [R001,\nA001]',
+    '依据 [R001] 以及【R999】', '依据 [R001, A001]',
+    '依据 [R001] 以及［Ｒ９９９］', '依据 [R001] 以及 [X999]',
+])
+def test_rejects_missing_summary_or_mixed_invalid_references(summary):
+    chart,ev,result=fixture_result()
+    result['summary']=summary
+    with pytest.raises(ai.AIError) as exc:ai.validate_result(json.dumps(result),chart,ev)
+    assert exc.value.status=='citation_validation_failed'
+
+
+@pytest.mark.parametrize('field',['movement','timing','exception_check','application'])
+def test_checks_references_in_other_explanations(field):
+    chart,ev,result=fixture_result()
+    invalid='参考【R001、A001】'
+    if field in ('movement','timing'):
+        result[field]=[invalid]
+    else:
+        result['rule_checks'][0][field]=invalid
+    with pytest.raises(ai.AIError) as exc:ai.validate_result(json.dumps(result),chart,ev)
+    assert exc.value.status=='citation_validation_failed'
+
+
+@pytest.mark.parametrize('summary',['参考【R001、R006】','参考［Ｒ００１，Ｒ００６］','问 A4 纸能否找回，参考 [R001, R006]'])
+def test_grouped_real_references_are_accepted_without_rewriting(summary):
+    chart,ev,result=fixture_result()
+    result['summary']=summary
+    assert ai.validate_result(json.dumps(result),chart,ev)==result
+
+
 def test_individual_printed_chart_citation_must_be_provided_and_declared():
     chart,ev,result=fixture_result()
     identifier=ev['examples'][0]['id']

@@ -1,7 +1,7 @@
 {
   "project": "guanyao",
   "name": "观爻 · 增删卜易",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "kb_version": "zsby-205-v1.2",
   "source_pdf_included": false,
   "page_images_included": false,
@@ -53,8 +53,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13403,
-      "sha256": "6e1fd57343864bb0b9002a89a0792a87fb35f7d6e9f038cba1f3194241a48be8"
+      "bytes": 14250,
+      "sha256": "53d7860cd6c09aa0e115d8d69169ec8cd68571b0b41917645583e209e734e2a5"
     },
     {
       "path": "SECURITY.md",
@@ -64,7 +64,7 @@
     {
       "path": "VERSION",
       "bytes": 6,
-      "sha256": "40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79"
+      "sha256": "a0ad50640139a524f86591157145bf1d4674ea9c065bfea21558f0f7b04430c8"
     },
     {
       "path": "app/__init__.py",
@@ -73,8 +73,8 @@
     },
     {
       "path": "app/ai.py",
-      "bytes": 9769,
-      "sha256": "e395ea2040d3bb293444ec58f8b177c1007a99b0647b3fbb531419fb7fe62593"
+      "bytes": 10864,
+      "sha256": "cb88030aa8ba7bd306459f3ddb14b3c5c2ddbb854471833387e9c32494c33b4b"
     },
     {
       "path": "app/chart_sources.py",
@@ -88,18 +88,18 @@
     },
     {
       "path": "app/engine.py",
-      "bytes": 24634,
-      "sha256": "f9099b742e84750ecdfb17fe8381a1e6ef01e111fa84d3215fc2a2ab7ffc6ffe"
+      "bytes": 26382,
+      "sha256": "87dacdddaf2eb2258b533f55efe2f2f95ab3e06c3208f193f92ff26a02afd473"
     },
     {
       "path": "app/knowledge.py",
-      "bytes": 8047,
-      "sha256": "7cf05b6d4e84e274134aaa19aefe616f126d8c634787d80ef8f310b253a7efa8"
+      "bytes": 8911,
+      "sha256": "bc92ed5312893c8011a9f109a6dee2f06d1b773ed33380ea5a829b350b5e0de9"
     },
     {
       "path": "app/main.py",
-      "bytes": 7507,
-      "sha256": "b207843dc970a5f36965c709d76463a4d08c8907104575948d82761b3e1e078c"
+      "bytes": 7664,
+      "sha256": "a995841a22b2ee33480aa0a6c64cecceeff10f396036cc86a838e113d7c3242f"
     },
     {
       "path": "app/runtime.py",
@@ -108,18 +108,33 @@
     },
     {
       "path": "app/storage.py",
-      "bytes": 8340,
-      "sha256": "7a82dddb7c7d7b7a697105d6295b5bdcc01bf5a64fe75749cb60aa0628f5d909"
+      "bytes": 9351,
+      "sha256": "791d36aad8bb8fc1491cf0e1ca7d39b149b1d7dd3724d11877f48c7633255c72"
     },
     {
       "path": "docs/desktop.md",
-      "bytes": 3545,
-      "sha256": "fd9d64f8be1b2dbea6e1a02714216a728e99b494a8cdfbf708320b03fee938f7"
+      "bytes": 3682,
+      "sha256": "86544c1401690019bae7cc29326dff36e9cf0b7786e75dbcea4b27bac23138e0"
     },
     {
       "path": "docs/release-0.4.0.md",
       "bytes": 2022,
       "sha256": "fd329c5deccc9779df2895db96a251c66ab471f40ca36b7407c22f7aa5124539"
+    },
+    {
+      "path": "docs/release-0.5.0.md",
+      "bytes": 2463,
+      "sha256": "3d1984ae0ea8b9e82a7025ea0ebbddf243d0261a5ca50fcf686591f6fdb102f8"
+    },
+    {
+      "path": "docs/screenshots/cast-0.5.0.jpg",
+      "bytes": 64234,
+      "sha256": "58ab66429072fcac1708e2faee4956a00e0b3e10b93ea979a7e6a387973a8f66"
+    },
+    {
+      "path": "docs/screenshots/home-0.5.0.jpg",
+      "bytes": 84813,
+      "sha256": "12cac36eb029872b268c9b433122b8572ff6d372b1e3e1a9ca1d4e3d0958352c"
     },
     {
       "path": "docs/screenshots/home-20261117.jpg",
@@ -130,6 +145,11 @@
       "path": "docs/screenshots/home.png",
       "bytes": 671917,
       "sha256": "a6c18b41ad384b68d0172f8643fcb283e6b315bcc2ec81a56073cabe31251a8c"
+    },
+    {
+      "path": "docs/screenshots/settings-0.5.0.jpg",
+      "bytes": 91819,
+      "sha256": "8a30efc13d191dff08c113a12b56866135b3c3ecdb69d532922a31bc659b431d"
     },
     {
       "path": "docs/screenshots/settings-20261117.jpg",
@@ -248,13 +268,13 @@
     },
     {
       "path": "scripts/make_desktop.py",
-      "bytes": 6007,
-      "sha256": "46933cb8e9b191eae229cbf97d79cfe87f8b0254beab65916ec7196fbfe352c1"
+      "bytes": 6688,
+      "sha256": "b4e4173f4f7864a72858ef928c01855ab76c1ea9b97eaa9943d28482f0371c72"
     },
     {
       "path": "scripts/make_release.py",
-      "bytes": 9140,
-      "sha256": "4d6e0bb5ce66bb413e2e091238b8c80bbeda16da3e83a9e90003f7e221dbe8da"
+      "bytes": 9165,
+      "sha256": "5f0d736d099969e63b7f2d61194b0f8ea91bd13c03208d1aa25e7ce71bea54c4"
     },
     {
       "path": "scripts/prepare_pdf.py",
@@ -273,8 +293,8 @@
     },
     {
       "path": "scripts/verify_release.py",
-      "bytes": 12708,
-      "sha256": "a16034fcb707fc2a6e998b37975bf38c3501e180826faf96ff6719c5680a505e"
+      "bytes": 13043,
+      "sha256": "21e21ef14d1b63a1843864488abeb785e06a2fc6457b568ec2fb358ee1211c86"
     },
     {
       "path": "source/provenance.json",
@@ -1328,18 +1348,18 @@
     },
     {
       "path": "tests/test_ai.py",
-      "bytes": 5592,
-      "sha256": "530cb799fb1a52597f84f6d6dbb5b444830c91ba8fe3e61d8fb0df8338d8840e"
+      "bytes": 6976,
+      "sha256": "670d9dd4d164b6de03d91ac5716acf4ca260a45012f06a47a61ed7dd9a2fa9b6"
     },
     {
       "path": "tests/test_api.py",
-      "bytes": 7520,
-      "sha256": "8b1ff51654a333f6e747dee4e909c553f511a271211a154c05add3239eb587bd"
+      "bytes": 10202,
+      "sha256": "4c8cae815b3bf854bb47075d465408dc6262a61224359966f6d52cd6112fbb0e"
     },
     {
       "path": "tests/test_chart_sources.py",
-      "bytes": 10160,
-      "sha256": "34e19939abdc0c98a52e3138b094de90a42ac46ca7f2469dac927e235722e490"
+      "bytes": 12319,
+      "sha256": "9f9a4b3a266605584749c79280eff064d6a5c5e0a3aa4b27144695adbf8ef9fe"
     },
     {
       "path": "tests/test_codex_session.py",
@@ -1348,8 +1368,8 @@
     },
     {
       "path": "tests/test_coin_cast.py",
-      "bytes": 3889,
-      "sha256": "32625b7cf7d7ed74001cce2322da4c39672368b5e25a280e092e071626c977be"
+      "bytes": 5229,
+      "sha256": "d29c32d4ea3e991dccc1e7d320c53a3bcf7162b0ea027b71f5dae9ac4bf929f5"
     },
     {
       "path": "tests/test_engine.py",
@@ -1357,9 +1377,19 @@
       "sha256": "e908102ecec1a57270efbefeb7235e8f92eec6a7d56df6c4558c7bfe1758bc5d"
     },
     {
+      "path": "tests/test_engine_candidates.py",
+      "bytes": 4660,
+      "sha256": "cdfde226b513f8c050e2f941f394cd2c3bea2ccdb26d6768fa68b82e1ac0ac3c"
+    },
+    {
       "path": "tests/test_knowledge.py",
       "bytes": 3246,
       "sha256": "b2204788ddcafd235f87104f2f38d614e6bae8e7a28970e117f99e1eb84f605d"
+    },
+    {
+      "path": "tests/test_knowledge_scope.py",
+      "bytes": 2002,
+      "sha256": "bb3d6dd78193ea4c2420c4081ad005eb771d25d66c0ba0f236866b1454d9b7f2"
     },
     {
       "path": "tests/test_random_review.py",
@@ -1373,18 +1403,18 @@
     },
     {
       "path": "tests/test_settings_connection.py",
-      "bytes": 9046,
-      "sha256": "2c48c0046b1604c551e58ac3ec1c0c8933556a4cd6a8b20dbc754348b64ad8fe"
+      "bytes": 12414,
+      "sha256": "f5608b33cb2de63494746d5a094fb84f279b7dd2b7ec528877ae227ca79496b8"
     },
     {
       "path": "web/api.html",
-      "bytes": 4256,
-      "sha256": "2323381f42d9a78f10ec74f5e7dc679350b4166605da1c20e4f6eab7908bb4c3"
+      "bytes": 4328,
+      "sha256": "5acb2985b5a546ca954934dc1b9618e3df9bccacce75eabdf612d1affb167a9c"
     },
     {
       "path": "web/app.js",
-      "bytes": 42194,
-      "sha256": "b812314c57ec924327c8373004a5aa09da56f9aeb0465dd2c20f2eae7ac1f8c4"
+      "bytes": 53381,
+      "sha256": "82e7a2d5166055250b9a986e21b7c114021357c08534bd69899b0e2233ffc37e"
     },
     {
       "path": "web/assets/bagua.svg",
@@ -1408,13 +1438,13 @@
     },
     {
       "path": "web/coin-cast.js",
-      "bytes": 920,
-      "sha256": "0dbafac61c58f8ac9b889f50c30b1c82785526a236220e179a2a0d45bc692dc5"
+      "bytes": 1424,
+      "sha256": "f801f551f0e6ab3c4ad2a5566d9402196fd3ea993b5c6e1baf0773aeb31048d2"
     },
     {
       "path": "web/coin-picker.js",
-      "bytes": 5405,
-      "sha256": "46b8b4caca30fcfe0300343891e341a0bc264cabfa951123e303a6d1de732aca"
+      "bytes": 4722,
+      "sha256": "5cae5003e88a6dfcb9323e663a9137465ee1c5ce4edf414e0b4cbfb13fa4e192"
     },
     {
       "path": "web/experience.js",
@@ -1428,18 +1458,18 @@
     },
     {
       "path": "web/index.html",
-      "bytes": 21594,
-      "sha256": "89017b92e70052755689d3fd45bf090e77e5499faf3c5826e7af9e1cd8ed2972"
+      "bytes": 22004,
+      "sha256": "ac368bd88327efa7b7b251d0beae92ac49ffbfacf276d30573d6dbd594bc8b4a"
     },
     {
       "path": "web/refined.css",
-      "bytes": 31843,
-      "sha256": "b99ab95a9c7a09ebf3ed489178855e8cd6d8dd8d5935c6726fdf285e7c3a3cce"
+      "bytes": 43013,
+      "sha256": "52003293cd0f4751f6738cfce16b829313cc61e2ec108bae013948bcae38fb50"
     },
     {
       "path": "web/refined.js",
-      "bytes": 4740,
-      "sha256": "47ec1358edb75b20a00dd64503b033daaf16d6bbbfd5c5ecfe4664488a246d49"
+      "bytes": 4736,
+      "sha256": "028078268ff2a7dbbabe16381a74ac2e5a96e89c9f741da1edf282eda9b1416e"
     },
     {
       "path": "web/style.css",

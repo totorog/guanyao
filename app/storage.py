@@ -5,6 +5,7 @@ import uuid
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit
+import httpx
 from .runtime import resource_root, data_directory
 
 ROOT=resource_root()
@@ -30,21 +31,37 @@ def chat_completions_endpoint(base_url):
     base=base_url.strip().rstrip('/')
     try:
         u=urlsplit(base)
-        valid=u.scheme in ('http','https') and bool(u.hostname) and not (u.username or u.password or u.query or u.fragment)
+        valid=(u.scheme in ('http','https') and bool(u.hostname)
+               and '@' not in u.netloc and '?' not in base and '#' not in base
+               and not any(c.isspace() for c in u.netloc))
         u.port  # Reject malformed/out-of-range ports before a network request.
     except ValueError:
         valid=False
     if not valid:raise ValueError('服务地址须为不含密钥、查询参数或用户密码的HTTP(S)接口地址。')
-    if u.path.endswith('/chat/completions'):return base
-    return base+('/v1' if not u.path else '')+'/chat/completions'
+    base=u.scheme+base[len(u.scheme):]
+    endpoint=base if u.path.endswith('/chat/completions') else base+('/v1' if not u.path else '')+'/chat/completions'
+    try:
+        return str(httpx.URL(endpoint))
+    except (httpx.InvalidURL,ValueError) as exc:
+        raise ValueError('服务地址须为有效的HTTP(S)接口地址。') from exc
 
 def save_settings(data):
     old=settings_internal();base=str(data.get('base_url',old['base_url'])).strip().rstrip('/');model=str(data.get('model',old['model'])).strip()
-    chat_completions_endpoint(base)
+    endpoint=chat_completions_endpoint(base)
     if len(base)>500 or len(model)>200:raise ValueError('地址或模型名称过长。')
-    key=str(data.get('api_key','')).strip() or old['api_key']
-    if data.get('clear_key'):key=''
+    if not isinstance(data.get('api_key',''),str) or not isinstance(data.get('clear_key',False),bool):
+        raise ValueError('请填写文本密钥或明确选择清除密钥。')
+    key=data.get('api_key','').strip()
+    if data.get('clear_key'):
+        key=''
+    elif not key and old['api_key']:
+        # Compare the actual request targets, including custom paths and ports.
+        if endpoint!=chat_completions_endpoint(old['base_url']):
+            raise ValueError('服务接口已更改，请填写新接口的密钥或勾选清除已保存的密钥。原配置未改动。')
+        key=old['api_key']
     if len(key)>4096:raise ValueError('密钥长度异常。')
+    if not key.isascii() or any(not c.isprintable() for c in key):
+        raise ValueError('密钥包含无效字符，请检查是否粘贴了换行或其他内容。')
     DATA.mkdir(parents=True,exist_ok=True,mode=0o700);temp=DATA/('settings-'+uuid.uuid4().hex+'.tmp')
     fd=os.open(temp,os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
     with os.fdopen(fd,'w',encoding='utf-8') as f:json.dump(dict(base_url=base,model=model,api_key=key),f)

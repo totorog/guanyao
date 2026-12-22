@@ -25,6 +25,53 @@ def configure(client,base_url='https://mock.invalid/v1'):
     assert response.status_code==200 and SECRET not in response.text
 
 
+@pytest.mark.parametrize('endpoint',[
+    'https://other.invalid/v1','http://mock.invalid/v1',
+    'https://mock.invalid:9443/v1','https://mock.invalid/team-2/v1',
+])
+@pytest.mark.parametrize('fields',[{},dict(api_key='  ')])
+def test_change_target_needs_explicit_key_decision(client,endpoint,fields):
+    configure(client)
+    before=storage.SETTINGS.read_bytes()
+    response=client.post('/api/settings',headers=HEADERS,json=dict(base_url=endpoint,model='other',**fields))
+    assert response.status_code==422
+    assert '清除' in response.json()['detail'] and SECRET not in response.text
+    assert storage.SETTINGS.read_bytes()==before
+
+
+@pytest.mark.parametrize('endpoint',[
+    'https://mock.invalid','https://mock.invalid/v1/','HTTPS://MOCK.INVALID:443/v1/chat/completions/',
+])
+def test_blank_key_preserved_for_equivalent_endpoints(client,endpoint):
+    configure(client)
+    response=client.post('/api/settings',headers=HEADERS,json=dict(base_url=endpoint,model='new',api_key=''))
+    assert response.status_code==200 and response.json()['model']=='new'
+    assert storage.settings_internal()['api_key']==SECRET and SECRET not in response.text
+
+
+@pytest.mark.parametrize('fields,expected',[
+    (dict(api_key='NEW_FAKE_KEY'),'NEW_FAKE_KEY'),(dict(clear_key=True),''),
+])
+def test_change_target_with_replacement_or_clear(client,fields,expected):
+    configure(client)
+    endpoint='https://other.invalid/v1'
+    response=client.post('/api/settings',headers=HEADERS,json=dict(base_url=endpoint,**fields))
+    assert response.status_code==200 and response.json()['base_url']==endpoint
+    assert storage.settings_internal()['api_key']==expected
+    assert SECRET not in response.text and 'NEW_FAKE_KEY' not in response.text
+
+
+@pytest.mark.parametrize('fields',[
+    dict(api_key=None),dict(clear_key='false'),dict(api_key=SECRET+'\nsecond'),dict(api_key=SECRET+'…'),
+])
+def test_invalid_key_data_never_replaces_saved_configuration(client,fields):
+    configure(client)
+    before=storage.SETTINGS.read_bytes()
+    response=client.post('/api/settings',headers=HEADERS,json=fields)
+    assert response.status_code==422 and SECRET not in response.text
+    assert storage.SETTINGS.read_bytes()==before
+
+
 def provider_mock(monkeypatch,result,captured):
     class MockClient:
         def __init__(self,**kwargs):
@@ -93,6 +140,28 @@ def test_network_failure_and_timeout_have_sanitized_status(client,monkeypatch,ca
     assert response.json()['status']==status and response.json()['ok'] is False
     assert SECRET not in response.text and SECRET not in caplog.text
     assert not storage.HISTORY.exists()
+
+
+@pytest.mark.parametrize('error',[httpx.InvalidURL(SECRET),OSError(SECRET),UnicodeError(SECRET),ValueError(SECRET)])
+def test_client_failure_retains_chart_and_sanitized_history(client,monkeypatch,caplog,error):
+    configure(client)
+    def invalid_client(**kwargs):
+        raise error
+    monkeypatch.setattr(ai.httpx,'AsyncClient',invalid_client)
+    cast=dict(lines=[7,7,7,7,7,9],question='求财',category='money',
+              month_branch='寅',day_ganzhi='甲子',relationship='自己')
+    with caplog.at_level(logging.DEBUG):
+        probe=client.post('/api/settings/test',headers=HEADERS)
+        assert probe.json()['status']=='model_connection_failed'
+        assert not storage.HISTORY.exists()
+        response=client.post('/api/interpret',headers=HEADERS,json=cast)
+    assert response.status_code==200
+    result=response.json()
+    assert result['status']=='model_connection_failed' and result['ai'] is None
+    assert result['chart']['moving_positions']==[6]
+    stored=client.get('/api/history/'+result['id'])
+    assert stored.json()['chart']==result['chart']
+    assert SECRET not in probe.text+response.text+stored.text+caplog.text
 
 
 @pytest.mark.parametrize('body',[{'choices':[]},{'choices':[{'message':{'content':None}}]}, {'error':SECRET}])

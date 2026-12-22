@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import platform
+import plistlib
 import stat
 import ssl
 import subprocess
@@ -16,6 +17,18 @@ from verify_release import unpack
 from make_release import PRIVATE_PATH, SECRET
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def version_macos_app(bundle, version):
+    """Stamp the fresh local build, then renew its ad-hoc signature."""
+    plist = bundle / 'Contents' / 'Info.plist'
+    info = plistlib.loads(plist.read_bytes())
+    info.update(CFBundleShortVersionString=version, CFBundleVersion=version)
+    plist.write_bytes(plistlib.dumps(info))
+    subprocess.run(['/usr/bin/codesign', '--force', '--sign', '-', '--timestamp=none',
+                    str(bundle)], check=True)
+    subprocess.run(['/usr/bin/codesign', '--verify', '--deep', '--strict', str(bundle)],
+                   check=True)
 
 
 def bundle_zip(bundle, destination):
@@ -92,6 +105,8 @@ def main():
         environment = dict(os.environ, PYINSTALLER_CONFIG_DIR=str(work / 'cache'))
         subprocess.run(command, cwd=root, env=environment, check=True)
         bundle = work / 'dist' / ('Guanyao.app' if sys.platform == 'darwin' else 'Guanyao')
+        if sys.platform == 'darwin':
+            version_macos_app(bundle, version)
         archive = destination / f'guanyao-{version}-{target}-{machine}.zip'
         pending = archive.with_suffix('.zip.tmp')
         bundle_zip(bundle, pending)

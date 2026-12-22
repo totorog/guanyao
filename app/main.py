@@ -47,29 +47,34 @@ def meta():return dict(application='zsby-local',app_version=APP_VERSION,schema_v
 
 @app.post('/api/chart')
 def chart(data:dict):
-    validate_input(data)
-    return calculate(data)
+    return calculate(validate_input(data))
 
 @app.post('/api/chart/sources')
 def original_chart_sources(data:dict):
-    validate_input(data)
-    return chart_sources.for_chart(calculate(data))
+    return chart_sources.for_chart(calculate(validate_input(data)))
 
 def validate_input(data):
+    """Validate all supplied text, then retain only active fields for this cast."""
     for field in ('input_mode','hexagram','question','category','relationship','use_relative','datetime','month_branch','day_ganzhi','illness_phase','study_purpose','time_scope','details'):
         if field in data and not isinstance(data[field],str):raise ValueError(f'{field} 须为文字字段。')
         if len(data.get(field) or '')>4000:raise ValueError('输入字段过长，请控制在4000字以内。')
+    safe = {key: data[key] for key in codex_session.INPUT_FIELDS if key in data}
+    if safe.get('category') != 'illness':
+        safe.pop('illness_phase', None)
+    if safe.get('category') != 'study':
+        safe.pop('study_purpose', None)
+    if safe.get('input_mode') == 'hexagram':
+        safe.pop('lines', None)
+    else:
+        safe.pop('hexagram', None)
+        safe.pop('moving', None)
+    # Keep coin_cast in either mode so parse_values rejects incompatible records.
+    return safe
 
 @app.post('/api/interpret')
 async def interpretation(data:dict):
-    validate_input(data)
-    chart=calculate(data);evidence=retrieve(data,chart)
-    # Store only whitelisted, non-secret input fields; arbitrary request keys
-    # (including api_key) must never contaminate history or prompt.
-    allowed=codex_session.INPUT_FIELDS
-    safe={k:data[k] for k in allowed if k in data}
-    for k in ('details','time_scope','relationship'):
-        if len(str(safe.get(k,'')))>4000:raise ValueError('补充背景过长，请控制在4000字以内。')
+    safe=validate_input(data)
+    chart=calculate(safe);evidence=retrieve(safe,chart)
     record=dict(input=safe,chart=chart,kb_version=VERSION,model=storage.settings_public()['model'],ai=None,references=[])
     if chart['use_context']['missing']:record.update(status='needs_input',message='；'.join(chart['use_context']['missing']))
     else:
@@ -84,8 +89,7 @@ async def interpretation(data:dict):
 
 @app.post('/api/codex/prepare')
 def prepare_for_codex(data:dict):
-    validate_input(data)
-    return codex_session.prepare(data)
+    return codex_session.prepare(validate_input(data))
 
 @app.get('/api/knowledge')
 def knowledge(q:str='',scope:str='all'):return dict(version=VERSION,entries=search(q,scope))

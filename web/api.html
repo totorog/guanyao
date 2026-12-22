@@ -13,7 +13,7 @@
 <tr><td>GET /settings</td><td>可直接打开的模型API配置页面；网页入口与本机服务使用同一端口，端口可通过启动参数 --port 指定。</td></tr>
 <tr><td>GET /api/settings</td><td>读取服务地址、模型及是否有密钥；不回显密钥。</td></tr>
 <tr><td>POST /api/settings/test</td><td>使用已保存配置发送固定短消息测试连接，不发卦象或历史。返回ok/status/message/model，不回显密钥；可能消耗少量服务额度。</td></tr>
-<tr><td>POST /api/settings</td><td>base_url、model、api_key。密钥留空保留，clear_key=true清除。后端保存于权限600文件。</td></tr>
+<tr><td>POST /api/settings</td><td>base_url、model、api_key。仅同一接口留空可沿用密钥。换接口须填新密钥或设置 clear_key=true 清除，否则返回 422。后端保存于权限600文件。</td></tr>
 <tr><td>GET /api/history</td><td>按时间列出解卦记录。</td></tr>
 <tr><td>GET /api/history/{id}</td><td>读取输入、计算事实、引用、模型结果和版本；只读附加chart_sources原文展示资料，包含独立原文索引版本，不改写旧数据库记录及AI对象。</td></tr>
 <tr><td>GET /api/history/{id}/export/md 或 json</td><td>下载可复查的Markdown或JSON，含原始投掷、AI原解释和新增卦象原文出处。</td></tr></table></div>

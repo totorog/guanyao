@@ -14,7 +14,7 @@
     help.setAttribute('aria-live', 'polite');
     help.setAttribute('aria-atomic', 'true');
     let sides = Array(3).fill(null);
-    let syncQueued = false;
+    let lastText = '';
     const flipTimers = new Map();
 
     function normalize(value) {
@@ -50,6 +50,7 @@
     }
 
     function syncFromInput() {
+      lastText = input.value;
       const complete = normalize(input.value);
       if (complete) sides = [...complete];
       else {
@@ -61,11 +62,11 @@
       render();
     }
 
-    // Existing controls update .value directly. Read after their handlers finish.
-    function queueSync() {
-      if (syncQueued) return;
-      syncQueued = true;
-      queueMicrotask(() => { syncQueued = false; syncFromInput(); });
+    // A mode switch redraws the counter without changing the actual throw.
+    // Keep incomplete selections, including an out-of-order second/third coin.
+    function reflectRecorder() {
+      if (lastText !== input.value) syncFromInput();
+      else render();
     }
 
     coins.forEach((coin, index) => coin.addEventListener('click', () => {
@@ -96,20 +97,8 @@
       input.dispatchEvent(new Event('input', { bubbles: true }));
     });
     input.addEventListener('input', syncFromInput);
-    input.addEventListener('change', queueSync);
-    document.addEventListener('click', event => {
-      if (!(event.target instanceof Element)) return;
-      if (event.target.closest('#face-options, #face-records, #record-toss, #undo-toss, #confirm-clear-tosses, #back-to-record, #review-edit')) queueSync();
-    });
-    document.getElementById('back-face')?.addEventListener('change', queueSync);
-    document.getElementById('input-mode')?.addEventListener('change', queueSync);
-
-    const observer = new MutationObserver(queueSync);
-    observer.observe(input, { attributes: true, attributeFilter: ['disabled'] });
-    for (const id of ['face-records', 'toss-counter', 'face-convention']) {
-      const element = document.getElementById(id);
-      if (element) observer.observe(element, { childList: true, subtree: true, characterData: true });
-    }
+    input.addEventListener('change', syncFromInput);
+    input.addEventListener('guanyao:recorder', reflectRecorder);
     syncFromInput();
   }
 

@@ -1,14 +1,14 @@
 # 观爻 · 增删卜易
 
-**Guanyao 0.4.0** 是依据《增删卜易》整理的本机六爻工具：引导记录三枚硬币的六次结果，自动排盘，检索有出处的正文规则和卦例，再通过使用者自己的兼容 Chat Completions API 综合解释。软件默认仅供本机访问。
+**Guanyao 0.5.0** 是依据《增删卜易》整理的本机六爻工具：引导记录三枚硬币的六次结果，自动排盘，检索有出处的正文规则和卦例，再通过使用者自己的兼容 Chat Completions API 综合解释。软件默认仅供本机访问。
 
 没有配置API时，可以完整使用起卦记录、排盘、知识检索和原文回查；综合解释会明确提示配置状态。程序计算事实、原书资料与模型判断分别展示，保留引用和历史，支持Markdown及JSON导出。
 
-![观爻起卦引导预览](docs/screenshots/home-20261117.jpg)
+![观爻起卦引导预览](docs/screenshots/home-0.5.0.jpg)
 
-[查看模型设置页预览](docs/screenshots/settings-20261117.jpg)。界面使用本地资源与系统字体，没有外部字体或运行时Node依赖。背景制作方式见[视觉素材说明](docs/visual-assets.md)。
+[查看模型设置页预览](docs/screenshots/settings-0.5.0.jpg)。界面使用本地资源与系统字体，没有外部字体或运行时Node依赖。背景制作方式见[视觉素材说明](docs/visual-assets.md)。
 
-本版变化见[0.4.0 更新说明](docs/release-0.4.0.md)。
+[下载 Mac 独立程序（Apple Silicon）](https://github.com/totorog/guanyao/releases/download/v0.5.0/guanyao-0.5.0-macos-arm64.zip)　·　[下载完整源码包](https://github.com/totorog/guanyao/releases/download/v0.5.0/guanyao-0.5.0-source.zip)　·　[0.5.0 更新说明](docs/release-0.5.0.md)
 
 ## 界面与交互
 
@@ -18,9 +18,13 @@
 
 起卦山水区右下角“暂停背景”可切换静观模式，偏好保存在当前浏览器。系统开启“减少动态效果”时默认静观；关闭背景后仍可手动转盘和录入。装饰画布不遮挡表单，页面切至后台会暂停绘制，移动端减少粒子数量。
 
-桌面使用侧栏导航，手机使用底部五项导航。六次录入显示进度、当前爻和可返回的步骤；结果页提供综合解读、六爻排盘、原书与卦例的快捷跳转。典藏提供常用检索入口，卦录支持按问题、卦名和日期筛选。
+桌面使用侧栏导航，手机使用底部五项导航。六次录入显示进度、当前爻和可返回的步骤；结果页提供综合解读、六爻排盘、原书与卦例的快捷跳转。典藏提供常用检索入口，卦录支持按问题、卦名和日期筛选最近 200 条记录。
 
-## 独立程序与API配置入口
+六次录入后会并排显示本卦和变卦，朱色标记动爻。切换录入方式时，各自的草稿保留在当前页面内，刷新或开始新卦会清空草稿。点击解读中的引用可查看原书对应页。分享包内置逐页文字。源码版导入匹配的 PDF 后还可切换原图。
+
+![合成投掷示例与动爻预览](docs/screenshots/cast-0.5.0.jpg)
+
+## 独立程序与 API 配置入口
 
 提供包含Python和依赖的Mac Apple Silicon独立程序，下载后解压运行`Guanyao.app`；使用者无需安装开发环境。模型配置可通过`http://127.0.0.1:8765/settings`直接打开，端口以实际启动地址为准。你可以填写自己的接口地址、模型和密钥，可以点击“保存并测试连接”。
 
@@ -66,7 +70,7 @@ macOS安装依赖后也可双击`启动.command`。启动器从8765开始选择�
 
 请求会向配置的服务发送本次问题、必要背景、计算卦盘和相关书摘。**软件没有内置共享密钥；每个人使用自己的模型账户与额度。** 分享包没有个人配置、历史、待解请求或模型返回。
 
-源码版密钥保存在本机`data/settings.json`，独立程序保存于当前用户的应用数据目录（见[位置说明](docs/desktop.md)），页面不回显；留空保存会保留原密钥，选择清除再保存会删除密钥。Unix系统将该文件设为600权限，Windows的实际保护取决于用户目录权限。它是本机文件保护，不是加密保险库。请阅读[安全与隐私](SECURITY.md)。
+源码版密钥保存在本机`data/settings.json`，独立程序保存于当前用户的应用数据目录（见[位置说明](docs/desktop.md)），页面不回显；仅同一 Chat Completions 接口可以留空沿用原密钥。更换接口时，请填写新密钥或勾选清除后保存，否则原配置不会变动。Unix系统将该文件设为600权限，Windows的实际保护取决于用户目录权限。它是本机文件保护，不是加密保险库。请阅读[安全与隐私](SECURITY.md)。
 
 ## 起卦、排盘与解读
 
@@ -122,17 +126,19 @@ macOS安装依赖后也可双击`启动.command`。启动器从8765开始选择�
 ## Docker（可选）
 
 ```sh
-docker build -t guanyao:0.4.0 .
+docker build -t guanyao:0.5.0 .
 docker volume create guanyao-data
 docker run --rm --name guanyao \
   -p 127.0.0.1:8765:8765 \
   -v guanyao-data:/app/data \
-  guanyao:0.4.0
+  guanyao:0.5.0
 ```
 
 浏览器打开`http://127.0.0.1:8765/`。容器内监听所有容器网卡是端口映射所需；上面的**宿主映射限定127.0.0.1**。本软件没有公网认证或多人隔离，不要改成公网发布并将其视为有认证的服务。Docker构建上下文采用白名单，排除本机数据、PDF、扫描页和虚拟环境；包含运行所需的原创界面背景。
 
 ## 测试与开发
+
+运行应用无需 Node.js。完整测试会使用 Node.js 验证网页的卦象换算与原书跳转，请提前安装。
 
 ```sh
 .venv/bin/python -m pip install -r requirements-dev.txt
@@ -152,13 +158,13 @@ docker run --rm --name guanyao \
 
 输出到`dist/`：
 
-- `guanyao-0.4.0-source.zip`：可解压运行的源码与知识数据。
-- `guanyao-0.4.0-source.manifest.json`：逐文件路径、大小与SHA-256。
+- `guanyao-0.5.0-source.zip`：可解压运行的源码与知识数据。
+- `guanyao-0.5.0-source.manifest.json`：逐文件路径、大小与SHA-256。
 - `SHA256SUMS`：ZIP及外部清单的SHA-256。
 
 ZIP内部另有`RELEASE-MANIFEST.json`和`CHECKSUMS.sha256`。静态交互脚本、样式、SVG与背景位图由白名单显式包含。打包器只收明确白名单文件，检查私人绝对路径、疑似密钥、缺失运行资料和代码语法。它不打包`data/`、`output/`、`.venv/`、`.git/`、PDF和扫描页，不读取浏览器或模型账户。相同内容在固定打包时间参数下生成可复现ZIP；可用`SOURCE_DATE_EPOCH`设置时间。
 
-`python scripts/verify_release.py dist/guanyao-0.4.0-source.zip`可在临时目录解压、校验所有文件与清单。使用`--install --smoke`会联网安装依赖并实际启动独立本机实例验收，测试数据留在临时目录。不要把整个工作目录直接压缩分享。
+`python scripts/verify_release.py dist/guanyao-0.5.0-source.zip`可在临时目录解压、校验所有文件与清单。使用`--install --smoke`会联网安装依赖并实际启动独立本机实例验收，测试数据留在临时目录。不要把整个工作目录直接压缩分享。
 
 ## 接口与数据位置
 

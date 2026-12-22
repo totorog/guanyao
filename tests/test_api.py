@@ -53,10 +53,64 @@ def test_read_routes_and_source_bounds(client):
     assert client.get('/api/knowledge',params={'q':'乾为天','scope':'cases'}).json()['entries']
 
 
-@pytest.mark.parametrize('field', ['question','category','relationship','study_purpose'])
+@pytest.mark.parametrize('field', ['question','category','relationship','study_purpose','illness_phase','hexagram'])
 def test_invalid_background_scalar_never_crashes_or_calls_ai(client,field):
     assert post(client,'/api/chart',dict(CAST,**{field:None})).status_code==422
     assert post(client,'/api/interpret',dict(CAST,**{field:['bad']})).status_code==422
+    assert post(client,'/api/codex/prepare',dict(CAST,**{field:['bad']})).status_code==422
+
+
+@pytest.mark.parametrize('mode', ['lines', 'hexagram'])
+def test_inactive_fields_removed_before_chart_model_history_and_codex(client, monkeypatch, mode):
+    payload = dict(CAST, input_mode=mode, illness_phase='旧病程', study_purpose='旧学业',
+                   api_key='PRIVATE_TEST_VALUE', hexagram='乾为天', moving=[6])
+    expected = CAST.copy()
+    if mode == 'lines':
+        payload.update(hexagram='坤为地', moving=[1])
+    else:
+        payload['lines'] = [8] * 6
+        expected.pop('lines')
+        expected.update(input_mode=mode, hexagram='乾为天', moving=[6])
+
+    chart = post(client, '/api/chart', payload).json()
+    assert chart == post(client, '/api/chart', expected).json()
+    captured = []
+
+    async def capture(data, calculated, evidence):
+        captured.append((data, calculated))
+        raise ai.AIError('model_connection_failed', '模拟调用')
+
+    monkeypatch.setattr(ai, 'interpret', capture)
+    result = post(client, '/api/interpret', payload).json()
+    assert captured == [(expected, chart)]
+    pending = post(client, '/api/codex/prepare', payload).json()
+    packet = storage.DATA / 'codex_requests' / (pending['id'] + '.json')
+    assert json.loads(packet.read_text(encoding='utf-8')) == pending
+    for record in (result, pending):
+        assert record['input'] == expected
+        assert record['chart'] == chart
+        saved = storage.get_history(record['id'])
+        assert saved['input'] == expected and saved['chart'] == chart
+
+
+@pytest.mark.parametrize('category, field, value', [
+    ('illness', 'illness_phase', '近病'),
+    ('study', 'study_purpose', '儒学'),
+])
+def test_active_category_field_is_preserved(client, category, field, value):
+    payload = dict(CAST, category=category, illness_phase='近病', study_purpose='儒学')
+    record = post(client, '/api/codex/prepare', payload).json()
+    assert record['input'] == dict(CAST, category=category, **{field: value})
+    assert record['chart']['use_context']['contextual_roles'][field] == value
+
+
+@pytest.mark.parametrize('mode', ['lines', 'hexagram'])
+def test_coin_records_are_still_validated_before_any_save(client, mode):
+    payload = dict(CAST, input_mode=mode, hexagram='乾为天', moving=[6],
+                   coin_cast={'results': ['正正反'] * 6, 'back_face': '反'})
+    for path in ('/api/chart', '/api/chart/sources', '/api/interpret', '/api/codex/prepare'):
+        assert post(client, path, payload).status_code == 422
+    assert not storage.HISTORY.exists() and not (storage.DATA / 'codex_requests').exists()
 
 
 def test_unknown_origin_host_and_missing_local_token(client):

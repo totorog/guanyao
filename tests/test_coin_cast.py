@@ -40,6 +40,37 @@ def test_browser_conversion_and_separators_against_independent_source_table():
     result=json.loads(subprocess.run([executable,'-e',code],cwd=ROOT,capture_output=True,text=True,check=True).stdout)
     assert result==dict(EXPECTED,normalized='正正反')
 
+
+def test_live_preview_all_states_against_printed_hexagrams():
+    """Check the recorder independently of its own bit and motion logic."""
+    import itertools
+    from app.engine import BY_NAME
+    from scripts.validate_charts import fixtures
+    executable = shutil.which('node')
+    if not executable:
+        pytest.skip('Node unavailable for the recorder preview')
+    _, by_bits = fixtures()
+    lines = list(itertools.product(range(6, 10), repeat=6))
+    script = """
+    require('./web/coin-cast.js');
+    const [charts, casts] = JSON.parse(require('node:fs').readFileSync(0, 'utf8'));
+    console.log(JSON.stringify(casts.map(values => {
+      const {base, changed, moving} = CoinCast.preview(values, charts);
+      return [base.name, changed.name, moving];
+    })));
+    """
+    data = json.dumps([list(BY_NAME.values()), lines])
+    result = subprocess.run([executable, '-e', script], input=data, text=True,
+                            capture_output=True, cwd=ROOT, check=True)
+    pairs = json.loads(result.stdout)
+    assert len(pairs) == 4096
+    for values, pair in zip(lines, pairs):
+        assert pair == [
+            by_bits[tuple(v in (7, 9) for v in values)]['name'],
+            by_bits[tuple(v in (6, 7) for v in values)]['name'],
+            [i for i, v in enumerate(values, 1) if v in (6, 9)],
+        ], values
+
 def test_original_toss_order_and_convention_survive_save_read_export(tmp_path,monkeypatch):
     monkeypatch.setattr(storage,'DATA',tmp_path);monkeypatch.setattr(storage,'HISTORY',tmp_path/'history.sqlite3');monkeypatch.setattr(storage,'SETTINGS',tmp_path/'settings.json')
     original=dict(results=['正正正','正正反','正反反','反反反','反正正','反反正'],back_face='反')

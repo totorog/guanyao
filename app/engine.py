@@ -192,6 +192,19 @@ def use_context(data,chart):
     if category=='pregnancy':
         if target not in RELATIVE_USE:missing.append('请明确问孕者与你的关系及本次问产期还是胎孕。')
         use=use or ('兄弟' if target=='父母' else '子孙')
+    if category=='travel':
+        question=''.join(str(data.get('question','')).split())
+        for phrase in ('一路顺风','顺风车','不问顺风','不是问顺风'):
+            question=question.replace(phrase,'')
+        sailing=('船','舟行','行舟','乘舟','登舟','泛舟','水路','航海','出海','渡江','渡河','渡海')
+        if '顺风' in question and any(word in question for word in sailing):
+            rule_ids.append('R058')
+            source_refs=[{'pdf_page':170,'book_page':169,'chapter':'舟行'}]
+            if not explicit_use:
+                use='子孙'
+                reason='依据 PDF 第 170 页《舟行》，问舟行顺风取子孙为用。'
+            elif explicit_use!='子孙':
+                notices.append(f'已保留你指定的{explicit_use}。若问舟行顺风，PDF 第 170 页《舟行》取子孙为用，请核对所问。')
     if category=='weather' and not use:missing.append('请选择本次天气目的对应的用神：雨父母、晴/顺风子孙、一般风兄弟。')
     if category=='grave' and not use:missing.append('请明确寻地/得时（世）、旧冢/得方（父母）、地师（应）或修补（世）。')
     if category=='general' and not use:missing.append('具体事情请先选择用神，或选择更具体占事类别。')
@@ -201,9 +214,16 @@ def use_context(data,chart):
     if not chart['calendar']['day_ganzhi']:missing.append('请提供起卦公历时间或日干支。')
     candidates=[r['position'] for r in chart['lines'] if (r['shi'] if use=='世' else r['ying'] if use=='应' else r['relative']==use)]
     hidden=[r for r in chart['hidden'] if r['relative']==use] if not candidates else []
+    # 旧版待解记录会严格比对整盘。保留原有空串，排除其他占类的实际内容。
+    def context_field(field,owner):
+        value=data.get(field)
+        return value if category==owner or value=='' else None
+
     return dict(category=CAT[category],use_relative=use,candidates=candidates,hidden_candidates=hidden,
                 reason=reason,missing=missing,auxiliary_relatives=auxiliary,source_references=source_refs,notices=notices,
-                contextual_roles={'illness_phase':data.get('illness_phase'),'relationship':target,'study_purpose':data.get('study_purpose')},rule_ids=list(dict.fromkeys(rule_ids)))
+                contextual_roles={'illness_phase':context_field('illness_phase','illness'),
+                                  'relationship':target,'study_purpose':context_field('study_purpose','study')},
+                rule_ids=list(dict.fromkeys(rule_ids)))
 
 def calculate(data):
     values=parse_values(data);bits=[v%2 for v in values];changed=[1-b if v in (6,9) else b for b,v in zip(bits,values)]
@@ -241,11 +261,12 @@ def calculate(data):
                        void=bool(day and b in cal['void_branches']),month_broken=bool(month and clash(month,b)),month_relation=branch_relation(month,b) if month else None,day_relation=branch_relation(db,b) if db else None,
                        rule_ids=['R005','R012','R027','R028'])
             r['change']['relation_to_owner']=rel
+    # PDF 33：一明一暗亦作两动。暗动候选只参与条件分析，不产生变爻。
+    active_positions={r['position'] for r in rows if r['moving'] or (r['day_clash_status'] or '').startswith('暗动候选')}
     interactions=[]
     for target in rows:target['dynamic_life_candidates']=[]
     for source in rows:
-        dark_candidate=bool(source['day_clash_status'] and source['day_clash_status'].startswith('暗动'))
-        if not source['moving'] and not dark_candidate:continue
+        if source['position'] not in active_positions:continue
         for target in rows:
             if source['position']==target['position']:continue
             status='明动' if source['moving'] else source['day_clash_status']
@@ -256,8 +277,8 @@ def calculate(data):
     triples=[]
     for group,elem in [('申子辰','水'),('巳酉丑','金'),('寅午戌','火'),('亥卯未','木')]:
         for combo in combinations(rows,3):
-            if {r['branch'] for r in combo}==set(group) and sum(r['moving'] or bool(r['day_clash_status'] and r['day_clash_status'].startswith('暗动')) for r in combo)>=2:
-                static=[r for r in combo if not r['moving'] and not (r['day_clash_status'] and r['day_clash_status'].startswith('暗动'))]
+            if {r['branch'] for r in combo}==set(group) and sum(r['position'] in active_positions for r in combo)>=2:
+                static=[r for r in combo if r['position'] not in active_positions]
                 static_pending=[{'position':r['position'],'branch':r['branch'],'note':'静支须综合核对是否待该支值日月；候选不等于无条件已成局。'} for r in static if r['branch'] not in (month,db)]
                 static_supplied=[{'position':r['position'],'branch':r['branch'],'by':'月建' if r['branch']==month else '日辰'} for r in static if r['branch'] in (month,db)]
                 triples.append(dict(group=group,element=elem,positions=[r['position'] for r in combo],kind='两动一静或三动候选',pending=[r['position'] for r in combo if r['void'] or r['month_broken']],
@@ -267,9 +288,15 @@ def calculate(data):
             rr=[rows[x-1] for x in pair]
             if all(r['moving'] for r in rr) and set(group).issubset({r['branch'] for r in rr}|{r['change']['branch'] for r in rr}):
                 triples.append(dict(group=group,element=elem,positions=list(pair),kind='初三或四六动变候选，须核对空破',rule_ids=['R019']))
-        active={r['branch'] for r in rows if r['moving']}
-        if len(active & set(group))==2 and (month in set(group)-active or db in set(group)-active):
-            triples.append(dict(group=group,element=elem,kind='两动日月补局候选',rule_ids=['R019']))
+        active=[r for r in rows if r['position'] in active_positions and r['branch'] in group]
+        missing=set(group)-{r['branch'] for r in active}
+        if len(missing)==1 and (month in missing or db in missing):
+            branch=next(iter(missing))
+            triples.append(dict(group=group,element=elem,kind='两动日月补局候选',rule_ids=['R019'],
+                                positions=[r['position'] for r in active],
+                                supplement={'branch':branch,'by':'月建' if branch==month else '日辰'},
+                                pending=[r['position'] for r in active if r['void'] or r['month_broken']],
+                                candidate_note='须核对暗动是否成立及空破、入墓等条件，不能据候选直接断已成局。'))
     trigram_changes=[]
     for side in range(2):
         a=rows[side*3:side*3+3];b=cr[side*3:side*3+3]

@@ -1,5 +1,6 @@
 import json
 import sqlite3
+from itertools import zip_longest
 from pathlib import Path
 
 from .runtime import resource_root
@@ -16,32 +17,69 @@ CATEGORY_RULES={'general':['R001','R006'],'self':['R041','R042'],'money':['R050'
  'weather':['R039','R040'],'avoid':['R043','R060'],'lawsuit':['R060'],'illness':['R061','R062','R063','R064'],
  'doctor':['R062','R065'],'home':['R066','R067'],'animal':['R068','R053'],'grave':['R069','R070'],'game':['R054']}
 
-def search(query='',scope='all',limit=30):
-    if scope not in ('all','main','appendix','rejected','cases'):raise ValueError('检索范围无效。')
-    q=query.strip()[:120]
-    if q in CASE_CARDS:return [CASE_CARDS[q]]
-    if q in CARDS and scope!='cases':return [CARDS[q]]
-    conn=sqlite3.connect((ROOT/'knowledge/knowledge.sqlite3').as_uri()+'?mode=ro',uri=True)
+def _in_scope(card, scope):
+    if scope == 'all':
+        return True
+    if card['kind'] == 'case':
+        return scope == 'cases'
+    if scope == 'main':
+        return card['role'] != 'appendix'
+    return card['role'] == scope
+
+
+def _search_index(conn, q, scope, limit):
+    if scope == 'cases':
+        table, fts, order, cards = 'printed_charts', 'charts_fts', 'e.id', CASE_CARDS
+        where = '1=1'
+    else:
+        table, fts, order, cards = 'entries', 'entries_fts', "CASE WHEN e.role='appendix' THEN 1 ELSE 0 END,e.kind DESC,e.id", CARDS
+        where = {'all':'1=1', 'main':"e.role!='appendix'", 'appendix':"e.role='appendix'",
+                 'rejected':"e.role='rejected'"}[scope]
+    rows = []
+    # Trigram MATCH needs three characters. Shorter terms use literal LIKE.
+    if len(q) >= 3:
+        quoted = '"' + q.replace('"', '""') + '"'
+        rows = conn.execute(
+            f'SELECT e.id FROM {table} e JOIN {fts} f ON e.id=f.id '
+            f'WHERE {fts} MATCH ? AND {where} ORDER BY rank,e.id LIMIT ?', (quoted, limit)
+        ).fetchall()
+    if not rows:
+        pattern = '%' + q.replace('!', '!!').replace('%', '!%').replace('_', '!_') + '%'
+        rows = conn.execute(
+            f"SELECT e.id FROM {table} e WHERE {where} AND "
+            f"(e.title LIKE ? ESCAPE '!' OR e.data LIKE ? ESCAPE '!') ORDER BY {order} LIMIT ?",
+            (pattern, pattern, limit)
+        ).fetchall()
+    results = [cards[identifier] for identifier, in rows]
+    if scope == 'cases' and len(results) < limit:
+        # Raw cases_fts extends into the appendix. Search only bounded date cards.
+        for card in CASE_BUNDLE['date_contexts']:
+            if q in card['title'] or q in card['rule']:
+                results.append(card)
+                if len(results) == limit:
+                    break
+    return results
+
+
+def search(query='', scope='all', limit=30):
+    if scope not in ('all', 'main', 'appendix', 'rejected', 'cases'):
+        raise ValueError('检索范围无效。')
+    if limit <= 0:
+        return []
+    q = query.strip()[:120]
+    exact = CARDS.get(q.upper()) or CASE_CARDS.get(q.upper())
+    if exact:
+        return [exact] if _in_scope(exact, scope) else []
+    conn = sqlite3.connect((ROOT/'knowledge/knowledge.sqlite3').as_uri()+'?mode=ro', uri=True)
     try:
-        if scope=='cases':
-            if len(q)>=3:
-                quoted='"'+q.replace('"','""')+'"'
-                rows=conn.execute('SELECT e.data FROM printed_charts e JOIN charts_fts f ON e.id=f.id WHERE charts_fts MATCH ? ORDER BY rank LIMIT ?',(quoted,limit)).fetchall()
-            else:rows=[]
-            if not rows:
-                pattern='%'+q.replace('!','!!').replace('%','!%').replace('_','!_')+'%'
-                rows=conn.execute('SELECT data FROM printed_charts WHERE title LIKE ? ESCAPE "!" OR data LIKE ? ESCAPE "!" ORDER BY id LIMIT ?',(pattern,pattern,limit)).fetchall()
-            return [json.loads(r[0]) for r in rows]
-        where={'all':'1=1','main':"e.role!='appendix'",'appendix':"e.role='appendix'",'rejected':"e.role='rejected'"}[scope]
-        # FTS trigram handles >=3 CJK codepoints; 1–2 chars need literal fallback.
-        if len(q)>=3:
-            quoted='"'+q.replace('"','""')+'"'
-            rows=conn.execute(f'SELECT e.data FROM entries e JOIN entries_fts f ON e.id=f.id WHERE entries_fts MATCH ? AND {where} ORDER BY rank LIMIT ?',(quoted,limit)).fetchall()
-        else:rows=[]
-        if not rows:
-            rows=conn.execute(f'SELECT data FROM entries e WHERE {where} AND (title LIKE ? ESCAPE "!" OR data LIKE ? ESCAPE "!") ORDER BY kind DESC,id LIMIT ?',('%'+q.replace('!','!!').replace('%','!%').replace('_','!_')+'%',)*2+(limit,)).fetchall()
-        return [json.loads(r[0]) for r in rows]
-    finally:conn.close()
+        results = _search_index(conn, q, scope, limit)
+        if scope != 'all':
+            return results
+        # The two FTS ranks are local to each index. Preserve both orderings.
+        cases = _search_index(conn, q, 'cases', limit)
+        return [card for pair in zip_longest(results, cases) for card in pair if card][:limit]
+    finally:
+        conn.close()
 
 def retrieve(data,chart):
     ids=['R001','R005','R006','R007','R008','R010','R011','R012','R034']

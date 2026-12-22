@@ -71,13 +71,15 @@ def unpack(archive, directory):
     return root, manifest, len(contents)
 
 
-def install(root, tests):
+def install(root, tests, wheelhouse=None):
     environment = root / '.venv'
     venv.EnvBuilder(with_pip=True).create(environment)
     python = environment / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
     requirement = 'requirements-dev.txt' if tests else 'requirements.txt'
+    source = (['--no-index', '--find-links', str(wheelhouse.resolve())] if wheelhouse
+              else ['--index-url', 'https://pypi.org/simple'])
     result = subprocess.run([str(python), '-m', 'pip', '--isolated', '--disable-pip-version-check',
-        'install', '--index-url', 'https://pypi.org/simple', '--no-input', '-r', requirement],
+        'install', *source, '--no-input', '-r', requirement],
         cwd=root, capture_output=True, text=True)
     if result.returncode:
         raise ValueError('干净环境依赖安装失败：' + result.stderr[-1800:])
@@ -101,7 +103,7 @@ def smoke(root, python):
         port = probe.getsockname()[1]
     base = f'http://127.0.0.1:{port}'
     environment = dict(os.environ)
-    for key in ('PYTHONPATH', 'PYTHONHOME'):
+    for key in ('PYTHONPATH', 'PYTHONHOME', 'GUANYAO_DATA_DIR'):
         environment.pop(key, None)
     process = subprocess.Popen([str(python), 'scripts/launch.py', '--no-browser', '--port', str(port)],
         cwd=root, env=environment, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
@@ -186,9 +188,11 @@ def smoke(root, python):
 
 def main():
     os.environ['PYTHONUTF8'] = '1'
+    os.environ.pop('GUANYAO_DATA_DIR', None)
     parser = argparse.ArgumentParser(description='校验源码分享包并在临时目录干净启动')
     parser.add_argument('archive', type=Path)
-    parser.add_argument('--install', action='store_true', help='创建新venv并从PyPI安装依赖')
+    parser.add_argument('--install', action='store_true', help='创建新虚拟环境并安装依赖')
+    parser.add_argument('--wheelhouse', type=Path, help='仅从指定的本地依赖目录安装，默认使用 PyPI')
     parser.add_argument('--smoke', action='store_true', help='实际启动独立空端口并检查接口')
     parser.add_argument('--tests', action='store_true', help='安装测试依赖并运行包内测试')
     parser.add_argument('--report', type=Path)
@@ -203,7 +207,7 @@ def main():
             private_data_scan='passed',pdf_included=False,page_images_included=False,
             software_version=manifest['version'])
         if args.install:
-            python = install(root, args.tests)
+            python = install(root, args.tests, args.wheelhouse)
             result['fresh_install'] = 'passed'
             distributions = ['fastapi', 'uvicorn', 'httpx', 'lunar-python', 'tzdata']
             versions = subprocess.run([str(python), '-c',
